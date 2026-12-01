@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-01T13:22:37.979Z",
-  "itemCount": 76,
+  "updatedAt": "2026-12-01T14:20:19.678Z",
+  "itemCount": 87,
   "items": [
+    {
+      "title": "Measles case confirmed in Wood County - OnFocus",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tUDkzWUprZGNncFJ0Rko0SlpvWUJBX3RZaUpDRDlxYWZkdi1hal9vNnBIY1lRMjlMN1BxM09oZWRjdEdDc1pCYS1ORVpsQzRZM1NoaG5lNGp4cGpBaGFoaUFJRW9CdExRNUlXUnhCV1E?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:54:18 GMT",
+      "description": "Measles case confirmed in Wood County OnFocus",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles cases exceed 300 in Indiana as December begins - WPTA | 21Alive | Fort Wayne, IN",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUi1rQUpvN1M3UDZiUlFJVnhsbGlSSDM1UHZZcGh5LXBDcEhKUHZldk9ZTURKUWZvYzhUVUhoSnVGSHVQWXZMa19EQ0o5c1Bia3c3TWhkOGdFb19sOWx6bkx4V3l0SlJ3RWh6UTRjN1pmTWhScVZVR0NFNDNfRmkwbENxSXFvZjRKZEF6Y0dOdGdtd9IBpgFBVV95cUxPaTZaZFRhaF90V2o2azdXU0cxeks1SGZJMV83dUlPZE5IZ3hzckNTRGUxeTI2c2RLeXF1X05BamhLTUw1enBFVE1vZDZIYW5UMmI2RjFtM09CdnJVYTFHN25ZWU52Z0g3TnFPUEgwcHdTOGRkTkVjSXNsTHowanJkYnJVeWNFMzdBUC1uV0xfeG11YjZ5UjJpNnFHcElwbm5BeE9SZlBn?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:50:00 GMT",
+      "description": "Measles cases exceed 300 in Indiana as December begins WPTA | 21Alive | Fort Wayne, IN",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "3 cases of measles confirmed in Baltimore City residents, bringing total 2026 cases to 72 - WMAR 2 News Baltimore",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSVhBQTJHSW4zSGJNR2lnRlNoU0k4aVNkVXp3NzJFNW1oaVJvdjZyUWwtSlFYMFRLWU9lRGdJLXJvaVJ6SFJKYVo3MHc3QndWbVNhZXBrSFRzZU0zcjhyVndLdHNZUFBaUGtuVFRvcVFBczJyb0plUS1FcW9YbkVELWRQeVRYMXJZN0thY2M3Z3NqTlBWRHVvUkF5Z1pEeXlSU25BVEhpQmJ0MUMwMGlwN2ZzZjk1T291SENZS1lOSktkU0VFbFJzQ1RZazQtSXJHRFpWNzZGdlk?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:30:06 GMT",
+      "description": "3 cases of measles confirmed in Baltimore City residents, bringing total 2026 cases to 72 WMAR 2 News Baltimore",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "What was life like before the MMR vaccine? - KCRG",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5U056UTdyWU9xOElnWmVBdEE5X1h6clFiQXpXcDlNTDdkQ2p5dkZ2UklUclFiME5XaHJVcVQwdjBmblFjWHVlR0Z5Z1JHVDFGaHJXQWZhTEs2TTUwNUlDTU5JY2ViRVRuaEdoS2pOUXNIRXBRNjdFMGxR0gGOAUFVX3lxTE9sYndFckdZVkowZUg0S3BCb2xDYnN1LW5HRUh4enZwaVgweVg4QnIxbDNiTDNNWlRmYTYwellJRTBhOEFHek9LX0ZyTXA4YWs2LVNlRG5pV3VrV1JVUnJ5dkFnZGNfd3VQM09lTW9ERk9HZ2MtWXpVSU1XWFE1RXJVSGRpNnR0LW9CdHFTckE?oc=5",
       "pubDate": "Tue, 01 Dec 2026 13:15:00 GMT",
       "description": "What was life like before the MMR vaccine? KCRG",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Health Department urges you to check your measles vaccination status - ReadTheReporter.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXJjNVVmMHpWb2RfREJ6cEhteVh5NzN4OVIwZzJnNVFQWGFfTTNVMWc1NHQ5VGVUZEN1TVBlYnR6R0cwcmk2ejhNOGFidERXQ2gwZUJ3c0p2em0wSzBPMzR4Mi1TclJuU094VHU5aHZsRDFCa1d3Zy1OOC1PR0tRMlpNbHNhUktGczlLV1JRRnJYcTBCQzVKUHBPNDNUdw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 12:43:30 GMT",
+      "description": "Health Department urges you to check your measles vaccination status ReadTheReporter.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -30,6 +66,24 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Chemtrails and measles: Kennedy is a good candidate for impeachment - News From The States",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZU40akMzZi1zdS13SmNyVXRZRUpUQThHUU03bVhlaF9INmFEMDNXODloeEQtT3dXenB4MDJJMUUzZFdlczMyUm9iUTMtb1hrNXZ1U2dBWUF2TldhTFhUS0pvOXpwa0hzaERSZTBwTEEwX1cwYXdyYWVSOGJ3elNxamJVNmhFeXVpYjh5VFp2ZUZKRVgwSXZ6YW5lcEVrS1RW?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 12:00:13 GMT",
+      "description": "Chemtrails and measles: Kennedy is a good candidate for impeachment News From The States",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Court Allows Trump to Put His Name on Kennedy Measles Epidemic - The Borowitz Report",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tZ3R4Wk1OMGZLbEJKRDA3N01maHBhV3NaMER4MXh5YmRFQXhDOFU5b0FFcDVIeThlYjZ0WVVmX0JSaWpwckV4YTZVang4SWt6UkpRY1pMMW16STRPYktWS1d2b183WkFBLWVBWnE5N29ETEYtdXc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:59:16 GMT",
+      "description": "Court Allows Trump to Put His Name on Kennedy Measles Epidemic The Borowitz Report",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Fall vaccination rates not looking good - Your Local Epidemiologist",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXFFWXZOVjJJNjZNc0wyaTZad1N4a1J5dHY2emVhdDVlbkFVSENSem9jYnZJaU1IcDVicUN1a2JCeXVQX1JVdzBXQzJVUXZRVllFYWNMbTRjaXFiYlhzSlA4Qkx6VlBtNG92WnBYVTc3UU9JeU1EcnZNYXVFUVlxS1FocTJlR3ZO?oc=5",
       "pubDate": "Tue, 01 Dec 2026 11:31:02 GMT",
@@ -39,10 +93,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Ohio's measles outbreak could cost $6.2M - Axios",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBUZ055MFN4eHNmb2swejdxaUVLSjc1OUl3MU0zbGlJaGpzcUV0U1N5RFJXOUVYTkRWSUlzT1EtYTlFTzZWQVJnSVA2cUlxN1FjVmhBNVZtakxwRnBYYUdJdzRxMEhYU0ZseXpmNHB5OEhtdy14NW5wdE5tTTdBVW5VWHNqZw?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 11:25:18 GMT",
-      "description": "Ohio's measles outbreak could cost $6.2M Axios",
+      "title": "Measles Cases Continue in PA - ButlerRadio.com",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SbkhGUjZUQVJ1ZnZ1cWdEc3ltZ3pCMVZpTWpvaU9fSHVqckFjOWFrMUFHUTd0a0kxQTNpaVhoRk82M1EyZS1MeThGV1Izc2dseGdLdzg5UDNUd1I0eWV0UUs5Zw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:25:52 GMT",
+      "description": "Measles Cases Continue in PA ButlerRadio.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -52,6 +106,15 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQWJhSndMY3lYUzNxcksyS1ZVUlBBZEtNb093VS00SGs0MGFleF9pdlZaZmhCUzFRSTVqaldoOERVcVV0NTNzLVZJUG85Y2UyNDdNeHhMNHBnWW5xZU1wUG1ZRnBLb0Y4bTlHVVpUTjlkOXNzTExwWFpmclY2ak1kazNWTFR0M19Scm02a0ZxYld2LXpoeDF3cndqM0FuTzZfNDdnVjFRUWhyVjRxalpvUWFCOXdYaXU3WEx1YUd3UE1rQndwUzJ5SHJLdFpJV0Vxc1pRbEhsUDhKX2pxcUgw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 11:25:00 GMT",
       "description": "Oklahoma's low measles vaccination rates put kids at risk | Opinion The Oklahoman",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Ohio's measles outbreak could cost $6.2M - Axios",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBUZ055MFN4eHNmb2swejdxaUVLSjc1OUl3MU0zbGlJaGpzcUV0U1N5RFJXOUVYTkRWSUlzT1EtYTlFTzZWQVJnSVA2cUlxN1FjVmhBNVZtakxwRnBYYUdJdzRxMEhYU0ZseXpmNHB5OEhtdy14NW5wdE5tTTdBVW5VWHNqZw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:24:49 GMT",
+      "description": "Ohio's measles outbreak could cost $6.2M Axios",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -79,15 +142,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdkdxTm9FRUNvU1Atc1NuYVpiRU92NHJCZ0w1c3FsUVJHMHhFSzJzc05xanh2R2dZZDlLV2p6aUxBb1R6amR6SWk2Y3U0SS1YQVVjU2dObjRFM1EwQzBoYlZwT3lLLTBwNFlQTS0temdWOU5BeGRNNFViSk9hZkZ4RmgzZjREVXYzTDRJWTZVTVhnT25mQ0F4SlFUY2dpeWRoN0lPTko2M3htNXlCMnFHT3A5WG1YMUhWUzloZl9lSTdFM29QMVp3eVo4REtmZG9uTVJxbHBuMXZ6XzBJ?oc=5",
       "pubDate": "Tue, 01 Dec 2026 07:42:25 GMT",
       "description": "Maryland confirms 3 measles cases in Baltimore City as outbreak status expands statewide WBFF",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Health Department urges you to check your measles vaccination status - ReadTheReporter.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXJjNVVmMHpWb2RfREJ6cEhteVh5NzN4OVIwZzJnNVFQWGFfTTNVMWc1NHQ5VGVUZEN1TVBlYnR6R0cwcmk2ejhNOGFidERXQ2gwZUJ3c0p2em0wSzBPMzR4Mi1TclJuU094VHU5aHZsRDFCa1d3Zy1OOC1PR0tRMlpNbHNhUktGczlLV1JRRnJYcTBCQzVKUHBPNDNUdw?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 07:16:03 GMT",
-      "description": "Health Department urges you to check your measles vaccination status ReadTheReporter.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -124,6 +178,15 @@
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWEMxUmhKV2VWUWhhbF9DbUJBbHhCN0R2YzBzVmwxbGt1N0JwcDhIRW9Hb0dGeVFXWm5VZkE0aW5KZFEtdm1CUkVaRTRLYlhfQzliSHVHWXloQjRQVklpdVFQM1UweURjZUFzMTZOcGR1QkQ5ajBWa2c3MEc3S2I3MHlGSTNybEVtZUNDeHJlVGt3WGRhTmRtOE1KMGJxWFRUZ2k2SjRoNlR6X3N0YVVyN0RFdW9aWU9FNjQxYUtzVENNaU5DZjh5SlBkRWFfRFNUUU9pOTQ3aUVhN3NMZTZzN1YwYTV4VUMwaTZIZFRYcEtPSUkzZ3c?oc=5",
       "pubDate": "Tue, 01 Dec 2026 05:30:00 GMT",
       "description": "Guest editorial: Measles resurgence costing lives, RFK Jr. has to go Charleston Gazette-Mail",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Nelson H. Lawry: Sad road to loss of US measles-free status - New Hampshire Union Leader",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2l5NFZOeFVETGljRzBnSXoxSjh5VDh6RmJZam9UNWlxSkJrUTB6VDJlOEVNNVU5LWtjazVnaVNwSUVibGF6bHhWb1VodEtOTkFiM0FlR1k4aW8zdlZYR3M0bzJjSEtNdXpWV3JhZWVHRnpmc2NvakZIa2k4UnJibEdaUkZXSmdzRWdEalRTbVZfeWp4R0lHTTdQemlmeDM4a0wwRzZza256MmJqckZub0ZPazc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 05:02:38 GMT",
+      "description": "Nelson H. Lawry: Sad road to loss of US measles-free status New Hampshire Union Leader",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -246,6 +309,24 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Beloit providers warn about holiday spread as Wisconsin measles cases hit 35-year high - WIFR",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkJYYm45UGV5SGxVUVVjbTJ2M212LXB5MWNZSkItTnFTWXNjakswbWtuLVZ0Nl9HaWdSajdfNFprZGU0cHhiU1BuMkpCaVdpTWFrd2FjU0VRMzJuYXJCVzhCTXNzTENrQUFnUGJYY0RkU25oYmJxcGlUMXh6bjUtSUVMRm9LQ0k4QlB6RlZFZkVobDFZS0VfVUEzSmlJVGwtUlc5Ny1vUzVtMHRPRlg3VjBSS3dWLWhUWVZuN2R0VlZXeDMyeVJUMtIB3AFBVV95cUxPa0QyNEtjVHFBb1F4T1hQWTVncGlMbW15VHktVDA5MkN2ZHp2bi1KcmNqRG1FdzhKYmRmeEU2aUZZQmhLMkRxRC10aXV3WGZfaEdtcUotLTlNN2xOakVGMVBWZXJoRjBXNnF6Zy1DR0hhVm1ZNVBUMDdkWC1NSTJxNi1ZcDhpTVBEU2pzbGxvVklvczBya0RDZE5RS3lOM3BzLVZFeS1EQTRnZHdkM1lpRk9lQmI3NGozWHdVNW9XM2xSaWdaenFBOTBSUmlvQ2tpVU5OWTJTNEdpQ0pM?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:42:00 GMT",
+      "description": "Beloit providers warn about holiday spread as Wisconsin measles cases hit 35-year high WIFR",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Winona County confirms first measles case of 2026 - news8000.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3VrMlh1RnhrZ29aQlpDQ0gxVW41Y2RqUUJsSUJmYnE1Z1gwdGJzNUxkQ2pVczVLOGhhbGozRzJ2QXRfSkJTR2stZmlNcklDckR6a1NScUI1d2VmZndaME1PWHZrQjd3YXVYWDc0UFBDUmhIU3QxUVQyc0llLVFtUDVDMVdjeFlJbVR5eFEtN3FfYVJtUmRhclNENTZJQ25PNERQcld0YmFyRjd5ckR4N0NZUmpxaWNsT0J4TWpoQUhWOGM2Qnc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:20:00 GMT",
+      "description": "Winona County confirms first measles case of 2026 news8000.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles case confirmed in Winona County - Post Bulletin",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnJ5WE1KRXNiVHZHZEt0QVhOeGtkSmhqVW1HWkF4MlBxeXdWTE1GdjN0NWxXUG55eEx1bXJsZUtDTmttcVk0OEh4dnByVW9vS1dWQk11bUtFQ3FEMzcyYTJHYUpobVQ3OFVBU212WjZDZURYMmplaHBGSDhXVkhIbQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 23:49:28 GMT",
@@ -304,15 +385,6 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZzZuSUE4NUlXTlVHZEREZjRLdzhIR09vRlQ4WVNxSmxsRG5BOFlDWnJtMldWYkZwVC1zb3dsNHM2OTVGaU5QSDF0NTZnSGNNbjRZMUtXU1V5QmVBWkkzUFpMVUR3Yy1ZVlhvYW1QcGFwRFFzWmJobw?oc=5",
       "pubDate": "Mon, 30 Nov 2026 23:00:46 GMT",
       "description": "Measles cases in PA top 1,700 Reading Eagle",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 22:51:20 GMT",
-      "description": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -399,10 +471,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Pennsylvania’s Measles Outbreak Reaches 1,707 Cases, 9 Deaths as U.S. Loses Elimination Status - Forth.News",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MNDJNOS1Gdk8weVhhQjliUFR4YmVRU1RlS1JlVzgyY3puZlVtYlVhWE9SVi1FWXZBcmtZY3QweUpTekVZRkllQ1d5RW9zbDNEem5Nc053UHBKcjRCX3BmYTVn?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:11:58 GMT",
+      "description": "Pennsylvania’s Measles Outbreak Reaches 1,707 Cases, 9 Deaths as U.S. Loses Elimination Status Forth.News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "17-month-old unvaccinated child confirmed measles case in Porter County - Chicago Tribune",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0ZMaFhfdU1WNDZfNURIbmtqMjJTM081cjNwN0dEVnozbjl4MWZnTjNWWWM4OXBCTGU1S0RvTEhjMkNDYmRGbjRCbjVDMUh5bS1vamJkcEJMWmZGRUVTWkk5dGRXUTlnOUxNanhpLTVtODNvOWxIMlZhMERvdzF3Y05pX0dWcWZnY0FFb1IxUjV3NEVvamZLNVpFRllFeWwteGlNcTJyTnVLS3RRci1xNk5MX2U?oc=5",
       "pubDate": "Mon, 30 Nov 2026 20:10:45 GMT",
       "description": "17-month-old unvaccinated child confirmed measles case in Porter County Chicago Tribune",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles cases reach 1,707 across 46 counties in Pennsylvania, DOH says - WFMZ.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1pRekdlNHp4ZW1oRDN0TzJpZHpPdmxGZndUMTJGcWNrb1RUZUtfZ2xQSHZCQVhabnRBdnlucDJBWWluNW1wUUhSUDRqdVppYi1mN1RMOHVXblAzUnpuZnkxeUlPY3BpazF1YzFjSm8tSXhrajlvVklHQkI3b25DOUI3T1ZqUGFGTkZxOEZ6VnhZZWRDbGE5Sy1HT0VIWjhGMTVVV1lFTWlsbmd5dExxWlA2ald6RTBXSkViMkRtM2pjWEVsZktLMXFqQndRTWVGS181Z1FudFFzTHVaZXdHcA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:03:00 GMT",
+      "description": "Measles cases reach 1,707 across 46 counties in Pennsylvania, DOH says WFMZ.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -498,6 +588,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Q&A with Virginia’s epidemiologist about measles death, cold and flu season - Roanoke Times",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEFBQXp4QWFIdGxwdV9kS3hZTmtVeXZMS3paaGdnLXFFMl9YNnhvN3VkY3ptZS1BLUN0dEppXy01RVZSSmJWYVZBUVdHdEdNSnB0WVNvZERjYnVaY00weGRNWDlIaklwallVWERrZ1NGbzN4N1ZzeDQwYXV6VndNUU5mdU1RVFBOWEhSTm9FUmdiM3gyUUtaQlpaM3NtX2FVVUln?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00 GMT",
+      "description": "Q&A with Virginia’s epidemiologist about measles death, cold and flu season Roanoke Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles cases continue to increase across Florida, US - Sarasota Herald-Tribune",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajVPZDQ0b0dRZEZJSm5na0huaUFKdHc2VjNVcVpDd0RvMmNYQWJCTVlnVm1tWU1QMUVSdWt6U0d3X2FQVlNFWU9fVXdjTEx5dHZ0WFhlV3FkNDA3WDVXZzVGMHNpampud3FDTmR1V0RVSGM2UFVxUF9haURkOGRpWXdkRFFGMmFuc2E0cE1mSXZaUUIwcXhsR3AyNjQ2MXBEcEtSNUNNMk5UTlFqbkQ2RQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 16:46:39 GMT",
@@ -555,7 +654,7 @@
       "title": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak - Oregon Public Broadcasting - OPB",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5",
       "pubDate": "Mon, 30 Nov 2026 14:11:55 GMT",
-      "description": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak Oregon Public Broadcasting - OPB Measles is back. How did the U.S. lose control? USA Today Adults, what year were you vaccinated for measles? It matters | Expert Opinion Inquirer.com",
+      "description": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak Oregon Public Broadcasting - OPB",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -570,10 +669,37 @@
       "sourceLabel": "News"
     },
     {
+      "title": "U.S. has endemic measles: 6 employer takeaways - HR Executive",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGU1NBOXNaQl9xR2pnZXR4V3g0WmExOGFFYUItT2xrM1k2MHl4TTdydUF2SVMwZGNBbjhsX3loa19vU0RMY3dfRU1mVmdaUHFsTmFITVBTRzRjMFhQVEsza1hiVjJuSXF6QUR6SnF1eFVCczVpRzVj?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:17:32 GMT",
+      "description": "U.S. has endemic measles: 6 employer takeaways HR Executive",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Getting a Measles Booster? Doctors Explain What to Know About Side Effects, Timing, and More - Prevention",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0R5T21kVTNDUW5SQm1nNUp1MVVXNk9Wbnc1RHJSZHpvYk50Ukd3MTdpNmF2LUNQMldSb3RROUp4c2g2U2daY0JDVDZEYzlScWlqZ1lDcXd6XzNKbnFIV1drdms0VG5yZnVIb1plWUlPWURXYXpUTnJaOW5IeG1EWFNBOFphTXpUYVE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 12:21:25 GMT",
+      "description": "Getting a Measles Booster? Doctors Explain What to Know About Side Effects, Timing, and More Prevention",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Commentary: As measles return to Virginia, the state needs to step up to protect children - Virginia Mercury",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUNMVzI4U2xfQ1dpSlFRbG5jTWYtUXB5N1JFM3ZBUzIxNFVHSFpiclgwbVQwVTBMbGduLXNIc2N2dEZuMWlXQ2pjc2RoUkdOZDNGU29ud2tYNFZ4NktOS3VMOWNIZXN6YkpST2FWSUtXVVdPbVhoOE04WmR1VllvVG1yQ3BsSFJxVkFPempyMzN5ODZsUWZsY0xnV2VuUVFTd2gzWDFQeVFZY2paWmI5eTIzSEFGN1U?oc=5",
       "pubDate": "Mon, 30 Nov 2026 10:19:25 GMT",
       "description": "Commentary: As measles return to Virginia, the state needs to step up to protect children Virginia Mercury",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles outbreak is easing in New York state, but not in every area - WRVO",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWR6R2V4dzBnZVBCQ0FhTGdJZE0wRFdMMFJueU9heVNvU3pWLVJLcUNtWHZ3bmh4MUNuUm1FeWlWX21yWG9UbnJncTdoNjJIQTZtZE9iRnA2a1pkcEpNU3BwZUNrQml4dlRxZ092MnlrVDJ1QzZOd1V6bEJRanc1VW5ITWh6bEtUWGNHZVgzZjBYTDVub204MFNEbHRRdFk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:10:00 GMT",
+      "description": "Measles outbreak is easing in New York state, but not in every area WRVO",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -588,10 +714,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "1 in 5 Canadian Adults Hesitant About Childhood Measles Vaccination - Infectious Disease Special Edition",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNREtkWDExaThlby1rT0Fma3h1c3hod0NEbmVYLVJIMkl0bUZpN0psXzIzZ25HRUZETENpdFJKMlFvdnVpblJsVTVkQk5iUHMxSXd3YmNqQmxaNmJYcVNnOFBoZmpob255V1M3S3dRZG80MEZTWmo0WmxOSnI4U0NmSTNZQkhpaU94YWpYT3owaHBONW1lSnlRZzh2NkxHQzBEeE1zZWg1V0xEd1JnbElWLW9Qbl82UGpESi1XMXBIeFNzRi0tQkxsX2laZw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 05:19:57 GMT",
-      "description": "1 in 5 Canadian Adults Hesitant About Childhood Measles Vaccination Infectious Disease Special Edition",
+      "title": "Tracking measles cases in the United States - KSL News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 23:14:24 GMT",
+      "description": "Tracking measles cases in the United States KSL News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -651,37 +777,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "What parents need to know as US loses measles elimination status - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXFzTGVaQlFTZGRSa1V0WDdTbWRrWlo0RkY0WWg4cF9HRlFOMDJScmtPMlFHNTBVSVJHeE4yTFdXWWN4ZUF2TmlabUtxYTVJYVRIdTZpVUhRaG1SS2tuNUZXVUVFOGM3ZXNGbHBWb2cwZzdHUXppSlZ3dWplVUhVZkRYMDhTdlVMa3dxbDkyX1_SAZYBQVVfeXFMTjNJckRESmRsWEFCYXVMb3RqamxPeHkyVHhuSjVWVVVhVXB4SEVFN3BGNGllQjU1QWhOSWc4cWd1YTUyV0VFN2dZcExjNlloaXlhRXhfak16d1g5ck1LUzhjTlpOZy14a2w1Xy1pWlhSM3FxNHVRMnZUbGZYdHZReHV4VzNXRFlicW5RVl9GdjlCZFZhRWdn?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 22:50:43 GMT",
-      "description": "What parents need to know as US loses measles elimination status ABC News - Breaking News, Latest News and Videos",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Why are health experts concerned about rising measles cases in the United States? - VCU Health",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUVvc1dkdlNBZEFaV2t3eWdMUGhwRHphUlVJeThkLXlnOVYyMWprMnMwNnc3M0xTMGVSN1Nna3hSX2VNaDVvM24wRVB1ZjljUERRUVZIQXhMZ3VCaGdsaFZJYnY4WGVsVWlGdWNjNUUycDlRTHZNMzdMLWlidmhoZEdWQUNfWTZxNFBPczc0eHRlUTZsNE12N1NGWXlZekFmRkRvQjBEbC1KVDh0SFBKTUZn?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 15:31:50 GMT",
-      "description": "Why are health experts concerned about rising measles cases in the United States? VCU Health",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "description": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin confirms its 3rd measles-related death as its 2026 case count reaches 920 - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkh3c3RFaW9zYmZPbEJfOHNMNkdlekhxb2gzNDZPUXc3amlkcmp6SUpHeThTWHlGV0Q2ZVpXbXZQRHdzazFxSTFHTnZpOVJSWE05dlRmd2hHZVAtRVRSaTFMaW0wc3diN0tITFE2dFRRWW1Ja1VNb3pwX0pMLVprYXJoVXFMOXBCMUlxYlRwU2ZUUENCZFMzQWs3NFFjVVEwYUFSUG5TWVRuOWxYdzhQMlZBSlA4QQ?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 22:55:33 GMT",
-      "description": "Wisconsin confirms its 3rd measles-related death as its 2026 case count reaches 920 CIDRAP",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
