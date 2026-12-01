@@ -1,12 +1,75 @@
 {
-  "updatedAt": "2026-11-30T23:14:11.037Z",
-  "itemCount": 75,
+  "updatedAt": "2026-12-01T00:51:13.143Z",
+  "itemCount": 88,
   "items": [
     {
-      "title": "Confirmed measles case in Winona County - kaaltv.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ0RzVlZXTWdObUppTWZvNjlMdTREU2xCZ3NzeHItY2prMWd6ZDJBUUV3WTc4OHRVdWhRNEM4NWJ6dnQwYUFSWERDMWdjX3lRUlREMGNjal9DdG1pRmtkc05qMzhJcGpNRG1rQWxJQXBkWWdFcDBEQWpLMmJ0THlHVGM5SQ?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 23:01:00 GMT",
-      "description": "Confirmed measles case in Winona County kaaltv.com",
+      "title": "Measles case confirmed in unvaccinated Winona County resident - WXOW",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLWlnVzZ1THBzSThqaEVab1hVUXZxN3I5cFhabEcxRlNpM3d0eHFtbUY1NWx1RFVxUlBibGVpNlRuZUhkRG5FcG1UNVQyTXNnZVFuQUFvRWgxaXdKTml5b3FmRXlsbzhDaDd6RUhnV1NxcmhLNV9Nbmw0c2dZLUhBZ0xfa1drTmF6VXlOVnBMakdEOW1KUEsxMTdvV1cwQ0VLdnhDdmt6OWpBR2dHdzVXb3N2ZWxYRjdYb2FBVF9MVzIwOERjQU1keXd6eG9KNFdlT1BiZ0xtZjRKcHYwOEtPODlpOA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "description": "Measles case confirmed in unvaccinated Winona County resident WXOW",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Beloit Health System reports Wisconsin measles cases reach 35-year high - WIFR",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXlGNXFqUEg3Mmt0SnMwS1lxQmhQdXBTc0xOU19UOURjNVRHZ3NXa2xCeHhVdDdCMVRSOUFrQ3dkYkFkV2R0T0Q0cTNmSU9xOWN1TGdjSElqeXdXMzhLeGRscUs1WkNhNVoxSWx3SkZNME5oZ1RZSGxFZ0s0VG9FNW1DenB1OGcxTHU0eXV3TkpES1h4TDF5eEFpOUduUWU5UWNZSFNwRjMtVGZfWlM2cWJVdUo5anZDQ1pCNlhtRXk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:57:00 GMT",
+      "description": "Beloit Health System reports Wisconsin measles cases reach 35-year high WIFR",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Pittsylvania-Danville Health District to hold vaccination clinic amid measles outbreak - WDBJ7",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMkRIeGl0REJsc0ZYQTVvNHhnWk1RRGJZTDNZZTZvOUpaZEtWblJucGdvSUNmNzhWSnBrMnZma2otLV9hdWJQSjlaM2tRaGd5eGpkT1F4STU1WDFPdndUbWhSUEdwVzVzV1pLVy04dU1DWUhrNUppMTFUaG9zT3lhMm81SHNJVjgtOWZhVFBDOF93cVQ4N2IzM1dGUEVKSThKeWpNb0REQm85d2IzdS1zNnJ4UUJBRE9f?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:40:00 GMT",
+      "description": "Pittsylvania-Danville Health District to hold vaccination clinic amid measles outbreak WDBJ7",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDJkVURzcmR5ZkR6a1U5dlFKbVJDMXlvS09ueVRsNkI1STIzVGM5djNNdUFOdjhSZWZSVklmaDV6SU5CZElDZk1Vc3VGc2lLa1FMblg1MWg3TkNrS1Z1UmlTd041QUtqSlVPNFZRbFozczg2TzlZVDk2ekNmcnlTd3hwZkNIVFZXbUZ5YzAxeXFvdmhoV1E4NUNpaWxNQzFyUy1NQ2ZfRVViQUY4WjVpNnZZWkQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:35:01 GMT",
+      "description": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 The Boston Globe",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles cases surpass 300 in Indiana, continue rising in Kentucky - WLKY",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcnZGVDJ4Y1RWM0pTYk5iX0lJNnozZDZtWFdOMnhpQjZ5bjg4ei11bGQ0Mm9laGpqNG1KRVRDR0tfcFlPbzdQSkVub1daNHdWMVAza1NMb29GME5UcUt1NFR0UnVFYkFqVDBIcXpvb2JHWEQ2ZlFtYW9WWnpQUQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:34:00 GMT",
+      "description": "Measles cases surpass 300 in Indiana, continue rising in Kentucky WLKY",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Vaccinated Maryland adult reports a rare breakthrough case of measles - The Baltimore Banner",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmJrVElMd3Mxc0xLOHJlS0t6ZTBCXzZ1V0s4MFpkRFgxX3BFX1EyeVRmN0FPZ0o4UmNDc0wwb0NDNzlfT1ZtX1haXzdsMk5GWnZkSjI5ZFRsTk9HOUNHRVVoc3l3OGNxelhId0ZNNC1BcTlsN0VlMTl2NWNyWHo0NnJWbjh6THdlbUxUZWNEQWVUQWdpamppdE9nbk9saThPSmU3d0dvSy15MFk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:30:00 GMT",
+      "description": "Vaccinated Maryland adult reports a rare breakthrough case of measles The Baltimore Banner",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles case confirmed in Winona County - KTTC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CcVRfVndsYU80Z3RubVhwbkZFR2VIM1paQnhrTXl6cEFrSm0wT2w0c05tSEltSGRhQUl4NVYybkgtSi14R3JtTXJwSUlpWlBWMUgtVUsxUmFJalFBY1pMcFlBa0lVVm1wbjktYzhTY092bnRXUEdrMdIBjAFBVV95cUxNOWZEQlJHNEZ6R2dnajRHV1FBVGUxTC13MThvZmNmeV9tRlZzN0JURXBkQXNlYThKM1JMRG9LNUI0TldZcWl5UVNiMnMzOWJLUFdFaXJ0M0JrVjVRNDRZQUF3YlVwc2pjcE1keEJ0WmlfZjg3aENSMFo0bDRreFRrNVljdXhxajdhQTRWQw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:19:00 GMT",
+      "description": "Measles case confirmed in Winona County KTTC",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Winona County confirms first measles case of 2026 in unvaccinated adult - news8000.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHFyOFVORXB1MEw5dEV0NjR4cjVVV0I0bk15X1R5MWN6eW1VSFdQMTA0TG9NeFRhVEQtZXZNb0ZnOUVmRDh5WkwyMWstVGg2amNDMnhzSll1dkQyVnJ1SEVLNEN4eTlWcUFnU0U3elBrejE4ZUVWOTFfaE5MRGpDUUFzVDdLaXhfOElHRkRpdk05ZXRmSDdfbUNzZnNIZk43SVBvNzBwQlF0bmw0Zno1Y0c3aExQd2JWSmFCOWlZd3hEa2NCXzlfZmlUMTE3SEc1cnZIWXRZd09mc18xOXR2c292LTh5ZlVfbFkxSGJqdFdZWlhRTnc?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:04:00 GMT",
+      "description": "Winona County confirms first measles case of 2026 in unvaccinated adult news8000.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -16,6 +79,15 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZzZuSUE4NUlXTlVHZEREZjRLdzhIR09vRlQ4WVNxSmxsRG5BOFlDWnJtMldWYkZwVC1zb3dsNHM2OTVGaU5QSDF0NTZnSGNNbjRZMUtXU1V5QmVBWkkzUFpMVUR3Yy1ZVlhvYW1QcGFwRFFzWmJobw?oc=5",
       "pubDate": "Mon, 30 Nov 2026 23:00:46 GMT",
       "description": "Measles cases in PA top 1,700 Reading Eagle",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles case confirmed in Winona County - Post Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnJ5WE1KRXNiVHZHZEt0QVhOeGtkSmhqVW1HWkF4MlBxeXdWTE1GdjN0NWxXUG55eEx1bXJsZUtDTmttcVk0OEh4dnByVW9vS1dWQk11bUtFQ3FEMzcyYTJHYUpobVQ3OFVBU212WjZDZURYMmplaHBGSDhXVkhIbQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:50:47 GMT",
+      "description": "Measles case confirmed in Winona County Post Bulletin",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -66,6 +138,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "PA Department of Health reports 28 new measles cases - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOW1faGV2VndyME5NSVdDcXR0eDNDSm9oSDBnUmJQcjJNSUY0WnB2NC1keUN6Y185ZDFWUVV4M2pPTXBQUk9kOTBhUDItYXJaVHZoTmRtZzdXZnNjY0QwNC1yMTRsc21EeTFPN0hmUTUtb09aNDVfa045bFhENnlrZGw0YUw3SlE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:06:57 GMT",
+      "description": "PA Department of Health reports 28 new measles cases Yahoo",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "First case of measles confirmed in Wood County - WSAW",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YLWRZQ0hTdVBXM3B0ZXctNVhva3BOSWVUZG1mS01SWUdkcHBsbWhhX2NKczd6bU42d2xqTUlEVzBVN2N5alFHTl9DWTdJS1dOYVdsaUlFMFROLTloT1ZlcWw0UFZDcVhnX09sNDBBbTlvZkJZV3dhQzNNRk9Qd9IBkgFBVV95cUxNTnk3SDdtakc1bk1KaUZkaDJEVUtUaGVQYUhHS2VUSkM3a1NDRVd6T1dNS3JIaW9tNDZYSnBsMU1Cd2J4SV9BenJXYzZkMWJqc3JqYS1Cak1nTFBiLWQxckNJVHE0UUlmM1JoTFFwSDlGc1JKOXV3Mkl2WkRmZXFyTDYzZDh6Q2Q3cThOZWN0NkFEUQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 21:48:00 GMT",
@@ -84,10 +165,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Second measles case confirmed in Adair County - KHQA",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOd0Zpb0xMcGVPUU5ESk5GRmZzQlJNdUVETW5OckZsbjl0b3ZjUkg1dUhxNGFZdkhKX183TXdJd2FXeV9SWUtUbXlWSXRiNUhubm42N1VRRFNTSTNiYk04cmtMUVZHcXVMMWhLLVlCazcyekplNEl1bU5zeGtXSlJVTlZJcWc2a2JsQVBlZXhBdm5JZU9MUEdBa0EtY3RSNWlyX3hZckJlUVJyeWhTMVZRRGEweG5sd1pvcVRITEpLMDNNWDFnQXpUVmRCQlNhY09HbVhiNTBZU1I3V2ZBQkRHRnA3ODVIUnhHdXNJUlZHaFRLQjI5bEg1MmRHNVgwcUthWjM2ci0wNHd5Qkp3Q0dqRHpjMi03U1VYdjdjTEJ0dmRfS1d6c2prQ0ZpelhmTkVNYk9jbmpoa0x2U0M5a0VPVEdXMG1NcU9NcmJFTFFR?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 21:20:00 GMT",
+      "description": "Second measles case confirmed in Adair County KHQA",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Second measles case confirmed in Adair County - KTVO",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOUdjeHhMN1R6eng0bFVIZ0I5ejVrem16c0Q5VVlfaGhEMUVJSUNqWGpkTzZIYnNBekdoYmp4Z01xZE1kbGhhUFVZckNObVE3eTRoRmFySExRM1FGMHJrdU5aV0x2Q0ZrUTlNcHJYVHFWUGRhYzR4aVJhSTl1RURBWjVMSDNHUXZGcFNoOVF2aTFVMkMtb3lqLWs3aEh3eGpwUnlMWG5mTVpSRV82VzVHQlpMY2d4eTJKakRZYXlNVGktQkZOMGc?oc=5",
       "pubDate": "Mon, 30 Nov 2026 21:20:00 GMT",
       "description": "Second measles case confirmed in Adair County KTVO",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Hardy County Health Department issues statement on possible Measles Exposure - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV3Y4TWV3TENhZ05USnAtOEdwWk54b1dBN0MyLUxrdDVBNDluTmZBSzdaRUpvYVFoVGxEV2ZtOF9YcFlQeEI0UVZqc0lkR1hlSC1uRF92ekpNd2NZdHNFMUtKMzhBOVBJUlVnTDNfaHVXcFpjVzRkYTk3VHZHcEVKYzJYbk5vallNYTBNUUlCbFI0SkFxR2c?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 21:12:02 GMT",
+      "description": "Hardy County Health Department issues statement on possible Measles Exposure Yahoo",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -138,6 +237,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Measles scare in Catawba County was vaccine-related, officials say - WFAE",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk43TmU5Y3poa3YwZGZERWJnNmV5STlOczRHaDhIaHlXWkpudVgwNm12djdYc2RMd1dnTHU2T2M1LUlfckh2Z0h2RVAzNDg0Y2lobTBPNE5UbkZic0d3ZXE0ZGN4UlhvQlBMeXdGSmxrTkVsYUh2Q2dLZk91by0yM241UXlRV2VHcnJLYjJ0Uy1zSjlJMEduWTc4X2t4QkNmSUQ5SGVubw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 19:40:00 GMT",
+      "description": "Measles scare in Catawba County was vaccine-related, officials say WFAE",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Update: PA measles outbreak reaches 1,707 in 46 counties - The River Reporter",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1oxSnNCU1VyV29Ycm5YY0o3ZV9lTEZrU0tvOU9MekxWU3doUWMtQVZxdl9ldDFVY2dlRDEyVEdGRnRlX1VRSHNyX3J4bnB0dXJham5LVXk5cVNxVW9EVWNRdl9ZNVNHSm9PT2VncGdxRHZ3c1ZiX3gzRGxZN3lMS0NWYnlENk5sbUxzREMwOXBhZkx5TUx0cGVRSQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 19:31:23 GMT",
@@ -160,6 +268,15 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWRiNTBzVk51Y0cyZWkwd3lLaWJmR09WWEM1OF9hbFlKSXBEM0NrVXo0ZVdDc1JmV2JYbElyUmpvVi1EXzlRWDZYM0Z3S21Eb1hEUjYwSHIxc2dnYXdjRXhrX1hGM2xGVGFmRkx1MHVveGg5WVdLMF9mb1NqRkpUckVBQzZKTld1YzVtZ3pxS1hBUnZHTlY0?oc=5",
       "pubDate": "Mon, 30 Nov 2026 19:17:53 GMT",
       "description": "Scientists develop a more comprehensive approach to track measles using wastewater Scripps Research",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Kennedy Measles Samoa - www.yoursun.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVhqWGZhcGF1c2FKMFFlRW5iVG55ZG5zUVB0UkxfSng1WFBWWmd2RC03YzV5dDFnMWd4MXI1ZGZZWXNidmFlTU9vRDRBYU5pSGRkWVdteXF6OEdzSGJtNTUycHE5VncybnRqYjFSQ0hyZWhQX3JfMUNNeHdibENvaDg5RGdzZGFzeVRycTRSZjVTTlJ4RVY4VlZ5NjA5b2I0TlRRR2tNYWc?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 19:17:41 GMT",
+      "description": "Kennedy Measles Samoa www.yoursun.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -192,9 +309,18 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Visitors at La Crosse ER Last Week May Have Been Exposed To Measles - Seehafer News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEx5MmlQRENRUUE2R2lYUEZvbTIzaFB3WUk3MXpKa2pQRm9ubTZHZVdaT3RxYzVNWnItMWJiUGpNZ3MxR0NOM1FxaXVBT0RualpLVF9pXzg2S2kwVkpJMllrVFd5dVVHSUE0RFJuaW0zT0hDTTZ3X1hHdjFRTjg0T0ktQmdjSXc4LUtUSEhuS0RWTmVCTmdqLU9HbERjMFJBRkxRd01aNHFyY1g1?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT",
+      "description": "Visitors at La Crosse ER Last Week May Have Been Exposed To Measles Seehafer News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Five questions about America losing its measles elimination status answered by a TXST virologist - Texas State University",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2lWOEdhc3VDVGJUamtYODVaT044NUpnRUo1VWxIeWhtSkw2WnM3eUpoZ2J3X1RxZldpREY4cG1JODJ0RkJDRnBGZ1NxQnFKOUlkc3RaRjNBYjlSdmhNMDhpajk4dGZ0ZlItUDJUNjJjQWRvT3RFLUQ0TjBiLUhyRkZDVzZwNXBJX2VOU1VkQzNCMEplOUN1RVZiZEFuREtVNEw5QUp5aVJfSWdSNmp5eDR0V2Y?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 18:11:43 GMT",
+      "pubDate": "Mon, 30 Nov 2026 18:11:11 GMT",
       "description": "Five questions about America losing its measles elimination status answered by a TXST virologist Texas State University",
       "source": "news.google.com",
       "sourceType": "news",
@@ -241,15 +367,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTMtdEwzOURmbUhuaXBDRl9HbXRUb1hzeVhrWTZXNUkxOE1QcFdsMmZDV20wWnhkQXd6ZkJHSTdmSFpPd2hhZUhqOW1QZmJuUnpVR0tQLVI4U1gwc3dTNWo0UVU1M2phS201ZzkyNi02NDlyNktOSEwxakRMNHFjSUFEeWxZakxFZlN2aV9fU1hTVVZpVVo3b3RleXdmVnIwVi1DRTlwSUEwWGkza2tIbmJjbnVwanU2S21CZ3VsbzRyUQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 16:58:46 GMT",
       "description": "HEALTH OFFICIALS TAKE PRECAUTIONS AFTER MEASLES CASE(S) CONFIRMED IN JEFFERSON COUNTY 95.3 WIKI",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles cases continue to increase across Florida, US - Tallahassee Democrat",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXRUanFBOUlOci05Z0p6cVViUzF1LU9KTHByUkVZVmVNeXBmNXJJTVMzMW5LXzlITHpvYTBwWUFiRjlMWWFGbEhuRnRsLVludlp6RW5SbHVGWDM1bk5ZSlNFNlVVZmQtZ081azRjTXM0TFBUNHdBc01jamphNVlkT0VyVlliOFl0TXlBY1V4eTZMWXlwNm1oTmlLNTdFQ3FIZU1PTzhjSl9nWGNzUFE?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 16:52:05 GMT",
-      "description": "Measles cases continue to increase across Florida, US Tallahassee Democrat",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -417,6 +534,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "New Castle News editorial: Measles cases rising, vaccinations are the answer - New Castle News",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUG9zTGhnSlB4MlZPdWRUVFl6YmdjV24xUWpKTms1aXdQMUJtX2NvUmFQb1RMek91R18wMmlzWmU3RW9KZDJ6eUJmZUVZYlV0TlJZV3dtWU1TN2dHSEZ3bHJucFg5d1VyTzRaQUZwNGZiYnhJaGx2NjdvTXo3UWNMUzhobld1SDFiSmZOajdObkFjLWZRUFpucUJJcFVXQjVqRm9NMkd0N0JhRnRwQUd6ZW93MGJSTlJuWXhFeXhGQi1uaDRLek00b0ZyN1pzb0xmRnVmaHFXT3hfQTkxVG45UlJtRVA0eGh5VzYyX1V6bFpOWEZYM25mMzE0bElrOEJIOVE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:00:00 GMT",
+      "description": "New Castle News editorial: Measles cases rising, vaccinations are the answer New Castle News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Getting a Measles Booster? Doctors Explain What to Know About Side Effects, Timing, and More - Prevention",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0R5T21kVTNDUW5SQm1nNUp1MVVXNk9Wbnc1RHJSZHpvYk50Ukd3MTdpNmF2LUNQMldSb3RROUp4c2g2U2daY0JDVDZEYzlScWlqZ1lDcXd6XzNKbnFIV1drdms0VG5yZnVIb1plWUlPWURXYXpUTnJaOW5IeG1EWFNBOFphTXpUYVE?oc=5",
       "pubDate": "Mon, 30 Nov 2026 12:21:25 GMT",
@@ -489,6 +615,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Boosters And Zero Doses: Who Should Consider An Extra MMR Shot? - Optometry Advisor",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFhBLWx2TTQ1eHdwZ3pfcU82WTQ5cHNOd25zeUlXbFFhV3FTcXJQZnk0TGJ0Tm1iZFhYNy1lbjlEYzg3VTl1UHBDMVpMbG1VQTkyMmtnbGVzM09vS3VpTEF1MkxPNWdZczBVbDM1Z3FOajlSZGZzN3N3NlJPa2dWb1JYMUluajluSXRFMXFXSlViVXA1S2NOem9JVHlkT1NwelE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
+      "description": "Boosters And Zero Doses: Who Should Consider An Extra MMR Shot? Optometry Advisor",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles response in Wood County took teamwork, long hours and a good plan in place - BG Independent News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDViN0JuRl9NOTdmcnFERGk2Z0JIV1RXajJ5MW9KcWZhYUEyOUtmeWpEb1FtSVM3WnU4YVFTM0otQ3lEbHNubF9qTlpmT3ZqVlRSRmtPUUR2amdnOVE3Vl9mNDhvUWllS1pDYm83ZGpqUlRzMVZtaUt1eHlxTk02S0NMM1ROWW56dDBFaVRHTk9DbnEyOGtYVENjV1RWb2hOdzRTOHZYOHNyb1ZEc1I1OXpZbw?oc=5",
       "pubDate": "Mon, 30 Nov 2026 04:45:53 GMT",
@@ -498,10 +633,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Webster County Health Unit reports first measles case - KY3",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3JwSkVfd1ZWQ0ZYNnFJOFc3R2h1dVdiS1BWeFZ1dFlHS0NfdzlkR0VaWWVxd1hacXRyVldYa3BYbDA2dEtIOFM4eUwtandmeUdVVGRtVkJaRmlEVjNVTGx2aWhOczRuR2ZNRHl1NFpMMGJtaUtvRjZIRjlhZHV4OFdXNEFuOUJ1Q0V3RFhn0gGiAUFVX3lxTE91ZFlXRVJoWWh1U1oyTlhRNE9hRzlBMGhBUVpPMFFkWVgyaTFRVHNDNlZsM1ZseFJiSXdqUXF3MVJfeUNBejlMSHc0SzRUNFd3WmtIOTNVSHlvcG1OWDdRMTNqZ2hMcFNXclQ3dmJTaHdFR1dETlR6d3ZQTDIzdnRFWExtQ0FHb05XNkZjNjgyTWpXb2dmdUNSU1REUVZQQ0lndw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 22:12:00 GMT",
+      "description": "Webster County Health Unit reports first measles case KY3",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Meadville Medical Center warns ED visitors of potential measles exposure - WJET/WFXP/YourErie.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT01yVnNRZk05WEREYmZDZjhxcjlyemsydktRVUY3S0dXc0JYNnBkVXI0QVI4LUJhT2dDN0wySjFnVDMwN3o5cHEyWnBBb19pQjl6eTY0TWdLWE9pSFhLcWJDX3NqMVRuNGlpQ0huSUEtWWhyNnFfVnBuVzZJY0tmOWpkdUIwSThCNm0zWVlyXzZYblllelQ4R2ItcXJHcS0wOXd1Z3dqTVNmZzlRRnpjaEI0RUbSAboBQVVfeXFMUFpVV2FIWVV0LV92ZEtielhueUhDYjd6YTJiMjN0R3RPLVRST0cxWmRrNUoweTRhUjFTZVhSaUg3OHlrQXBDNGF4UGloMGgxLUdDUFJkTE5sUFBUalBHNXJ4amI4S1pmSTJoR3kyVndNdk5XdElYal83MG4xUS1ZNDRzUUhDdjdPUEdabWFqNG5kdnF0YzZELWRqVVA4Tm1qTnBnN2lSZ3pVdzg3eThlemhEcHYzSXVTUWh3?oc=5",
       "pubDate": "Sun, 29 Nov 2026 21:23:47 GMT",
       "description": "Meadville Medical Center warns ED visitors of potential measles exposure WJET/WFXP/YourErie.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Tracking measles cases in the United States - KSL",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 23:14:24 GMT",
+      "description": "Tracking measles cases in the United States KSL",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -543,6 +696,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Measles is no longer considered eliminated in the US and Mexico - cherokeephoenix.org",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUTZzWU5wYUhuSDJBS21fNmJTdXpyS2s5R29rVV9nQ2dnTENaVExSc0dnWlBUcHBIUldIc2wwT2VrTGVBZjh5blFiTk0zemtkTnN6SVh1UFhXTXZlZ2hxQ0xxNzcyOXREVTkzS0l2ckNpeWUxLUltN2tRNFo3SWM2b08temxhMldPQnZ0dXY1UzFwMGtCa3diV0VIM2xJSFgtczVYcGdYQnBqU2F0NS1FVUh1alBpZmFnMF90c2Jwd191UFZaRF9ubUFhX080ZzhiMkQtYUdkdVZRRVpqWGtmVHpNTkMzU2c?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 19:30:00 GMT",
+      "description": "Measles is no longer considered eliminated in the US and Mexico cherokeephoenix.org",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "WHO sounds alarm as measles fight falters - Courthouse News",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xaFQzcWE3OHFwMjQ4YnQ5ZkZoV0Zxc1JIcHN5cl9DNnRNSVZmMk5hc3ZrSFRkZ2RzUDE4LUtDYXJfY0xWaHUzV0xXTWZoSHdMeExkX0p2by1mbFJnM0ktczRiNW9KeF9fbExTNGp1RXg3YTdnRFY2X044d1pWZw?oc=5",
       "pubDate": "Fri, 27 Nov 2026 19:00:34 GMT",
@@ -561,19 +723,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Global Measles Vaccine Coverage Remains Fragile, Even as Global Deaths Hit Historic Low - Health Policy Watch",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDUxX0V1eDIwQlFzWmtJbGZkTUNxTDdGTktKTWpaUzQxNTNrSENjV18wTHlaMHpUZUh2eE1CQ0RsZXQySHBrZzZQRDJEd2JNczk0Mldfc0hQWkVCNFF6NWotVndkUHNCY0ExOEY2MzNOVVhOWjRpX3FiUUhlaE9VNHJxWUx5cTZvY2RzVGllYVlVbXZwck40anhMd1F2QlFwRWpyNUJSTGU5R3M?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 17:45:40 GMT",
-      "description": "Global Measles Vaccine Coverage Remains Fragile, Even as Global Deaths Hit Historic Low Health Policy Watch",
+      "title": "Wastewater sequencing enables scalable measles surveillance - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83b2RlRWo2aUxuMnRXTTR2cXF6cGw2bXZYTnMtUUhrSkNzNy0xVlgzaTZaZlBZb243T0VoUHNYaVpEYzFaTThyVzlMekJ0cTFyZ3V4eHY4eklqVWlEc2NB?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 18:22:53 GMT",
+      "description": "Wastewater sequencing enables scalable measles surveillance Nature",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Catawba County child’s ‘possible’ positive measles test linked to vaccination, officials say - WBTV",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdWFuSTFvSnJDd2tiNWdOa0M3TVhqZXAxWVpxUnUwWkZjTlFiYXpXaVVYQnJqc3AtT1IwN05kY2VwYTZUbDVFTlpRV280ZXlWMklPMnRWRFREX0lUYVYyMDlYQm90RE5xQzVXRFpkWUV4LXBmT3gxSFZXWTFfLUNtWmtQTDJraWQwd2V3Uk56SWdSVGRuSHFVTXQ2Z3pkNkpIY1dheXUzM1FWMXp5T2fSAcIBQVVfeXFMUHpIVnJqWFpLTlYwckFDTjVtV1Y4UmFYZkNHa0U0RDZQV0FFOUVnczVIVG9NZHVVQUlQUXdwai1QVGVOejF3Z1hQUXZIbks0SUVVVk9POTdKVE41YlJoOWk4MXdkNjFYY195TFpqQWUzLXB3Z21LV2p0Z1dPTGZCLWp2RTdvdC0zY1pxZlYtV29ENzhXcUE1OVpFUkZySExzdnJDVjVfV3VjRG5FeE5WNnMzWWpUZVBYbnFET0VmTWRqYkE?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 16:28:00 GMT",
-      "description": "Catawba County child’s ‘possible’ positive measles test linked to vaccination, officials say WBTV",
+      "title": "Global Measles Vaccine Coverage Remains Fragile, Even as Global Deaths Hit Historic Low - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObDUxX0V1eDIwQlFzWmtJbGZkTUNxTDdGTktKTWpaUzQxNTNrSENjV18wTHlaMHpUZUh2eE1CQ0RsZXQySHBrZzZQRDJEd2JNczk0Mldfc0hQWkVCNFF6NWotVndkUHNCY0ExOEY2MzNOVVhOWjRpX3FiUUhlaE9VNHJxWUx5cTZvY2RzVGllYVlVbXZwck40anhMd1F2QlFwRWpyNUJSTGU5R3M?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 17:45:40 GMT",
+      "description": "Global Measles Vaccine Coverage Remains Fragile, Even as Global Deaths Hit Historic Low Health Policy Watch",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -588,19 +750,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "New Ohio measles cases this week nearly match total from 2025 - The Columbus Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVW1NaHozLThscFFFeUxUaXNpZnFQXzVObGY3bC1ZNFZ3ZDEyaW5ZRDR5VFRQX3JjQ3VTM0hXRmxwTFd2cWJPcTJjd0w5a00xbWZwaGRzT2N2c2M2STRULVRUNTg5c3NPbzZxaUZKWHlsYnc0RzhZWUp6a2swbEFhT1BaLWsxemFiS1E4a05fcC1lbjVvQXgtOHk3LVJRT3k0aTlWZEU2bGtOWkU?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 15:02:00 GMT",
-      "description": "New Ohio measles cases this week nearly match total from 2025 The Columbus Dispatch",
+      "title": "Nonmedical Vaccine Exemptions Linked to County Measles Outbreaks - Contagion Live",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2s3eUI2em9wOEZlWmdRN1FsOTBSb3JHOThNQklDSW9HbEpvVXR3SFU1dzhiVEdXTHpDOU4zX19JaGV1dEZ0SVRDMXJ6QXdjNzk0OWh2ZFFPenBNUUlMOFNXSTFaLXN1U3VxS3lnWmVxUF9zc3NFQVFhMmpCZzZ1WTZVcWtJMGVndl9EbUhXbkZCQmJRdF9wankxSUtrdTRJ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 13:22:57 GMT",
+      "description": "Nonmedical Vaccine Exemptions Linked to County Measles Outbreaks Contagion Live",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Nonmedical Vaccine Exemptions Linked to County Measles Outbreaks - Contagion Live",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2s3eUI2em9wOEZlWmdRN1FsOTBSb3JHOThNQklDSW9HbEpvVXR3SFU1dzhiVEdXTHpDOU4zX19JaGV1dEZ0SVRDMXJ6QXdjNzk0OWh2ZFFPenBNUUlMOFNXSTFaLXN1U3VxS3lnWmVxUF9zc3NFQVFhMmpCZzZ1WTZVcWtJMGVndl9EbUhXbkZCQmJRdF9wankxSUtrdTRJ?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 13:22:57 GMT",
-      "description": "Nonmedical Vaccine Exemptions Linked to County Measles Outbreaks Contagion Live",
+      "title": "Virginia health officials say communities have ‘stepped up’ to combat measles uptick - Virginia Mercury",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbkMwSFhFQ3hBa0pqYXllWXh0ekxTdVppR050RVFKd0hvV2FMV29MVVV5NDJlUWoydk9mSmxWWWxrRVlwbUFhSTdrZkNDYzFVdTBZYjRqcG91V0FULTBIWGwwMTNwV0J3MnZteFJFaXVpYUNJMVBmSkhncVlIb3pHUlJVVVozb3VGOFNCOWZFeE45UlMwTHNXYTJsTVVtTTlyMXRld2pwNXl0SVl5UGMzejBGQ1piaVBXaUo3aGV2SQ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 10:23:47 GMT",
+      "description": "Virginia health officials say communities have ‘stepped up’ to combat measles uptick Virginia Mercury",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -624,55 +786,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "What parents need to know as US loses measles elimination status - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXFzTGVaQlFTZGRSa1V0WDdTbWRrWlo0RkY0WWg4cF9HRlFOMDJScmtPMlFHNTBVSVJHeE4yTFdXWWN4ZUF2TmlabUtxYTVJYVRIdTZpVUhRaG1SS2tuNUZXVUVFOGM3ZXNGbHBWb2cwZzdHUXppSlZ3dWplVUhVZkRYMDhTdlVMa3dxbDkyX1_SAZYBQVVfeXFMTjNJckRESmRsWEFCYXVMb3RqamxPeHkyVHhuSjVWVVVhVXB4SEVFN3BGNGllQjU1QWhOSWc4cWd1YTUyV0VFN2dZcExjNlloaXlhRXhfak16d1g5ck1LUzhjTlpOZy14a2w1Xy1pWlhSM3FxNHVRMnZUbGZYdHZReHV4VzNXRFlicW5RVl9GdjlCZFZhRWdn?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 22:50:43 GMT",
-      "description": "What parents need to know as US loses measles elimination status ABC News - Breaking News, Latest News and Videos",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 16:38:00 GMT",
-      "description": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status U.S. News & World Report",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Why are health experts concerned about rising measles cases in the United States? - VCU Health",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUVvc1dkdlNBZEFaV2t3eWdMUGhwRHphUlVJeThkLXlnOVYyMWprMnMwNnc3M0xTMGVSN1Nna3hSX2VNaDVvM24wRVB1ZjljUERRUVZIQXhMZ3VCaGdsaFZJYnY4WGVsVWlGdWNjNUUycDlRTHZNMzdMLWlidmhoZEdWQUNfWTZxNFBPczc0eHRlUTZsNE12N1NGWXlZekFmRkRvQjBEbC1KVDh0SFBKTUZn?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 15:31:50 GMT",
-      "description": "Why are health experts concerned about rising measles cases in the United States? VCU Health",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "description": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin confirms its 3rd measles-related death as its 2026 case count reaches 920 - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkh3c3RFaW9zYmZPbEJfOHNMNkdlekhxb2gzNDZPUXc3amlkcmp6SUpHeThTWHlGV0Q2ZVpXbXZQRHdzazFxSTFHTnZpOVJSWE05dlRmd2hHZVAtRVRSaTFMaW0wc3diN0tITFE2dFRRWW1Ja1VNb3pwX0pMLVprYXJoVXFMOXBCMUlxYlRwU2ZUUENCZFMzQWs3NFFjVVEwYUFSUG5TWVRuOWxYdzhQMlZBSlA4QQ?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 22:55:33 GMT",
-      "description": "Wisconsin confirms its 3rd measles-related death as its 2026 case count reaches 920 CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "What the Return of Measles Means for the U.S. - Time Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDFQVFlfWVFkY3lNYzN5ZFhjclNNQXQ5TkNwcE9xMEhScFpiX0dFY3JHSVhra3BLYnl4ZVN6clFLR21saWtvalFkb2RPMjVpWi1HQVpUNlFPZkxLM1JYVmVWLXdHWU1VRE9GRFRicmlTbVRSSDlKTVJxMXZpZVQ4VVhXOTM2QQ?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 12:00:03 GMT",
-      "description": "What the Return of Measles Means for the U.S. Time Magazine",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
