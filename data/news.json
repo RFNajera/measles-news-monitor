@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02T00:45:43.416Z",
-  "itemCount": 89,
+  "updatedAt": "2026-12-02T01:27:14.695Z",
+  "itemCount": 90,
   "items": [
     {
       "title": "Were you in these six places? Maryland officials worry about measles spread. - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NST0VyeXZJQ0QwQ1NrSThtdTNQSGZYOHlqc2o5VXJ4WkthUDhOX1l2d3docTVSbzB1NllHWVR3M0pzWjA5U0w5YjZyVHU0RUZKd3lUc2xkVGh2S3BBOEQwRktuaHFyemlsUEVUdUVEanh4VE9wS3hLeHhDOGVHd1J2bWhNY3RGclB6empLcWVYdFk5Uy0yMG1YRWtxTHZOelpZaVJ0bw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 00:29:40 GMT",
-      "description": "Were you in these six places? Maryland officials worry about measles spread. The Washington Post Baltimore's Mobtown Ballroom announces potential measles exposure CBS News Baltimore City confirms 3 measles cases after exposure alert WBAL-TV",
+      "pubDate": "Wed, 02 Dec 2026 01:14:17 GMT",
+      "description": "Were you in these six places? Maryland officials worry about measles spread. The Washington Post Baltimore's Mobtown Ballroom announces potential measles exposure CBS News Measles exposure at Mobtown Ballroom in Baltimore Baltimore Fishbowl",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -16,6 +16,15 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVZockp6ZWNYXzVuRTFFWW5FM215ZEFzdV92OWxjSzB4SG5vc2tHV0FObzRxdTNjby1KUnFtTFJXY2NWanN6WUdnVHJTMzhtR3djdnhmQ1ljZXo5XzRkRFdFVVB0d09XVVRYTjg0cDQzVzl5NzV0RGxXOTQ0SkV1NW9vWFVSNWw3eVNkbWlqeXRmYXJaWnRSQlRGQ24zR2c0djFZR2REeUtxNk9YLWJGclZJV1EybkxsQ3A0bA?oc=5",
       "pubDate": "Wed, 02 Dec 2026 00:26:00 GMT",
       "description": "Defiance County Health Department confirms measles case WTOL",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Expert warns measles can spread like wildfire as Texas school reports just 43% vaccination rate - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tzVlF6LVJocTdKa1haRUlYdFl5VmkzWnBXVnFqdlJoRWhVWnljMU1Ya1FXemFQM0R1YWZYQktFcmJCZnpSLXR6Y2dNQmNMTm5Ja29fNjdlQzR2cExTSW1uZlZ4aHg0dFZvTU9BYTd6VUs5X2RVUTBBbXVTNHRORkZVcWppWVJQa241WU1yZFJ2MnEt?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:24:00 GMT",
+      "description": "Expert warns measles can spread like wildfire as Texas school reports just 43% vaccination rate Yahoo",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -66,15 +75,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk9LcGp2WkNEUVp3TlkyX2cyZ3RYZXdCdVBWaGpYV2xtTzVFblc3M1ZXY1hDQ1psSnhjaGJvWUJBT3ptVW1Pdk5ZLWNmN0tiNmhlcmVYQlRrYmFDeFk3QVN4MEJaQVVtWjVsTS1iX2V6S0Y0ZHA1MU9UNXFsZjhGdHlwSEE4dk54TVR0OE9hUGdaZHUxMjB1LXcyYW9kR1lSM1RIWmM0RjlZUXdXMTR4YkdOV1lxTnBR?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 23:34:09 GMT",
-      "description": "US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Walz urges Minnesotans to get vaccinated as measles cases hit 228 - CBS News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS3JPZnhtN2R4UXdRdEM0QmNLcFcxQjVNbVJjTWdoM1pVT1JyNWE3US1IRmQ3aUlKNjNqTXdiNHFzOWtqSThIdTNQazhYVjhVTkVvbXdWZjBvOHJXbm5kWlpsSDBiaDI1ZEIzbktFek9ta0tCLVloQkVocncxZzlpZXlQSmZPVGltbjhfLUFhUHUzeFpYNk42MWREdzNCOEFkZzRrMUhVczl3dw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 23:26:00 GMT",
@@ -93,10 +93,37 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Walz takes shots at RFK, vaccine skeptics after getting his shots - Star Tribune",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHlDNVhCV1NQd25OazA5eElfZ3F3SEF3STRKcDFQRFlKTjJJWEE0ai0teWx6TEZUcGNhWXdZVElEQlJSUktDMkt0b2NNelN4UlNyVXpNZGZxMktJTjRvM19LRFpIdWZkSU4zc2FoakFyS0NSZG16U09nYU82eFlvdmhmUnRjRmo0N21zcmFDNXZTdFpqdFV2cHFIdw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 23:15:00 GMT",
+      "description": "Walz takes shots at RFK, vaccine skeptics after getting his shots Star Tribune",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "First newborn dies of congenital measles in the U.S. as cases surge in Wisconsin - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 23:14:26 GMT",
+      "description": "First newborn dies of congenital measles in the U.S. as cases surge in Wisconsin NBC News Fourth death from measles reported in Wisconsin; Jefferson County reports 1st case WISN US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality Reuters",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "4th Measles Death in Wisconsin Confirmed - news8000.com",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNek5uVGhtUFpHc05LLXhwTE1FdHFNZm80ZGpOazFLNVlTZ0o0b19lTlFDV3F0RElpVzdIU0lmS1c0UlZ6MUdIQV92ZG5BVzNxRUtCMlUxS0t5X2hjSmR2Z3Y1YXp0cU9qN2pJS2hqbzhNZ3dZa0VUZ0VXVHVlZ1Vvb21VbWp6WDVrc2djUUZsM2M5VkFjRW40cnlVTl91Ym5IaWdiMUhfeU5RVXVhYjI1Qm00VHEtMEVLWlE?oc=5",
       "pubDate": "Tue, 01 Dec 2026 23:08:00 GMT",
       "description": "4th Measles Death in Wisconsin Confirmed news8000.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin confirms 4th measles death - WMTV 15 NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWZDQmdqN2UwYUtLOWt5dXZtS1dyTllvcDZkV2hCeUpaRURzWjdPSG5PNUwxeWFoM21oVGFwNWU0RTU5RTcwcTNsQldxY2dGRHU2Z1ZmWVc0Qi1TUjNxTDdaY3I0dmI1ZTBXZ3ZLak8xWE9JVmJZNUlVc0hDSVlDNU1GZ2kteTVw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 22:52:00 GMT",
+      "description": "Wisconsin confirms 4th measles death WMTV 15 NEWS",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -156,6 +183,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Walz rolls up his sleeves for flu, COVID-19 vaccines, and speaks on measles vaccination rates - Northern News Now",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT1lDWVRXT2xxSUZ2azRzV1JUdnh0U2xwMDNWVDhrSFpTZW5tN0ZzYWQ5c3NZYkxxaXRxV0xMVS1oWVhwRWJBX0dtRmpRbWJsUjhVLU9xXzJwdS1tZVZFMHlXUkwtOVhMRl9TZkR4YVgzNHRBTkFWa0RvcnFvbzNZSmVDeUhYUm43U2NEZTI5Q2RGM1NfSUxPUVEzdm9oVVdBa0c1QS00Mkl6RFFMRUo2dWVqaUhkbl9GVUdyRC1rQVZ3UQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 22:09:00 GMT",
+      "description": "Walz rolls up his sleeves for flu, COVID-19 vaccines, and speaks on measles vaccination rates Northern News Now",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Grant County infant becomes Wisconsin’s fourth measles death as number of cases surpasses 1,000 - TMJ4 News",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZEJlNDlMck1wRXJUWE55NEpDODB5LUlNSzBkMEpSYTJVVnJuMndpRDh2QnU0b2dseWxSMy02cmswcDVNaXVua1NwZHloRVJZN2c1MFJ5WVMybHdlREV6S0ZqUzhnRnYwbkFqaUVzaFFmbDBBZEtKTnBOSHhRbUlCRE1CeTBHMUlZeVlLeVRsRFVJNGZweEdyMmJ4SkdYSHN6M1dqX0p6Z2psWHlpTDE3dVVnMkNwOF92NUpCVFE0aWxXTnZXbTF1Z2pLa3M?oc=5",
       "pubDate": "Tue, 01 Dec 2026 22:08:58 GMT",
@@ -178,6 +214,15 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1ZBd3dBb3lTNElxbDR4akxHRE5SMThKdlpnOXlWM25OTEktMmpjSk1nRV9NMGx6Z3g5SWR4ck1yak9VTDBCWjdDNEYxMm9qRld1SENlZUhZRzVaSlVaWVlTcWR5TWZpWW9GMUZJUVZOSXNkNzBURDV4bkVGRnpBMHNHTFlUVEVNN3c?oc=5",
       "pubDate": "Tue, 01 Dec 2026 22:05:30 GMT",
       "description": "Infant dies of congenital measles in growing Wisconsin outbreak WPR",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles cases rise to eight in Schuylkill County, with holiday season expected to bring more - Republican Herald",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0dFOGRMYmduc2E1VlV6RWdxRmxnenJfV2FmUFY5YUhPWU9neWRPMTdNclhjam04a0tKclVBcGpkU3UxcWg5Ync4N0o4dzJLZXUwaUFURW1mczdUTVNuRVBDQUtnUFY4TFVzZXJSRjVfajQ1NUNTMjQxbnRxRWxiOElwM29GQjdabGx5LTg5N3ktcm9SOEtUbHNhampLb2FtYjg1T1FQalZHZVI1dEVBMnNFU3JCbXdhLWZjMllRVzAyUE8wTm8xT1U3LTJXa0hkVGc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 22:05:25 GMT",
+      "description": "Measles cases rise to eight in Schuylkill County, with holiday season expected to bring more Republican Herald",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -210,6 +255,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "18 workers possibly exposed to measles in University Hospital ER - ABC17NEWS",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09sTmlTVE9TNTJLa0dFSHNabkRmVDRLMWFXZXpZRlVJM2V3bjdGSW5vR1VybGxLd2xUMGhzQ0FSUC02dmJLcTNaa3kzOHQ2cDBUUmlTNkJCM05Tdl9Bbzk2ZkFVS3dmX3JQWHN6UndFekxsemNsOVlWN1lpXzQzTXQwbmVfVUVSZm1uZ01iZHVWQ2lqd29veUJwMndRQnF2Um80VmVSdXZtdEtTSVhKVUVB?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 21:28:24 GMT",
+      "description": "18 workers possibly exposed to measles in University Hospital ER ABC17NEWS",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Wisconsin reports fourth measles-related death as outbreak surpasses 1,100 cases - Northern News Now",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkhyNUlndnNoQV9NZmdPNFZmV3V5LWNYUlpadWNZbTVDa3RhTTRiWlVBeVVUUEp3eXZuTUFmUktuVUdJalVTbnQwUVA4UjJsQUpXTk9GTjM5bld3TWUyVi04X0pPaHZnOWNyUVBMdVl5N01FdnpXdHhYcUtsWWNFaFRPSVpEWEVXNFlnSElBaGxYdmtJczVxV1kwenMybUwtSmM4aHFkaEM1R2pnNEJEWEZRT3k4MmNtYUdWbw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 21:27:00 GMT",
@@ -223,15 +277,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3d3al85emNRUk5yRU0xTmliNk1JMmJscmhmVl9jSFMwRWQ3ZmlmX0QxdFMxUmhVY1UwVmprZmdGbDM1eTVvSUJTWVRhVjU5aDczV3dqTVJtZUdxNDhHbkVON3M2X3hBTXhWR0lVcVN2S1RLelNidFFfOTFuOGZMOXBucU1xSUxHWkh6LVdLWExUcEhZRjRUU2N5dE1DWGl1akxNWGFNTmRuS0lETzRTRWhKY2cwVTRNVTRfSTc4TEt0ZGUzaWcwamF3?oc=5",
       "pubDate": "Tue, 01 Dec 2026 21:25:33 GMT",
       "description": "DHS: Infant dies in Wisconsin from measles contracted by mother during pregnancy kare11.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "18 workers possibly exposed to measles in University Hospital ER - ABC17NEWS",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT09sTmlTVE9TNTJLa0dFSHNabkRmVDRLMWFXZXpZRlVJM2V3bjdGSW5vR1VybGxLd2xUMGhzQ0FSUC02dmJLcTNaa3kzOHQ2cDBUUmlTNkJCM05Tdl9Bbzk2ZkFVS3dmX3JQWHN6UndFekxsemNsOVlWN1lpXzQzTXQwbmVfVUVSZm1uZ01iZHVWQ2lqd29veUJwMndRQnF2Um80VmVSdXZtdEtTSVhKVUVB?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 21:22:30 GMT",
-      "description": "18 workers possibly exposed to measles in University Hospital ER ABC17NEWS",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -283,7 +328,7 @@
     },
     {
       "title": "Jefferson County confirms first measles case of year, lists exposure locations - WMTV 15 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVNMmEwdmc0MUM4Q29qbTI1eG92TlF3Mk9QNExBREVSWHE2bTF1TlBydW0zQjZTakxNOTNJOVZSNUxSVXh6NmMwYWRJMXlxeFZjeXEzbWdfYzNNSDc1Q0pucTlUS3ctazNrdUt3NTBrZC1TRnF4SlVSUFlCak1VOERUZzdwRFdrQzByMDZzMVdOWUpHQTE4SGZYc1g4dmdRUC1zQkg3RmtTTjZuR1JFaHBWWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVNMmEwdmc0MUM4Q29qbTI1eG92TlF3Mk9QNExBREVSWHE2bTF1TlBydW0zQjZTakxNOTNJOVZSNUxSVXh6NmMwYWRJMXlxeFZjeXEzbWdfYzNNSDc1Q0pucTlUS3ctazNrdUt3NTBrZC1TRnF4SlVSUFlCak1VOERUZzdwRFdrQzByMDZzMVdOWUpHQTE4SGZYc1g4dmdRUC1zQkg3RmtTTjZuR1JFaHBWWdIBxwFBVV95cUxOaWw2bmhLZTlTMXlSY292bVhYdXM2RDdqcndaQmUtRzk5TDFqYWVCUnUyUmhzWXc0NmstQ0R1Y00tNnQxNVBCaVNibHozRC1iNElQcEcyYkE5SU9fRmZOOWpadUdLb3hGeU02VC1PbHhKYWFRQlRNVHY3Znh2VTNselhPS195TUh1WkxVOHl3UDhxUnRPZjk4RVBqNWc5MEs0UkRjV1p5QUNuXzBhRi1PWU1IQmk4bTdfdDI2WGJUZnU3SmpBZnBR?oc=5",
       "pubDate": "Tue, 01 Dec 2026 21:06:00 GMT",
       "description": "Jefferson County confirms first measles case of year, lists exposure locations WMTV 15 NEWS",
       "source": "news.google.com",
@@ -340,6 +385,15 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2Zsck50QVhCVEo2X3EtVkJuanpLdEtwNEthSkJpc2lOLUVmWHRaZ1dTaW1INkJPRXpFMHZzWUljcnZ0cEhaalZvOGpINkk1VUxSNXFyNzlfOGpqd0VwbXUzRWtiWlMzS2Z0RjhCUmxTTDVSd0hyZXZRdGFqX05vN0ljSzZMTmNRWUlaZTRPbzduWXRhUXZucUg5Ty1JRkU?oc=5",
       "pubDate": "Tue, 01 Dec 2026 20:53:00 GMT",
       "description": "Wisconsin health officials confirm fourth measles death this year KCRG",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Everything you need to know about measles - Milwaukee Journal Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdS1acEtoVVFNdUIwcm95UFNvVGs1TVJaVVRxYjhIU3dEUEt4dldsb293WXVKc1JYYmZJRjQ5SHQ3VlloNEdlT2N2TmhvSGhGYWdxWWozT1FJbEhVM1pLS2xURHFiemNCTEdsNGozNmU2YmxSeUdQaEd5QjZEQ0RBRjBuVWVUVkNHcXY4N2U0U29VMjJDQlVDMkxadDdkSy1JcE1vXzV3?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 20:51:33 GMT",
+      "description": "Everything you need to know about measles Milwaukee Journal Sentinel",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -453,15 +507,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin confirms 4th measles death - WMTV 15 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ljWWNmTzFlUENNNVFYRHhFaGtTVGFLNlVwX3d4YV9BdWd1OE5DUzFkcGJVT1REMngzWmprdlNPSVlJd3hCZWw0MnJQUVcybDdqNGFUZE1ndlpZaGlCTjdVa3M3R016OG0xUGQ3WGFaal92bEJBakQ5Snl1ZTBaeNIBlAFBVV95cUxPQ1pEZlZDdk1iQkNLcURvaXNCN1hHaElKWDY2VWdMSm1Ic1RIVnV1TXRSZXhkVjJyd2EyYWM0MDQzSGVLT211R1pfTS1oVGVtN3BUR20zZXVtYnBNeTJpYmozdWNJRHl1c0hoUXQzanlIWDJpYnp3aTZWbnpqVERvYXZhMmlMMjRhUW1mUW5XSGdUY1dr?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 20:20:00 GMT",
-      "description": "Wisconsin confirms 4th measles death WMTV 15 NEWS Fourth death from measles reported in Wisconsin; Jefferson County reports 1st case WISN First newborn dies of congenital measles in the U.S. as cases surge in Wisconsin NBC News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Babies at high risk for measles exposure can get early dose of vaccine - Milwaukee Journal Sentinel",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajFGUVljU2FCMW9jdGhjV1p5N1hqZU42LU9rS1RyeklQaU9Zem85YTNWOVlSTUVmSFBqa0x6V3dLRXVBSWFIbmNHTGRsWHhvTlB3aHhMQjlPSERwV014OVdCS0tlVEZrM0ZwTDZwWlhyZktneVNzblg5T2tsU3BlZFgzNElsM1E5TFV3OHNLSUlPUUdOZC1sM1VqTU1Ya0hycktKUjJB?oc=5",
       "pubDate": "Tue, 01 Dec 2026 20:17:16 GMT",
@@ -480,15 +525,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles cases rise to eight in Schuylkill County, with holiday season expected to bring more - Republican Herald",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0dFOGRMYmduc2E1VlV6RWdxRmxnenJfV2FmUFY5YUhPWU9neWRPMTdNclhjam04a0tKclVBcGpkU3UxcWg5Ync4N0o4dzJLZXUwaUFURW1mczdUTVNuRVBDQUtnUFY4TFVzZXJSRjVfajQ1NUNTMjQxbnRxRWxiOElwM29GQjdabGx5LTg5N3ktcm9SOEtUbHNhampLb2FtYjg1T1FQalZHZVI1dEVBMnNFU3JCbXdhLWZjMllRVzAyUE8wTm8xT1U3LTJXa0hkVGc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 20:13:04 GMT",
-      "description": "Measles cases rise to eight in Schuylkill County, with holiday season expected to bring more Republican Herald",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Pregnant women with measles have higher risks, can pass to baby - Milwaukee Journal Sentinel",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjR2eVJDcHRHT2FTQTZKdFpjaG5lQ0cwMGdfLVo0M1Q2dFNieFYzdktfNEt4X0xBaUNoejVjLUFCdXE5Z3RaWTNkNjlQV2dUUUZ2MEQyM2J3OWJOTmJlenU3OVZKMV91NzBGVzRZZVFfcmcxcVJuUFVZVG9uOEpQeHB6MVh5b2JQcmQ1LXBsanR5OUVkRmttSVdxYmtTdVhRTnB6R3Jkcw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 20:02:16 GMT",
@@ -498,10 +534,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles cases confirmed in Baltimore area: Were you in these places? - Maryland Daily Record",
+      "title": "MD health officials worry about measles spread after cases confirmed in Baltimore - Maryland Daily Record",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk1iSENOVUQycktUbVZmbFZrQmttajBrRzZ6TDF3R3hTUmlkTkczbTdib3ZsWUI5UlZ1TzlsdTJzUUtSX1NXS1NJa3VWRy1vUzkwN2xON1htVXV1ZjFoNS1jMWRyZXBkajFveGU4Vm1YdXkwdlJvQWNYSXlwbjVIaFAzTGJMWk1mSk5IeDRCbHFGNE1vQ2xYekZ3?oc=5",
       "pubDate": "Tue, 01 Dec 2026 20:02:15 GMT",
-      "description": "Measles cases confirmed in Baltimore area: Were you in these places? Maryland Daily Record",
+      "description": "MD health officials worry about measles spread after cases confirmed in Baltimore Maryland Daily Record",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -534,37 +570,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "This is what adults need to know about measles vaccinations - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVFVLWppUmxZOVRkMjdLMEcwc0JBUVdPTkxDb1J1Z2ZlVm85Q1BKcW9aYm92T0VQUEJyNlg0RERkZWtHYzU5QnlOMTlEenJhdkswd19qUmVGT2RScm5faTRLWXBMclRISHNxWnBTa2dTdERPdFhvS0NZQmtnSk1SWXlreHJVS1NhNDgxa2RranFYMTJQNXp4d1ljeWxuRDBFN2FDbVpYaS1VTlJFS0ZBRkNn?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 17:42:13 GMT",
-      "description": "This is what adults need to know about measles vaccinations Milwaukee Journal Sentinel",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles exposure reported in University Hospital ER - ABC17NEWS",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmlxZldHYkg4a1lXc0NfNmQ1dzhCUkctdllDczlNUmZ0RlVwelBnQ0Jtazl4c3pnT3czS3BpY05VdlNtSWF3RTUyejE5UTJ3bkdLSTl3ZVRKcmVhM0RXVmdpYTNSMEppVkVvU2dVMDExbEpiQkljOEVJR2lJQUZ4cWIyRUxlSjhGek1JbXRFTFVyYW9uX1JFR1NoUlN6cWFB?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:45:10 GMT",
-      "description": "Measles exposure reported in University Hospital ER ABC17NEWS",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Boone County Health Department confirms out-of-county visitor diagnosed with measles - KOMU 8",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRDRDLXluN0FBckpuS1FUejlFNzF1aW9qa29pM3NwZFZPODhmTnpJTDk4V29pOXhYczd5UG5NTjR2a2FEQTB4RGRkSjVhb205N0JmZkRvZElIekZCVVpMemI1TGhYM19DN2hwRmMyY3d5YnhRUy1EcTFSU1FpRnpkYm85SGphRmhoUDNYNDBZa0paMjE5elZuQzZRNk43cV8xZzQ2ZUJZYkl4emVSVjUxSlp1OXhjN1ZJNjNOZzFfRUZxSGtxd0YzS1ZNMGo2SHdONnUwakdrc0gycllITExLT3dqX1hJdHFicENPREltNlBQbWthZVZzeFJMRQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:18:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQWZlbUhBWGVmUFg1blV4ZlM3enpEVk9lQmg0U2s3NWswWFpvUnYzejlfZlR2TzlYaHd0QTZYYzFHWVZralM2cE5McThoRk93R1hRUWc1Z1ZLektrTDhUeXJOcnA4T0h1X1RSc3QtWENpbDlQNnJpNWFrWklGRHROQXJkZnZZVE5nUGhjZjk0ZDlTNlJ1c2dmandLVGJKRDlJMFA0cExaME1yY3M5NTEwMlF4VVRyN0c4NEgtbDlJaXhvWExuSmdNeFBEaG1xTk5MWmI3RENHOEtMTnB0M3k5dnNfUVlOOFBaSEQ3ZEJ1ONIB9AFBVV95cUxNNmphdG1vdzFnM0ZZaWhvRjN2MDBwcmtvd21aMWNpaVU3cS1IYllEZHluUDZvRTRGZlZsOHR0QnBBZGdxdUw1RWw4eDgxdXFFS0xXTWQwNnN5NFlNY3BqOFNnVnZTSU5TN0ZDT1Y3Z1VoWUtyd2UxWjFBSGZLY1EyNThSNTlVZHR3UFBSZnAtb2tnZ3dLVkhGRTJBYWEwSGwxRThCbHRfeEo2aHpTVXUxcHM3SUxKLUx5NlV0Q3hYSFMxVFJvckFsbjczNVMwdThnLUd4UVBzZmJZclpQN2FFZFB2WnFZdWh4VkpsMVRFYnduZkNN?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 18:10:00 GMT",
       "description": "Boone County Health Department confirms out-of-county visitor diagnosed with measles KOMU 8",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Boone County health warns of measles exposure at University Hospital - KRCG",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmZna2NsdFVIcGJURHl4SFUtaUFaYVdFQ2dFVjZ5S01SYnlKQ3E2cG1iaUJNUkl6QTBpeTQ0SEhoT2RSZTh4RmVlRjZtNGtkOWdPeG1CeGJHaHFaQmx3NTZJcElpZmhNSm80NDlFNFNQdm1idTNsaHE1NXNSWTEyNVpxOGFMRGk4TXU5MV9MVGdrcHl1cXg5aGJMV2lCN1U?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:16:40 GMT",
-      "description": "Boone County health warns of measles exposure at University Hospital KRCG",
+      "title": "This is what adults need to know about measles vaccinations - Milwaukee Journal Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVFVLWppUmxZOVRkMjdLMEcwc0JBUVdPTkxDb1J1Z2ZlVm85Q1BKcW9aYm92T0VQUEJyNlg0RERkZWtHYzU5QnlOMTlEenJhdkswd19qUmVGT2RScm5faTRLWXBMclRISHNxWnBTa2dTdERPdFhvS0NZQmtnSk1SWXlreHJVS1NhNDgxa2RranFYMTJQNXp4d1ljeWxuRDBFN2FDbVpYaS1VTlJFS0ZBRkNn?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 17:42:13 GMT",
+      "description": "This is what adults need to know about measles vaccinations Milwaukee Journal Sentinel",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -678,19 +696,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 - The Boston Globe",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 23:35:01 GMT",
-      "description": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 The Boston Globe",
+      "title": "Baltimore City confirms 3 measles cases after exposure alert - WBAL-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRS03Ty16dVhSVTJWeWhWazA3aUhqR0txejktbDh2c0NRTGo1aklmZGF5SHpXWVdheVlxTk4wNHozTndjLVVoZTVxOHpHaEZKZWFRcjYyZHpBWTY0eUExd0RtbGZ5OU1TejRkZC1URTZ5Y2RiYl9qaUpXbzhSWEdUNmw2VnBpNFlWd3hvNGswYmZKVWNMcGJMdmRB?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 01:21:00 GMT",
+      "description": "Baltimore City confirms 3 measles cases after exposure alert WBAL-TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Winona County confirms first measles case of 2026 in unvaccinated adult - news8000.com",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHFyOFVORXB1MEw5dEV0NjR4cjVVV0I0bk15X1R5MWN6eW1VSFdQMTA0TG9NeFRhVEQtZXZNb0ZnOUVmRDh5WkwyMWstVGg2amNDMnhzSll1dkQyVnJ1SEVLNEN4eTlWcUFnU0U3elBrejE4ZUVWOTFfaE5MRGpDUUFzVDdLaXhfOElHRkRpdk05ZXRmSDdfbUNzZnNIZk43SVBvNzBwQlF0bmw0Zno1Y0c3aExQd2JWSmFCOWlZd3hEa2NCXzlfZmlUMTE3SEc1cnZIWXRZd09mc18xOXR2c292LTh5ZlVfbFkxSGJqdFdZWlhRTnc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 23:04:00 GMT",
-      "description": "Winona County confirms first measles case of 2026 in unvaccinated adult news8000.com",
+      "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:35:01 GMT",
+      "description": "Vermont measles outbreak hits 13 cases, state’s worst since 1993 The Boston Globe",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -745,15 +763,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSk43TmU5Y3poa3YwZGZERWJnNmV5STlOczRHaDhIaHlXWkpudVgwNm12djdYc2RMd1dnTHU2T2M1LUlfckh2Z0h2RVAzNDg0Y2lobTBPNE5UbkZic0d3ZXE0ZGN4UlhvQlBMeXdGSmxrTkVsYUh2Q2dLZk91by0yM241UXlRV2VHcnJLYjJ0Uy1zSjlJMEduWTc4X2t4QkNmSUQ5SGVubw?oc=5",
       "pubDate": "Mon, 30 Nov 2026 19:40:00 GMT",
       "description": "Measles scare in Catawba County was vaccine-related, officials say WFAE 90.7",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Five questions about America losing its measles elimination status answered by a TXST virologist - Texas State University",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2lWOEdhc3VDVGJUamtYODVaT044NUpnRUo1VWxIeWhtSkw2WnM3eUpoZ2J3X1RxZldpREY4cG1JODJ0RkJDRnBGZ1NxQnFKOUlkc3RaRjNBYjlSdmhNMDhpajk4dGZ0ZlItUDJUNjJjQWRvT3RFLUQ0TjBiLUhyRkZDVzZwNXBJX2VOU1VkQzNCMEplOUN1RVZiZEFuREtVNEw5QUp5aVJfSWdSNmp5eDR0V2Y?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 18:11:11 GMT",
-      "description": "Five questions about America losing its measles elimination status answered by a TXST virologist Texas State University",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
