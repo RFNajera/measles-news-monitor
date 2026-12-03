@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:26:31.950Z",
+  "updatedAt": "2026-12-03T08:26:37.208Z",
   "itemCount": 96,
   "items": [
     {
@@ -30,6 +30,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Wisconsin Reports First Death From Congenital Measles - Infectious Disease Special Edition",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUJGSXlrVm5uV1ZBSENqMEVnUWU5aWU0bUo2OERxMU1xUU5mcUpGT2JReUxsZW95LWVhMV9WRHo5T0wyd0dyMUU5VlhOaHYyc1lLRFBBZVdFaEluN2xxaUo5MVdSZmVoZjlobm5nWG1taWFkcVA1QktsWmJmMFJSdkc1UEZRSXlzUXgyNGR5d2RvRUZ5eVg2aTBLUjdSamlub0RsLTlhSUNST0tfdG5BNEV3?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 03:12:35 GMT",
+      "description": "Wisconsin Reports First Death From Congenital Measles Infectious Disease Special Edition",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Wisconsin infant dies from rare case of measles contracted in the womb - Scripps News",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3lnQnpyNGxWY2FjUHhuOGhUa2FjX2NORm51QVBZQUxuX3UyQi1PS05RaTliQ0RVTzlHYmgwamdUXzJFXzJmMG5LeFNVZWthQXhMR3BaMkRlSUs5eGFGQW1xSS1tc0YxMnRzdmhmZmFRRjJKaEE5UzJ3cVNqaHBlUmVucktqRE02eUhzSEJLYmtxN0YyZDg1cndDY2ktZEt5VXFNSGVsQW8?oc=5",
       "pubDate": "Thu, 03 Dec 2026 03:04:56 GMT",
@@ -39,28 +48,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles case identified in Douglas County - WCIA.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYlBEN3NPaGtqUS0wX0hFVzg5M1hGT2lERkpvX3pQWkl6WEY5TmllYTFkQU5oT1VvRGQ1YkRhb1g1T09iRy1MMjNTNmFsOFQ3azJFbUMxWWN4Q3dTbU5DNkpHUGtmb05nMkRWaGpuZzJPZFEzMS1Pemdjdkdiek04VTJoRnNuY3JUZTZ30gGQAUFVX3lxTE1wQUFKZ21SYkZYMGg0QUYwVmtOa0RxWGZuT2E5VW5acExGdGNWQ0Iya3NjVHY2Z21NZjFqY3JibkppSnd6RFhUcDV0dnllZDc3N0RaMks5ZUZBdHFHUWhXbXFJQmhlVHY1YS1wM0t1ZVZfOEtYTFpvWEdhTWtoS254eGhnaWpNYkptRDh5bmNZNw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 02:50:50 GMT",
-      "description": "Measles case identified in Douglas County WCIA.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Health officials respond to second measles exposure in Dane County - WKOW",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTI2UjdKNlRhRm04ZURNcGVSX3hGQ3NuSGJINGUzdkNsTldZN1U4aHRDU1J6TnNfX0J6V1o0TUVLV1pDYUFjRmc1aFZsODc0ZUJUNV9CcW9ETl9DZVhCTDA4X2tjYzdUZnNZMW1KRTFxeVZScWtlWXI3eHhTemlpSDFuTExfY0hCQkxVbkdOWjZIS2lrMVc0RkhwVUhENXloanB2TS1vMWc2TlZWLXlGQkI0ZU5UQkdhVG1wZWdpQ2hSNEZCTlBPNVRPd0VOSm5BWjZMdW1UMEZ3QQ?oc=5",
       "pubDate": "Thu, 03 Dec 2026 02:42:00 GMT",
       "description": "Health officials respond to second measles exposure in Dane County WKOW",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin Reports First Death From Congenital Measles - Infectious Disease Special Edition",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUJGSXlrVm5uV1ZBSENqMEVnUWU5aWU0bUo2OERxMU1xUU5mcUpGT2JReUxsZW95LWVhMV9WRHo5T0wyd0dyMUU5VlhOaHYyc1lLRFBBZVdFaEluN2xxaUo5MVdSZmVoZjlobm5nWG1taWFkcVA1QktsWmJmMFJSdkc1UEZRSXlzUXgyNGR5d2RvRUZ5eVg2aTBLUjdSamlub0RsLTlhSUNST0tfdG5BNEV3?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 01:41:15 GMT",
-      "description": "Wisconsin Reports First Death From Congenital Measles Infectious Disease Special Edition",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -129,19 +120,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Fourth death reported in Wisconsin measles outbreak - WORT-FM 89.9",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVVhXM0tzOHZyV0pkNTNmcEo2aG90YmVUM0szbURTT2RuNURvc2VCeHpFaXpyQnJETVctVm55ekJPdHQ2cG8xQjg3bG45Q0tUQVlIZnFpNk5Mdnc5d0VqOVNqbF9YZ1QzWG5rVnJYZGI0OWhBSFFZb1ZRX2M2UlFNTg?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 00:36:10 GMT",
-      "description": "Fourth death reported in Wisconsin measles outbreak WORT-FM 89.9",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Wisconsin reports first congenital measles death this year - The Hill",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
       "pubDate": "Thu, 03 Dec 2026 00:33:00 GMT",
-      "description": "Wisconsin reports first congenital measles death this year The Hill Baby dies of measles, marking fourth deadly case in Wisconsin this year The Guardian Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin NBC News",
+      "description": "Wisconsin reports first congenital measles death this year The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -201,28 +183,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Some adults born before 1989 may have less protection against measles amid outbreaks - WBAL-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cDA4c1Nza0JDR05EdFdzcHpWbkJYNmVNSVFTeE9HbE9aZHJ6X09tUFFia096RzNqSGdURVVKcHlzRWxYNjYyRlNfdHFHNndyak1ySjJWYWNjejhfVUd5MkduVWNZamY1Mi1IYlpIWmxzYzlhUHlfOA?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:33:00 GMT",
-      "description": "Some adults born before 1989 may have less protection against measles amid outbreaks WBAL-TV",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Some adults born before 1989 may have less protection against measles amid outbreaks - WLWT",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNlRVVWYtRWdvMHdsbHlHNWo4SzVmTDVQVnhwUVZ3T2dSS2ZtLUVPamY3UDVFQ1RZWGZhdzNXdEowWFZibFhFWjVUZzdZVUdFdlVpeHkwM3FYUC12Q1gtMkxCUGdCMjJ2QVY3NG1iaW5SRTB6UXc?oc=5",
       "pubDate": "Wed, 02 Dec 2026 23:33:00 GMT",
       "description": "Some adults born before 1989 may have less protection against measles amid outbreaks WLWT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "'Worst year for measles' I Possible outbreak in Niles at church with over 900 members - WZZM13.com",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcWJRbXNrb2VjR2dZZVo2d3VHRmxEWkNJZGhvZmNGRHVBZkR6T3dmaFliMkdyT2VYaVdBWU1KRnRKQ2JHNkFzQ1dORk41eDZVUENUMmtUN0I5cmtPMXo3VnR4VHVhQ2xCT2FaUlhqbUZHdjJLM3NrR1prdUhXdnVPS0U1clp0S3JFc1M2enNjT1BoU3gzQjBWSXV6Y3ZFZnhZTE5HWlV0NVpvTnBic2tUMkRMa2pCc3dmTXZkUVpsN2sxN1JBbGV5NDJDanZYejJ2NjZfUGYwY3BzeVpPNXFlY3owNFVuZ0hVTVdlQXhwU3dhUERzVmdiUmpR?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:33:00 GMT",
-      "description": "'Worst year for measles' I Possible outbreak in Niles at church with over 900 members WZZM13.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -240,16 +204,7 @@
       "title": "CDC head outlines five-point plan to restore US measles elimination status - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZHYkNjai1INnFjbnFYVlliYkxHeE9sMTF1MlRtU1FVNjlfelhOU3JGWGU5VE9BeGxkbFF1bnpkZ3FvT1BtSGVCRlpHUHJ3NERaTmdWUkpyTkEteXl4WEl2LVVVaThuRElaMXQ0SnN0Yno2dVhSd0U2b0RCLWVZZ1RLWkpWeDVhOWU3Uk15bWRLVC1uVjE1RUMyLW9yZ0hOWnE5OXM4ZWc1ckVCem9CV1h2UG42eGlyLUNnSWNSVUN0QQ?oc=5",
       "pubDate": "Wed, 02 Dec 2026 23:25:00 GMT",
-      "description": "CDC head outlines five-point plan to restore US measles elimination status Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Likely more than 2,000 cases of measles in WI - WEAU",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVEJteWxHQXFMOVQ5MnBaSElpYWYxWm9YTnVYQWFKOGN1RXUzcmFuY0ViU1J1YmloWVZTMVNPSUhVaEtxNm1PQ0FubDI3bm1zcjNGU28ySXBRMng2RVp2QWcwNExqbkFkZkt0a3Z1UjUwZTVlWWY0RG9CZWVwcDEtbjFrdw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:18:00 GMT",
-      "description": "Likely more than 2,000 cases of measles in WI WEAU",
+      "description": "CDC head outlines five-point plan to restore US measles elimination status Reuters How many Americans have died of measles? CDC and states disagree on the toll NBC News Some adults born before 1989 may have less protection against measles amid outbreaks WBAL-TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -282,19 +237,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "CDC director says agency will release plan to regain U.S. measles elimination status - STAT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTFXT0ZHNzRHU1l0X1huc3lCUWdlMnVQc0FYWWlqQ1J1bzQ0RzU1eUY1dWYySk05TXRTQ3NzMUhRQmstYVVWX3RkM1JTclI0aUdyMnpua3BRQ3dCYi1QcDN3QzY2Y0g2UmFJc1hoUVpJS0lDQl9fSW43ZTRYSGxuaEVaRWF6RllKX1FzNg?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:03:41 GMT",
-      "description": "CDC director says agency will release plan to regain U.S. measles elimination status STAT",
+      "title": "Measles update: Wisconsin reports congenital measles death; US passes 6,000 cases - Fierce Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGRFaHNqTWtBdkc2NjRDNUV2cnU5S2tteDZHamFJWjNsYkd3UHVoUjh0LWZOcmJhRzZId0ZkSS1pdkNncUp0bENaQjZyRG9PRGR5VW54RmxzeENOMmowWDNZOExSSTFxcEU1YXBzYURCMG1GTy1GenExMVlyVHNXUkltX0Y4WW44cVBRRVRPcHBLaTY0c1NIekc3YXp5Mm5kb1BRNTlRY0Eyc0VRaThrdQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 23:05:03 GMT",
+      "description": "Measles update: Wisconsin reports congenital measles death; US passes 6,000 cases Fierce Healthcare",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "How many Americans have died of measles? CDC and states disagree on the toll - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 22:56:26 GMT",
-      "description": "How many Americans have died of measles? CDC and states disagree on the toll NBC News",
+      "title": "CDC director says agency will release plan to regain U.S. measles elimination status - STAT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTFXT0ZHNzRHU1l0X1huc3lCUWdlMnVQc0FYWWlqQ1J1bzQ0RzU1eUY1dWYySk05TXRTQ3NzMUhRQmstYVVWX3RkM1JTclI0aUdyMnpua3BRQ3dCYi1QcDN3QzY2Y0g2UmFJc1hoUVpJS0lDQl9fSW43ZTRYSGxuaEVaRWF6RllKX1FzNg?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 23:03:41 GMT",
+      "description": "CDC director says agency will release plan to regain U.S. measles elimination status STAT",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -367,15 +322,6 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZG9BVEtsYkh5bmZXNEI4WDZnSjFxYVJmOVd6OF9lNVpXN3g3aks5cWkzNmZMQk42dVM2enB3Z2Y5eEVBNmU5aTk3RkdkRDV5aTNJYklQck5KYjR4bWFDNzVnQ0J0aEVfMjlwRkxIODVZVG5zVDlCbnRqaTUwUzVVT0ZlRUliT2hwR1o0dmpseVN0MGtDbFFoamZCNA?oc=5",
       "pubDate": "Wed, 02 Dec 2026 22:24:19 GMT",
       "description": "Michigan health leaders urge vaccinations as flu, measles, RSV cases on the rise CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles cases on the rise in Virginia - 13newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZUdqQWJEN29KT0p1b1pDQmZoYW1zQVdaOUxwU3dxd2xUVkE2MWlrWmJIMW05aXRKbDJDNUNjQmR4ZU5sOVFpeFVPZ1R2SlF3TVlQNDdMZ20wNHNzZWlRNW1PWkNUZTNsemRUcjg2SkhUcHZ6TG1EQWk4QTBqc2Q5Qi03alJsajZGeXBXaEQwUERCR2xxQldNMUMxUGxCX1Y0N2dDalVwRzdTeGtZZGxuZUExVUxXRDc2U0ZpLVZGYw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 22:24:00 GMT",
-      "description": "Measles cases on the rise in Virginia 13newsnow.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -597,15 +543,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "First measles case confirmed in Langlade County - WSAW",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE5jQ3hVNW00NXpvZXE5TkhCNzR1Q25WUEx2Z1FXSHJXZ2hCVVJrREU5eUpuNUo3bDJBbXoxV1FJWERaalZFMzlKMEFmZll6blE4bUFnTThpd2RTZGx3c2MxeXczcm1ZY29XRWg2YW9Mb1FscUp2aGVwRjBCZFBvSUV1QdIBlwFBVV95cUxOZ05XTWVkeVBhdWlWUDBCWjZhR1V1WGpXa1RXalRkMTlxRWlxLUt1dU13WDhGNERqbkp2am5pOHhnVExESURqLVp0Z1lxeWhEQ1NsenRrdXFwdFJhTUxZbENJTkRoQ3MtbjZhdTNLMElIUGlEaFhqTlRiVVMxa1pzanJsbThsOHhsQkxDZ0NRZkJjZDZzTTZv?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 18:25:00 GMT",
-      "description": "First measles case confirmed in Langlade County WSAW",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Hundreds potentially exposed to measles at southwest Michigan church - FOX 2 Detroit",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVhyaDF1SVZxb01KMnRDRHBRM2ZrVmdGVWtpRlllYkoteDFnM0puTllmMmszMDhYRjQ0cng1ZHlNUkNCWFNqWHA5OEtXekZRSmpSX3RXOEV2UENWdDg0Q1J6TUxIUnAxWmFNX2J2bG43THFKZGdDZ2MxNS1RZ3paNXBPb2ZGTlljTFB5UzR1Zw?oc=5",
       "pubDate": "Wed, 02 Dec 2026 18:16:43 GMT",
@@ -768,6 +705,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Baby dies of measles, marking fourth deadly case in Wisconsin this year - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZk5uREtFNTNKSjU1cUtqamhsbjlPLXlxaVFTRVdBemxvc1J0Mm5kX2RndlhFZ0FTdThXa0tmRnZ4N1JaR1FsMmZRQ2VPeERIOFNCWEEwelE4NWVwc0kwMkdNWnFuUU95QmRBQndBa0ZnRXc0eGpaTVB2Sk80QndtSk9n?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 14:47:00 GMT",
+      "description": "Baby dies of measles, marking fourth deadly case in Wisconsin this year The Guardian",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Wisconsin newborn dies from congenital measles contracted in the womb, health officials say - Fox News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1Q3ODhhRGFpSWl4b050RGxITUVnQ0pyQ0FhYlNIMG5jWWh4cVNGdjZndEFLbjRNX2hzX051LWs4WFNvYzVYckhCMGwxRkYxdERRTDZpemNodGpaQjRJVHdlajhjQ3RVdXJqMWNEYVhQSTVNV1VCd3d3aXUzZE5zdlU5WTlWUjBkT2p4ZFAzNC1BWHVtSE91SnVBei1DWHlzZ2RROFFSTF9sU19YU3fSAbMBQVVfeXFMUDZ6SlFYSFMyRnlnOXZyaFo3NFhnc0w4cGppMGtvV1IzS3M5Wk1HUTFmb2ZlTWVLc01veWVuVjlsODdFU0QxYmRvNGlSWFFpZlhZUmRLMXdyek5PNm1PNzdjNWc4RHVhZzRGbjdSZUJlTlFjMTA5LUtCOWdONVhQSVZWa0ZmdUFQSWdXaEVDUVVBNXFDZXVHWU5wamUwS0xacGpjMWFWOXVrU1ItZnlENVhxTFE?oc=5",
       "pubDate": "Wed, 02 Dec 2026 14:46:26 GMT",
@@ -804,10 +750,28 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Gov. Tim Walz urges Minnesotans to get vaccinated as measles cases hit 228 - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORG1LZ1JEeWdhZFpzUE1rZVZvM2tIZU94Z0lVNEtDUjhOamwtR3BhOG01RUdGelkyZVF1dW1OODgwSnlOMk9obmFNMkVFd3NBNHNhQV83ME5Mc3pFaVBEN1hKZ2xvUm0tbXVGZkoyaGxRZ3VSUVJ5MGdlRWswWWl6b09wdzQtSWI0aXBhc25qcDc3WkZXYXB1bmg4ellhcmRYa1N4ZXV6VTVzQ25Ed0tETFpxSQ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 00:07:26 GMT",
-      "description": "Gov. Tim Walz urges Minnesotans to get vaccinated as measles cases hit 228 CBS News",
+      "title": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWp3d1BDLW1tYkhyOVRxeDVkYXBKTkg4R0ZMaFdzR0VOTjRMNDZ1eTNwMnRCbHdRdGlsblNVSlp2SXRJTENlWUl1Y1dUOWFMV2ltVVFUWno2Qnc4ZlE5dVJUXzFQRGl6cWFVVTRyOWFYT2Jxb1hzYXZtcG5EU1F1QXh2TTEzMUxQZW1MRF9semh6U3YtbGhPZnRob0J4Z9IBowFBVV95cUxPaTZZX0FOWXJuOHp1V2NYQmxrWHRtNGJyYjlUTnlxT0xkbnhreW9EaUR2QTJmbnI4RkNaZTlVNUJEOGllenE3TUdFS0FSWXBPWHJoYjI3cFRTSlRRNHNnUTI5T3g0ZkYtal9aS2l1cFRlN2JKa01OUEdiZjB5NkpkLU9oTUswbGFuSUt3RnNMeGNPRWliZ0VFVV9JeHB5YWdmSzJJ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 03:15:53 GMT",
+      "description": "After US officially loses measles elimination status, RFK Jr. says will 'work to regain' it ABC News - Breaking News, Latest News and Videos",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "What It Took for America to Wipe Out Measles - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LanprM1MtQ0ZhYU5vYnIxTGxaM0wwZmVLbVByeFF1Z25pbHpnSWw1QWdVandsa2NMeUxjMjhoOE54amtveGFMTzlBX0pBa3MwTm9xYXgyX2RvTmk5enhaQVM0a1RJV0p1VGhzanB6VkdseTByLWc?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:06:00 GMT",
+      "description": "What It Took for America to Wipe Out Measles The New York Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 23:14:26 GMT",
+      "description": "Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin NBC News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -840,6 +804,24 @@
       "sourceLabel": "News"
     },
     {
+      "title": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 21:14:43 GMT",
+      "description": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "The Measles Outbreak Is Even Bigger Than You Think – And It’s About to Get Much Worse - Philadelphia Magazine",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVY4RmZFSENmUEFZZmNSZGNwMzVyZWw3REc5Qmh0TlBrRlpVS0VYZTE3dGVjeDk5WHJENVlHM0luZnd3OFAzamZCbTF5eGRYU0VBNUtYRnJBY1FEYmEwazJ1X291dVd4UzRjdXRCemFadjBFejU0TmdxdlhIbGVEYnQ5YU93aGNxd2swS0t1Sld2QQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 20:14:04 GMT",
+      "description": "The Measles Outbreak Is Even Bigger Than You Think – And It’s About to Get Much Worse Philadelphia Magazine",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "‘This feels like early COVID’: Spread of measles felt in Wisconsin hospitals - WPR",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSVHlGcm5Qc2ZIQXRuMEx0X3RRV1pGU2NGQ1c2UUtHeENTSVQ2dmpoSTRubVQxTkZmMnF1aHlLN01kbUY5SHZSSVFDcndPZkMyR3FZV3dEQXhYeEdUaFFnRFE3UkVLUXVXS0trWDFsUmZkZDg?oc=5",
       "pubDate": "Tue, 01 Dec 2026 11:00:00 GMT",
@@ -862,6 +844,24 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOem9kTU5iOEMzb2xjdE92TkszeFp1eVEzMEtxMThGNzM2VnNoRVl0THd0SzVsakRHX0VpME1UVnJudFRhZl9aT3hFa0dvUnNSZzZJMDJYTVpvcUhQSzBrSDEwZEhJOTdyVzFua0duZTIyQ3IyZGs5NHJfX0ZKeS1OZEQ3OGhpbmZs?oc=5",
       "pubDate": "Mon, 30 Nov 2026 14:11:55 GMT",
       "description": "Measles is now endemic in the US. So far, the Pacific Northwest has dodged a major outbreak Oregon Public Broadcasting - OPB",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status - UN News",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 21:55:22 GMT",
+      "description": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status UN News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Historic low in measles deaths, but immunization gaps threaten progress - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW5kVGpfcm0wWUtVQVhMUHlsM0hpcXZoX2gycHRaNkNjWVlaejB0T0M0bmRsRFFqVkF4ZEYyWm9sMF9TYTBJOUlkYWtCTzhLTkF3bWx5aU5UYVl5bkJnb2pnSWVvYjljWl9xYy02dWNvR2cyV1EwY2E3MF8zX2pSd2lBekJaTndGaDZlcW85TUJsaklCZkozMzNRUGtWRElKYUZXVV9UeHFhaWswemFENXBB?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 18:32:52 GMT",
+      "description": "Historic low in measles deaths, but immunization gaps threaten progress World Health Organization (WHO)",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
