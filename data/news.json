@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-06T01:15:47.203Z",
-  "itemCount": 83,
+  "updatedAt": "2026-12-06T02:20:37.237Z",
+  "itemCount": 84,
   "items": [
+    {
+      "title": "CDC issues measles alert as US outbreak nears 7,000 cases - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzVQMmhubXByMHREaWZ6dWJpbUpOMG5Zd3BJX2hRWkMyM2ZYSFVNN2tleUU3Nkh1cXJBSDllMGlSaXd0WjZWaWxLUm1GdHpYZXZsaGRER3ZITFNhZ0JhNWFoRDJVRmVZbVNwMzJHWFFfdUdSdS1nZllycGZqQWlUbDZNT1huSlRFd1pzZEFmRWt6SUdQNnFRaG9MRnZ2UU1qZkZqekZZWm84VXFqVDlR?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:58:00 GMT",
+      "description": "CDC issues measles alert as US outbreak nears 7,000 cases USA Today",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Unvaccinated Child in Seneca County Is New York's Second Measles Death; Hochul Extends Emergency - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0ZhTFhXYTItS1U2NnBnM0hLNlVFeV9LNHhJZ1d2RkwwV2JEZHYweUQwTnp1d3RMWk5Zd0NySXZqVXlJemFZN3h2WmY3dkVkck82VzIzdjFsSjBaanFVMjNIcndiRk5PcDk2N0gtd3YzWV9aTlNoV0VjaE02d1BSQXFYU3NZWlp5bjFr?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:29:53 GMT",
+      "description": "Unvaccinated Child in Seneca County Is New York's Second Measles Death; Hochul Extends Emergency Latin Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Allen County reports first confirmed measles case - hometownstations.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjhGaHdFenBnbF9UWkRjYVVXXzZKMFFTaUJMZjNSZmtFTHM3T0x5aldWN0EyeEpCOVM4SW1FYTlHczRsU0w1RkI0OUlOZkM2WS1oLXVqTkdTRGZOZDV1R2kzMzdaZkl4eVBvNjI5RkVwMmZJdl8zSWFQRkdiY01maTgtQ1p4ek96eV9Mc0UybkR4cTJwdmRJenU4T0J4QWJZOVE?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:20:00 GMT",
+      "description": "Allen County reports first confirmed measles case hometownstations.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Confirmed measles case reported at Mercy Springfield, health officials say - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPelF0eExBbllsVEc2NTNNVDZvdEdRMFU5VlJuWlNQVGRUWHliM0pvYk1GNGVPTkJTLTJLZ0pRcEVnRVJtMllaRTctQ2U1RnBQdkRyemFMWWxHclVPelVaMEpzYXhrOVg3RjcwRmlqcEc2M3BLODd4ei1JeFJRdjdTNUxEXzNyUkZ1YUlTdGpSamNGeEtBYXlZSUtvQjBzVHNYTGVDd0x2OTJaWGFIQnBDbVh3?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:17:00 GMT",
+      "description": "Confirmed measles case reported at Mercy Springfield, health officials say KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Confirmed measles case reported at Mercy Springfield, health officials say - KCRG",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWtiamdXejdzcmsxelU1QVE5U0RpTVhrWmlET1JPZjdKWkVRUmd4Z0RkN2VCUkJocjFjNmVqWU9WbkRCSWozQ0p3UGNRTTROWUdqb2t1c3VpeEdZNTRCVnhBZ0RSNFVRWndIMkw5bTBfeTdYTTZkNGx4ejNmUWMyUTkzZTV6MmRWekd5cldaZkRGVzVYekkzS3ZlQ0RGN2JkQXp3MU01VUFOQ1lTMUE?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:17:00 GMT",
+      "description": "Confirmed measles case reported at Mercy Springfield, health officials say KCRG",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Indiana DOH announces first measles death in the state - 14 News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm1Na3pvUXczS1J4Yl9kblFWZnpHTkJzdVRvbW0wRmtjR2R1VUJrS0dxbFQyY1RWelJnV1JtekJfU0FLTkpZcy1ManMwOGxJSnc3Wl9iSjBBLXNEaUtfWFJBSmFMU3l4RFN0QU9iOWRhWkREZ3hqcTV2dUU5aTgwSER2Q0tZZmtqOXc?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 01:16:00 GMT",
+      "description": "Indiana DOH announces first measles death in the state 14 News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Indiana reports first measles death - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yRmdNOFhLT0pQRVVQd3ZLYnhOOG95TExUR1lGdGxQaHNvVFBhaktTMHJTU0doVVBpcVNRYTV0VDR5ajZJbDFZOHpoRFctMExDY0RTVmVtc1VBUWI1RkdzTE03TnJvRkdkaFRGc0tkV2lmRlFlOWR2NGh3bnJlajg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 00:13:00 GMT",
+      "description": "Indiana reports first measles death CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Wisconsin reports nearly 300 additional measles cases - Outbreak News Today",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmd3YUoxYUlxN096X2N4OHhySUpWMGZqN1VWRGprRXRiVVJFLUhkMHVoazBMM1VXZW5IZ0loMHhCZmhtdzZWMDk1c0ViaW5DakdoWGphZTRwcl9PV3NWSE1VNU1SVUYxcnN2ZXFUNVYxM0RhaWpTd0c5TmkyZjV0RjIxcDBJRGs?oc=5",
@@ -87,7 +150,7 @@
       "title": "Indiana reports state’s first measles-related death amid ongoing outbreak - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5",
       "pubDate": "Sat, 05 Dec 2026 18:58:00 GMT",
-      "description": "Indiana reports state’s first measles-related death amid ongoing outbreak The Guardian Person dies from measles in DeKalb County WANE 15 Indiana reports first measles death CBS News",
+      "description": "Indiana reports state’s first measles-related death amid ongoing outbreak The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -156,15 +219,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Washburn County Public Health shares information about possible public measles exposure in Washburn County - apg-wi.com",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOcUxCeUg2VDFXRDN6X2psS1BFZG1hMDdkMVdWOGI4ZEFuRk0tWXRvYVgyTjlWcDFONWFDTDNycWpQQnYtdWl0dUR3X3pzUG5PVG1OQmp0VTEtbmhKREZTb2NVWVg3QjJFdWpQcVRibVpKdzg1dWMyY1l5TU8zYmpVSlNZM2FqcFpicl83OHh6TV93X2dIZkZNMjlLa2VvdGhDZXlkWXJuX0tISU56NnR6bmhCME9tZlMxbEMyaWFzOUdDMGNKRlpSWlpOb0tyZUlkcjh0RkQzN1QzX2xib21kWEdGaVF6b1VtVlQ0NEVWQnlwWmVtdVZjelQ2VklsdlVOUk9icks3dzBMMWx0UDhsVjhmRk9rWVdGbWdraUo4MWprU3JQcGRLSU4zZUdPTFZ3?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 15:05:00 GMT",
-      "description": "Washburn County Public Health shares information about possible public measles exposure in Washburn County apg-wi.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "St. Lawrence County has logged 6 measles cases this year, says state - North Country Now",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXhpYkZJcTczZHVNVTZjcGZNQkhCdzZsSE42X3dxVHlRTVJlN1J5bWhmNlVWaFZ0TnE5eFAySWYwRURrX1cyNFNiU21xVGF2LW5hTkJSWXhVcGk0bGZ4bDQ0bWxUSjlKelRWRGlXX2FCWng5aHBpa0h2dVBwN012NE5tNUIza2hMVk1GRnhyaDR3OVRZdkU4eWhLLVlvaWtpMlJMc3JEN3gyRm1YaWc?oc=5",
       "pubDate": "Sat, 05 Dec 2026 14:36:41 GMT",
@@ -187,15 +241,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFZUM0syWVdUMmpLWlFrbGhHNms0NUpmVTBMX05BY09yXzVZTkZjSzd2bDRsUWZMRV9lVGsycWxPa0FmMHZFS0lEME1WaE1qUFp2cmdUYXVVMjQ3WlFESHYzRkE4Q2JwVF9tQVZ1Z1VaZ0Nya0xUUW1SbzlELWJ2WG9Dd3RyR2VUOTN1eGRIMHRrdzQzUkt4emxIMloybGV6SlZoYlh3SENEeDY2aTYtVUkwR0w1cnBzeWpqeGpTTWx0MHVzUjBtN3ZDeG1jQThqQlcweGg0X3Q?oc=5",
       "pubDate": "Sat, 05 Dec 2026 13:02:29 GMT",
       "description": "Mine Closures Announced And A Second Measles Case, This West Virginia Week West Virginia Public Broadcasting",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Pasadena Health Officials Urge Measles Vaccination Ahead of Holiday Travel - Pasadena Now",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0JzUXFqQjFYU2xOcC1UMG55Qy1rZ3BHWEJqQU82SUVjUUVZb2pmOW94c0VuUTUxa1Zsak9CMU9SbGZwSmNDdDRXck1rTDRBS3dsZFMxT2l3UW9CRHJDanhEaEZ6V3AwWEZ4N1l0VE1hakotQlFLblYydWh1SG11akl1VzNrLUw3T2daUm1qY1hRS29ld3YxczNxaHNYcFIyUWFMbUVB?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:56:24 GMT",
-      "description": "Pasadena Health Officials Urge Measles Vaccination Ahead of Holiday Travel Pasadena Now",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -237,15 +282,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Missouri, U.S. measles cases reach highest levels in years - ABC17NEWS",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVRVN3VmMTBCR1pZN0NndFdfenZfRmlwNW9tWTZXaWtOSzBPYnZZaS1hMXRwNmhuR1ZhQlBma1BTaEVrdjFJUmZqanpUeVBIdlAyWjlWT0VGdG1VZkduTkc0Rlk2WHRfUzlTYzJUbmhOY3YzX2Z0QUNfT1U3cmRfUlRzZGphZlpYam9xVGx2ZnE0TV9zMzlKVXJQWQ?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:31:32 GMT",
-      "description": "Missouri, U.S. measles cases reach highest levels in years ABC17NEWS",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "US reports 2nd congenital measles death as Indiana records 350 cases - Anadolu Ajansı",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXkzWVBrSTVlTkV3Q092OHhaeS1VbUQtSVRGVWZIaUIwRFdSeEJmMGJaZGdLSS02UUx6NTFVNVFZZVRndm5PNWZFMkhtVUlVMS1JRjhnQjFSVnlTODFzdDd3WS13Y2FFdXRFTnRfbnlIQ2RvUU1XZE9IajhPWURXTExYRktDZzY4eFVkNjB5cVhFcHRNNW9EOTVHLU01Y1NJLTV5SEJnaVVLNmVvaXBr?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:01:22 GMT",
@@ -282,15 +318,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Indiana confirms first measles death as outbreak reaches 350 cases - WFYI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHRUMk5zZXJFNjRUZmxxQUtFa0hoQWMwSldsVFFCZ3BNdXo4TTFCLS1FRDNldmQzTko1LVdRTFVxcHJIRGxXSFB4SjdTakppaFRrSkg0R3dMbnMzNVJqSXZGTW5yQzNmeExHTTFPQ2tsS1pVcGM5QVJVY09VeGI0dWNwZzRkSUpHR3d3U0pxQUc3QVpJRGc1b3dUMA?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 01:30:00 GMT",
-      "description": "Indiana confirms first measles death as outbreak reaches 350 cases WFYI",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Child with measles dies in Seneca County - 13WHAM-TV",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlV6Q01WQzR5SWxCZlc5TXd2OGJPRkQ3bnU4eUJEVlBJNlFVUms1VGxsOW1pRWJ3R2t6UVZKOFhydXByazVwN0dRbzcxYlhjaE1TUDZTd2FsM1ZkLUZyRUdRZzZwVVBSZmxNOHc2SXhFTEF2RWRDYU9LcHJJQlJxQjlBekFQaWgzVFBoQVpSRUdqX1pIUFZqdXRsTnFhVVc4ZEJN?oc=5",
       "pubDate": "Sat, 05 Dec 2026 01:20:43 GMT",
@@ -318,6 +345,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "First Indiana resident dies from measles in DeKalb County in 2026 - Fox 59",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTloNHFIajYzSGpnYnhBX2Z2MWRkRzUyOWZLT3BKODYxR0hyN2hqTzd1Q1c3MWhlVGZkUkVJdHJ1ajNLdGJjSWZDR1h0VnhpS2t0VnFqVk5aQmFWWERfdVR5M0ZsU2FCMTExcWN0aVI5SXc2STdJUWVybkxBVG5XZXNxQ2kzaVpYU2RNVGpYRTlSTlnSAZgBQVVfeXFMT1Jab0MzLXZMRHVaYUNtZzZBNlMxdUdqQzFZY01ZU0xOa3BZV1RzQTZHcVhGMHgxeERHVHZkVnRpVlhsS3BSYmZTdndhYkVNZUxScE9uS19YSGZQSUtuUEEyYVFVU0ZRU0hBcTBFeTF4UlVDTXJma0ZlbmhySk1PcUQxRDlWTDRPVjhKRVN5UXVDaFV3SHZKd0g?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 23:45:51 GMT",
+      "description": "First Indiana resident dies from measles in DeKalb County in 2026 Fox 59 Indiana confirms first measles death as outbreak reaches 350 cases WFYI A Second Child in New York Dies After Contracting Measles The New York Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "The cost of Wisconsin's measles outbreak - Spectrum News",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hZG55Wmd1WjgyMndrQjBudDdPNERVSExjcHhjeHdtYjYtYWNCdC0xaDJ2SlZ1MkcxQ1lkaXZndHh5cTJaSm0zZkJ2d2FSUFJ6NHpabVB2THNUcGl1VWhEZzFmbms1dnRkY1hISkdtY1cyUE9kXzd3?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:37:00 GMT",
@@ -340,15 +376,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHdrNFdNd0NWdjhtSmpNZVpYQzZ5RF8zNFFTY2RtbU45S2NKU05WTERvVFd1dHhDVFVCeGk4SkFtdTZsaThjZUxQMFctM3BPckpzT0ZDLXBKVUszQS1fMmZsVDJzSkVFTmh5dG5NZHU1bTBoa2w2U0k1NXFIbTNmSVBaVFYxdnFaOV9pZTlRTy1ReDBZM2dIcll5dkctek53ZEVQVFBrbjhYcDZWeHRucHB3UVhqbGstTG5oOVl4QjBFOWNlS2R5Zjd2bmZDSHZYN0JSaEZhYXpkV2VwQWpwbURHdG0wSHRnOGRBLS1HRkRjZ3JScm9DVjlqQVJIZTk1aDg5Qw?oc=5",
       "pubDate": "Fri, 04 Dec 2026 22:57:00 GMT",
       "description": "Health department announces DeKalb County measles death; first of current outbreak WTHR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "U.S. measles cases near 7,000 as New York reports a second death - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemQwSVpzV28yZ0hfcjFpdkNHVDNkNXExNWcxQ1M5elBqUzdvci13UTJzNWVWeW9BQVhkUW44bFQ3M0Q4V1doa0tsemdUR0JCV1ZyUVdydThBbGNjcXFGS0V1RUxTMm5aX2NsTS11SV9COWN3bmMxU1JBU1dMc29wUElBQ0xFbnh1MnNrY29DSXZaQ1QxekNZTTl3VHVpZDlXeU5xSnpCR2xCQQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 22:31:54 GMT",
-      "description": "U.S. measles cases near 7,000 as New York reports a second death The Washington Post",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -417,15 +444,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles up nearly 300 cases since Tuesday - WEAU",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tM21sQTdid2hnNms2cTVIc0l3YnhnOFRYTzhzX1h6dHhrcUpDRmpac3l2aWl1b3g2aHJaRmdXSnZac1g4TXEzTnRXTXJuQkMwSm1yWHlkVGZKTk1mUkdBX1pMWkxrakstTU9rQ1V1TzNwX2tDUDRkMEhtOWFiSjjSAZMBQVVfeXFMT0xFMGZ4VXRNc3k2VmxIVDh5ZWJUNE84QUFoNldqVHJoS2tCby1LTjg3YzNjQ1JUaXRTMnU2ZzA0Q3dLemRzLV9QdzhWRmU2Z1p6emtvMHdMc0Q0UmVhOVhZaHJINmhRUG9WUGMtWXpjdDJJb3NPU3FpRmlSQ1p6RzNXbHZBWVFfSl9ja05Ndmt3WTI4?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 20:54:00 GMT",
-      "description": "Measles up nearly 300 cases since Tuesday WEAU",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "New York measles: Governor Hochul extends State Disaster Emergency, 2nd measles-associated death reported - Outbreak News Today",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sTHBVdmpUZlljd3ZlT3Z0MDVjTlVXc0Z0NThNSENaUlE1RkxWYXhPLVRiekZnbG9oNnBqS1pMaF9rSjlEdFRablY5OHdSVEJjWDFrdnhGdk4yZkMyY3ExUnN1UUZCUWFIc1ZNTGozZDhkbW05NnV6UFd0cDhfUQ?oc=5",
       "pubDate": "Fri, 04 Dec 2026 20:41:48 GMT",
@@ -444,15 +462,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Opinion | Measles are a human disaster in the making - The Capital Times",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM2ZlZnNLeXhPMnJlakt1V3BrS1RuTS1pVmZmYlVRSUotM2lWX09Vd1NVeUIySjNuOWhQeWYyY2NYZHN6RGN3NmFfd1I1bDVQb2hPMjhXSk9jLW92Vk1RSVRaeGp1aEhTTVZBNzlkS21VY3dlRGFPYUlMN2I4SVhQWTlIdVllRVVBWUZSeXVQTlVzMGpaQi1BQWlOZUlQSjA0NWdiaW5KSTNGcXB2a3pwSENVQ0ZpeXBXYjRRRUpuSHh3dzRlNmJWWkpYdWFrMFBaUzZ3MTJ2dmVCSE0?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 20:00:00 GMT",
-      "description": "Opinion | Measles are a human disaster in the making The Capital Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Virginia investigates potential measles exposure at Southside emergency department - Cardinal News",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUJFdEVvZklRby1Jd0YxOFA2d2hjVHZoT3VHcVQxZGpBVWNLX1FhTUFPUXcxTEZ2RDFqalkwZVhVeXpRQzNHT3ZIbEJkNXVSRENlRUxXbE92eXF2OUFydVc5ZUZvMUFyLTVOSzJDeE9pX05aZmJaczVLQWxrcTdRY1NpaVhiYkdfeXRMN1FjUllOVzJEbWs1RFl1MmlEakwzVm5sYUt1MWh3VXVVSzdsTzJYQlRjZEFjbnFr?oc=5",
       "pubDate": "Fri, 04 Dec 2026 19:43:22 GMT",
@@ -462,10 +471,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles in Iowa rise to 90 cases following Thanksgiving holiday - KCRG",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMC1lR080azlfMmlIdkpfRlh4T3VmWFlVVWc3VTFJU2Ixb1REVDNPaHpfNXc3U2d2eThTUnBKcHRFdUpIZ0g4YjZjZlh2ZUw4OGJ3UnotcHRnMzNFVWgyekNWdi12VUVveUNLTS1weThtMHFJT2R5Q0JtTWVQSThFUjFZbm16b3daMWp4Tk41MHZqTGtFQ2c?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
-      "description": "Measles in Iowa rise to 90 cases following Thanksgiving holiday KCRG",
+      "title": "Hochul extends measles emergency after second unvaccinated child dies in New York - NEWS10 ABC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ycFptajhaQzJUUnZtYmRwRnNJZ2R6LVdmMUNJUnJUMzFjNGpiMWduR091WGYwQ1Z4em9OWGVFTGxpaDFQM19ad2dKWkM1QnNpU0lNZDJOSnl5RGd2cjVZU2xlNnB2Z1FPOGYtR3BxejjSAXZBVV95cUxPM3o3QWZvOElDNEhfV1lZbG9VSmRubmF3M2hhek1DVXFxanZvUlh5TXhFTVpCS2pNeDgxVGlDTFhyUDRiblNOTG1rZ3l4a1BCWjBYR3NWUGh1ZnlwSGRmYkd0VUxUZnQ1R2Q1ZW9xdFB5aXZRU0pn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:28:19 GMT",
+      "description": "Hochul extends measles emergency after second unvaccinated child dies in New York NEWS10 ABC",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Second child dies of congenital measles in the U.S. - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnRXeUQyckdjQzRNeU84Z21yVWFGU2JpZ2x0RHotVjU3WTBld01XMHJoemR3a0k1TFA5ZzREY2J5R3NoOW1XQlVQV2NXNjJNVUhycTFHZmZrcXBiU2Z1NnU3d3htNFZWbUxNU2pucGJYbkRsX3FzQlFfRkE0Z0d6RkxOVXpvMF9EMDN5RG9RTHdMMFdBdTRaT3N2c19CMkNT?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:22:00 GMT",
+      "description": "Second child dies of congenital measles in the U.S. NBC News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -498,10 +516,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Article | Hochul extends measles emergency declaration - POLITICO Pro",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG4zNjlDc0VGODVRWGIyT3JCTzlXZDRxVDNONFAxcUdjbEhKVkxKQmpSUVNqdnNIdUV3aTVXTkx5ZTFXS2FITEVLc1EyZFBOMGsteXdLaWxqOHZiWjFtcjFZS0RmWmRJRFBhY1pabnBoQmUyZGVwX2h1OEVVVlNRem1hT3JRT3diZ2d0T1d0QnRtWlVtLXRncFl3VWEwaEFRYkE3SXozOA?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 18:18:42 GMT",
+      "description": "Article | Hochul extends measles emergency declaration POLITICO Pro",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Second New York Child Dies Of Measles As 2026 Outbreaks Continue - Forbes",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTVuOHhQRGxPMEIwS0gtQ09lUC1Vd2QtU2FaejJmcDZxWFp3N3ZlSlFBLXU1Q0FpM0MxUDRZV25rQ01jUWpYX19oTlgtTjN5NWphOTU1bWhyVEpOUXJEQk9MaUk4YVhmV2dOZjBQVE00X3dEcWFZc05fRGxrZXVKOWR5NkJmZk1fMEp1bnU5X3VER2FuQnlwMjB2OXZsTWxmRHpSTU04SENfTTR1Q3NCZXhnWjI2OUFMbFpPb2hzUQ?oc=5",
       "pubDate": "Fri, 04 Dec 2026 17:35:21 GMT",
       "description": "Second New York Child Dies Of Measles As 2026 Outbreaks Continue Forbes",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Public measles exposure reported at Osseo gas station - WEAU",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2ljMGdTWHN0Y0xiUGx1NmNmeW1GQ1ZGamJwOEZNSzBNcjRBQWZCRkRsaFhsTVZnUEFyRkNqV3MzSnEtSTcyOHNVS0w5T0lTNExFSTY1eW1la1o1U0swWVVyT2ZtbHBwYXlONGxrZGRjby1pTUpDa3dianZZTnByTElWMVdQUUo2Wlc4?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 17:23:00 GMT",
+      "description": "Public measles exposure reported at Osseo gas station WEAU",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -516,19 +552,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "A Second Child in New York Dies After Contracting Measles - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 16:23:26 GMT",
-      "description": "A Second Child in New York Dies After Contracting Measles The New York Times Second child dies of congenital measles in the U.S. NBC News Measles outbreak claims another child’s life in New York Honolulu Star-Advertiser",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Unvaccinated child with measles dies in Seneca County - Syracuse.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTA0WlBuNF9vRkNhX216WjNJTW1aampKWjk2Y0tlcXY5TG4wU1BvNWdONVpLTWlCdnI5dC1zbGZnMG1rWFI0UlF3QTRjVE5ZbGZKNklOYTNMXy16MkJockdLdXN2SEt3ak1WZEs0R2x4Z1hac3RxOXlQU195VGNveXgwc3RLMGNKRWJTWnUtWXJCZFZXSzQweGEtcHg?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 15:38:00 GMT",
-      "description": "Unvaccinated child with measles dies in Seneca County Syracuse.com",
+      "title": "Seneca County child with measles dies - WXXI News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41Ui0zX2ptS1RyaFRSYjg0ZEFXZzltNEdTNktYcVFwYzMxQnNjUWNnUFJ2ai1OX1pfLTRRSkZNSFkwUDBPUUFKbDdkb204S0w3S1V4dkxkT0hTVFFUdnNkd2RzS3NEUVl5ZnNsbmgyT1pyUUttZUVCNGZVMXpLQQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:37:00 GMT",
+      "description": "Seneca County child with measles dies WXXI News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -579,15 +606,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles Reaches 28 Wisconsin Counties, With No Quick End in Sight - Urban Milwaukee",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3Z3QXYzSkFkR2p4UkFmQWxLOW00bnEwWGNTMXlrS0ZheTFhanVJQlMzSE9hVU9TWGRrUW03ejhtX2dJc1VmUk5MT3l0aDl0NDdfSjVzRzI4dExGempZdERJS3FsZF9NeVNlZmxEVWNBZk9rUHA5LVc2c2x2V19tQnNmVk4yY3RhNF9GVThDSElqeUZQSGt0UXNQWEZJd1pTU3JweG1n?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 00:21:00 GMT",
-      "description": "Measles Reaches 28 Wisconsin Counties, With No Quick End in Sight Urban Milwaukee",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Pennsylvania surpasses 900 measles cases with 13 new confirmed infections: Officials - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5",
       "pubDate": "Fri, 04 Dec 2026 00:18:07 GMT",
@@ -601,15 +619,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZWdNV1MzUXhvaGFubGhxNlNac1lfTDJIRXc2Y2N2YnZSektrSHJkQUpjaUtMRktsMENhZGFLMm1ReEJEanJTOTEwMmotOXBvUW1EaW9qTXJYOG9vVEtpVzE0UFdiTFJtQmxjZlIyRWhoeDFvXzhWMnIwX2V0eVhxTFpUSC1XOUpIUFNVb2w0Njl0OHo2ZTVOZ2RhZHY4OWs0YmpESElaS2o2R2I3S0hlN1RFMFdrdk1PbXpuZFRyQ0hrWkpvUi0wTjhCNmRDN1hqRnRmSllUT3RudmM?oc=5",
       "pubDate": "Thu, 03 Dec 2026 22:53:00 GMT",
       "description": "Trump wants to replace measles, mumps, rubella vaccine with single shots. Discussions are now underway. Politico",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "As measles surges, doctors in 'new territory' with newborn infections - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak54eUJBZWJkM1p4Qmdja1RUbERvT2IwRHBlRU5BbURKaVZ5VDBRV3B2OHprNFdCZ29jZHZzYlItdmN6ZWozazBtZzhDNG8wZThGZTNRR21KSy1zdHYwbHZ6YWs5NGw3RDZYeHQtdVBsNnlKNTRkM2NhNDJyTWtpSzZpSUFodkY2bTJWWFYwWk0xOWNpR1prbC01T0JLZ093bnJHYUpHRFJia2UyNWdva25NTQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 21:54:00 GMT",
-      "description": "As measles surges, doctors in 'new territory' with newborn infections USA Today",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
