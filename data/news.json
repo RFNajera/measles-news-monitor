@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-08T12:21:20.587Z",
-  "itemCount": 89,
+  "updatedAt": "2026-12-08T13:16:14.079Z",
+  "itemCount": 90,
   "items": [
     {
-      "title": "Dear Doctor: I'm 76 and measles is making a comeback. Do I need another vaccine? - AL.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjBCbGlaRXkwazNoSktDT0pvczluQklfNXJld0Q1cGpKeUt3Zk9MTXV2bjBZdkZYVExzM0RsSlZCbk95bXpIZzFZXzQ3VGtCT0VRNFVDeHlLX292dlhLSTBqZjdDWEk2Ylh6a3JwQnFxVTVlTFkxWGJndFdTbW53WHVJWUl5OElXSnNzbTNxVW0tc0loemlxenA0Ukk0VGo0aEhkcS1zeV9HNlNteHY2ZzZBSnVfUQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 12:00:00 GMT",
-      "description": "Dear Doctor: I'm 76 and measles is making a comeback. Do I need another vaccine? AL.com",
+      "title": "How age can shape your reaction to the measles - STAT",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODg1Ty1JTTgxTUNRNGwyRENLZWJrbG9FaW5FeXpZa1c1bExlTTNNdlJvQllFNExUR1VFNkQwc2NpeUZIYnJtT0pyb0NXUWp1NWphQU9qeHZETVdJclhXMDVfRVF4a01LNUNmR2RnbVpnLTFRaVlzWFlWTHc5VFRkRG05cURkZS1DUDFWUURCOEsyYUtwNHc?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 12:56:33 GMT",
+      "description": "How age can shape your reaction to the measles STAT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "One confirmed case of measles in Waushara County - Waushara Argus",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2w4MzIyZW1LZ0xzT1dEdVJPYmhiUzRHSWRjVDdvQWNWeTYwNkpsZF9IMGw2Q2NBczBxR0JXTkdUTFZxTFNHMkg1SVhaNHZralpyaUhHQUkwcnVuMFVvcnkzMFgtOElLTndsSzlQR1p1TzlyS01NYlQ1dE9pS2RZNGhKQjJlQzdPV2IwMGtLZDQySWRCcm9F?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 12:46:47 GMT",
+      "description": "One confirmed case of measles in Waushara County Waushara Argus",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -14,8 +23,35 @@
     {
       "title": "Opinion | Measles is back. Do you need another vaccine dose? - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjZIQzFMT0dvOGhTQXFTSkRCS0dNZTM3VHhFblVDc1pydXFTejdfbUl2OWJLeGtleDZtSlRqR19qbTdsSFZtSEt3RFVjazhqcVk4YXJ1eVJSVzFMR2J6a1hReHFHRGZtaVpiS0w3MzNSYkFDaGNzUUdfTXlqMTdaWVZVdjlIbEl6bXhKYXdtMmZHbFdsbWprLWR4dk5wdGpOYVlNdlhLMkg?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 11:08:29 GMT",
+      "pubDate": "Tue, 08 Dec 2026 12:35:56 GMT",
       "description": "Opinion | Measles is back. Do you need another vaccine dose? The Washington Post",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Alarm grows over missing U.S. measles deaths as state and federal tolls clash - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWExsdTdvb2V4SXdtdXFWZmMwemZSdUk3R3RyNFV3eTBWUnZIQzF0Y0JyM3BjUnRmSENxd1Y4Zlo4WDh2ak82aWpkS3hOdEpMVnlRRkhCdTJVc0U1MmF0RmcwLTU5cWE2SGpDdzNRbVkwbjFpeG8wQUdMNzh6blhjWlFvdWF2bnV5Ul9BSjJ4SVdmSm8?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 12:28:00 GMT",
+      "description": "Alarm grows over missing U.S. measles deaths as state and federal tolls clash The Independent",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "How Hospitalists Are Adapting as Measles Is Endemic Again - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFB2aWZJVGtCdURoMGw5UlkwVE14amtyaGpRWEt6YzRVN3BsMWlIaldmdDh2N3p0VC03SmFHUGhtWm04YzZSV0lKX2owdmNoVWwtYm85M29YeGFxUkRFZHhHU2I5M3RoTmVNXy1wMi0yTHhiM1BFbzVERnlaQ2ZaZmhpSHZWbzYtV0dCTlZRTTJWNS1uOFBnS0xIOVZqNjByMWZF?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 12:24:29 GMT",
+      "description": "How Hospitalists Are Adapting as Measles Is Endemic Again Medscape",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Dear Doctor: I'm 76 and measles is making a comeback. Do I need another vaccine? - AL.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjBCbGlaRXkwazNoSktDT0pvczluQklfNXJld0Q1cGpKeUt3Zk9MTXV2bjBZdkZYVExzM0RsSlZCbk95bXpIZzFZXzQ3VGtCT0VRNFVDeHlLX292dlhLSTBqZjdDWEk2Ylh6a3JwQnFxVTVlTFkxWGJndFdTbW53WHVJWUl5OElXSnNzbTNxVW0tc0loemlxenA0Ukk0VGo0aEhkcS1zeV9HNlNteHY2ZzZBSnVfUQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 12:00:00 GMT",
+      "description": "Dear Doctor: I'm 76 and measles is making a comeback. Do I need another vaccine? AL.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -34,6 +70,15 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXJSRkcxS0VCcVRFSDY2TUtNSzRTNXkyNXZWSTQyeDY2X213SFhVVS1ZRE5sdFU4RmJJU2Izel8zZ05yN2g3RXRCN2FkdUZTNzBsUF9hLUp6eXBCRXpiX1FOZFhjVmhZbzcyZW8tZVNpUGJlNVNZUWJKczFQRUsweUk0V0ZLdzNfX2lGU3BFcjJnWVlfWXIzS0NDMjNOaVJtZ2x5NjhkZlc2VTUzSzhPT19lc0N1a3M?oc=5",
       "pubDate": "Tue, 08 Dec 2026 10:55:01 GMT",
       "description": "Measles exposure reported at hospital in Montgomery County WHIO TV",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Ohio reports 456 measles cases so far this year — an 891% increase compared to last year - WKYC",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQnBVWFdhOXNPSGt5a05LN0NRSlU5cFEtd1pNTXZkWkk5UWxOMVd1TkVETkRYLTZ4SnMxNDNuNkx5LVVLdDg5YjdMT3JNNE10QUlIbk9hSlFEQlNFOVVlNk9HU0tFM3pMaWttUFhvTlVVTnlqSzJaaGpLbTlWc2tjdEg5NE92VzlabmZ3R2tvb090SS14NHJ0OW12dTBYYld4NDVMV0Ewc3dfTFhWVVB1MHJjWmVaaEpHVWIzazVJdGZrY3ZLc0FkWHhlcTJIdFlpVzRYb3FHUEUxXzdnVkdYUXd3enhPdUtVbUl0X0JCdG9zaEtNVlhj?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 10:42:00 GMT",
+      "description": "Ohio reports 456 measles cases so far this year — an 891% increase compared to last year WKYC",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -79,6 +124,15 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaktXR1dWcEpnNWxwbmhfZ2w0T3dhbXY5OHV1OWFpdkNQT0ZsY21qZHRSaE1mWkZxNHl3ZmthS2JmeHNpbEtwY19VMVdITk4xeXA1TF9ZSWhjZXJfY3JUcmlSRTlCTmdTV19BT3d0OEZvRU11aldFd1lXLUlZLWdUTjM4MEpJS0U5OXJTVG9sUVdta19kcFVfRG03TGVHSU1nNk5OQ0R6RlRmeERyRDNxeWlmTXZxLTh5a3g4QjNPQnZlbWp4ZVVjcGhkQ2tKV28zQm9F?oc=5",
       "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
       "description": "With 7,000 Cases This Year, States Can't Afford To Wait For Federal Leadership On Measles, Governors Say CT News Junkie",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Public health group releases new definition for measles-related death - NPR",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVZqeVVHeGl2XzMxTlF1V1FfMDJETkhvRFhsUVNKZnc5enkxLTZJbzlmS1JLQ3NOTzVqbU5mOVJTS3BvQUdiYmlYVFR5Nkh3a3dHRHdCanQ3QThjeVpIbGVRd0laM05OcnZUTWxsMVp4MTN4eFRfSC1QaVZzNUptRTlQTlZicHVLTmFBR1pZWkJBRTYtQndqd0laYUxXam9GUEkxS2pYTmtfak5kb2VyTXJfT0M?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 09:45:39 GMT",
+      "description": "Public health group releases new definition for measles-related death NPR",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -149,7 +203,7 @@
     {
       "title": "Health officials express concern after 2 measles cases across region - WHIO TV",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVpBb2JRd2M0OTNBQ0U1X2hzbnFZNEhQcV9MS0RtZ2RQMGhJY00tUnJjc3R5RE5YaTY0NzhfMnhnSkFDUWJBei1wZGNDM3RYZ2Faa284TnFlOUVHQ3dNN0VkMlFwNC1oS0xKNTd6SWlJSlN0YV9YanYxZEtra3lFT1BObEFNX0hPTDZ4ZGtwdVRWWFo3V2ZlYVJDZk1mR0pwZ3ZRdkxjc0JwUmdNSEhGWTBhWTdlNjV5UTdza2wxUDJ4OTdITnlF0gHbAUFVX3lxTFBCSGJwMWtrdXBySlpiZ2ZIOUZvYWpVZ3puc1BBa3ZCMlJKaEg1RnFueW1kT3dVU2NnMzFEX0FVczljWWdqQjZkT20xS01BYUtLUDN2U1NRWGd5WENyYTI2YzItdGdVUVBhZU5uYUFaZzNwMXpycWVXTDFBM1RieUZIdGJ2VmxYV3ZqRW5OcElvUXZSMjlDTlNUNFdoN3g1b1ZYakEwbXZTOXduUEdpYU1RR0FSbWxoWE9oRllQNlRXcTBFT0lzcFZ2VlBTMDIydmZxTDhBZjFDcU1ZUQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:52:00 GMT",
+      "pubDate": "Tue, 08 Dec 2026 04:25:00 GMT",
       "description": "Health officials express concern after 2 measles cases across region WHIO TV",
       "source": "news.google.com",
       "sourceType": "news",
@@ -183,10 +237,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2QzQnF0eUVjUTI4ZVZxbmI2OG1iRjVKeXFMQTY5blFVWlhLRXd0MEhHbndUemYyMGRfVzloMDJ2dzhfRE0zXzR0aEN3aHVHUHNZc01qLWQwT2RNS3d2SUJDbkpiR0NOamphdi1RMExWLXEyWFJUc2h1UXpLb2gzVEtSS1BqcUlvZVROSlJmc2RmQ1YzRXc?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:03:00 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News",
+      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - WTOP News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdHNvbWpNNWtSS3BaaHppYVczZ014aHFHbmFuRlZCbUJyYlpYTXRybTlidGhMSFpMZVJCcFMycmJGblNzSTRKRWZSVDJ3Y1VUT1Q1WkUtaDkyNi0tNmF5dzByZVhiUE1xakRXdWdJMmYyM19pOXJ0cXJXMGVVaFRmWlFDNVd0LXo0ell2WUhyUno0cGdEcDVoQ0RIcmJ0Vm1RZmNWT3NsTk5Wbmt4cWdGLVBITVpaLV9VTnVPaVhYQktTQWg1Unc?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 03:03:01 GMT",
+      "description": "State health officials should make the call on measles deaths, US disease-tracking group says WTOP News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -204,7 +258,7 @@
       "title": "To settle grim debate, epidemiologists create new definition of measles deaths - NBC News",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZjVTc3F1cVNZUjltcGxkNWlzZExVR3ZtNWlOempPLV8tUTA5TjlMVkV0a3U0WE9qcXY5OGhybDZKZU5zUmFRaEt3Y2gxNW1rek5XZmUwV3JiYVBaNmx1R2Y0a0JkN2RRTktBMG9ReEU4c2dRUFhiV0FsdHdLb0ZQM2VsRlE0TkwyYXpiNGdwYzFTb1lrb3YxN0g4Yi0wbHRQWGlRNFdsdUlpcFRkUEdMYUxFdjNSUUJ5d3NLVWdjd1djUQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 01:34:00 GMT",
-      "description": "To settle grim debate, epidemiologists create new definition of measles deaths NBC News What counts as a measles death? State officials’ update urges CDC to accept their total CNN Public health group releases new definition for measles-related death NPR",
+      "description": "To settle grim debate, epidemiologists create new definition of measles deaths NBC News What counts as a measles death? State officials’ update urges CDC to accept their total CNN What counts as a measles death? US group says state officials should make the call The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -230,7 +284,7 @@
     {
       "title": "Missouri reports 33 measles cases as school vaccination rates fall below target - KBSI Fox 23 Cape Girardeau News | Paducah News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXl6MHE5X2x3Q01vQk1fWVQzWWdremZyRFNrTkh5N3JCREY3WXc3VW9Oak41MHg1SWxXWXRjQ0xKM0RwY255OHRQbk1HNkpPR2RQZTFMQlZmaVBwZ3lYdkdaWURSNE8wemxtNVhPZG01bXZpYjFtVDhRT2MzMVh6V3hjZVJGTDNTUHJTRE5ONFUxTEhBZkliTTZacEpubmZUX2psVzNHendfZ0ly?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 01:29:16 GMT",
+      "pubDate": "Tue, 08 Dec 2026 01:21:42 GMT",
       "description": "Missouri reports 33 measles cases as school vaccination rates fall below target KBSI Fox 23 Cape Girardeau News | Paducah News",
       "source": "news.google.com",
       "sourceType": "news",
@@ -250,15 +304,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3FZOEl2dW5LeDg0SFUtblN4WjdTRGdCZkw3Z1Jyei1HYVc4SUU0X09zbnoxWnRYaHphcVhyZ2FJZm5CM3V2V0xKQWtvakVucGN0aFA1djltUTV5TzJzNGdVS1ppS3JqMTdFU2g3aWVHZXg3NXQySU54dDlnWGI5dFZ3OTBCYnUtbS1qTWd3c3d0b2JvUkdqTGJLZXRNcGZzcVNYSjhiYTN3VWdxUjVtZWRucGM0akNQZGc?oc=5",
       "pubDate": "Tue, 08 Dec 2026 01:15:03 GMT",
       "description": "Public health leaders approve new definition for measles-associated deaths STAT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "CDC issues measles health alert, RFK Jr. pushes vaccine campaign - FOX 9 Minneapolis-St. Paul",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBramhtNC01NER5Q2x4MnBkLVA4R3ZDU3lPT1UzWlI2d2xSZnJDYUVYWUVrUG0wX21WQnpnampfUnduMENDRXp2YVNrTWxHWm4xMHhQRXJ3WDc3dVnSAWBBVV95cUxPMmVMdm1tZjVyNFI3QnRzTHUxMC1wV0liYWc3Ym9wNlczNVlKQXdLT2YzZ3dEdUF1NUQyV3F3YnpQTldBZDNrUUo5ZkJxZ1Q5QWdReVh2LW9xLVdKZmtFclk?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 00:59:39 GMT",
-      "description": "CDC issues measles health alert, RFK Jr. pushes vaccine campaign FOX 9 Minneapolis-St. Paul",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -372,6 +417,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Health officials urge residents to check measles protection as Ohio cases rise - WLIO",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUVHTE9WQUplNExyQ0RVZy12bUJCOGoxV2RaRTBQdDFwUERyeFd5Mnh1UENvYV9RWHQxbDYtRkUxZjhrU2Z1OERsR3BVYW1nNnhPX0JvblNzcC1tb0ZXSkRvb1NNRjVwX3RfLUNHenB1a25BWGpQQ3BtY2VYVlI0Tm1kRng1ZllKUm1pekZHTWV2aFkwRWNTcm9mZ2tCNWhrMTdHdzAzSmxuT3I2cXJ0cVVyaWZvakdS0gHMAUFVX3lxTE53d0pTTlJpODRJUFJDYnlWYV80b0cyNmVoeUNzMnh2Q2Fib1MzR29FYkJDYnJ6aVptb3FFUGI3NzB0dnRkMmpQM3pTdDFodzA4NmEwRGx0Z2RvcmtpQWVfSzQ3THc3Y2tTaDZXMzBCeHhubjNkbFhGMVllQTZiTTZENDNja3pLdmNhVUFlUi1EZzZFUGc4VWZNMmlDYlRnX1ZYLW0zSHI5UlRkdVA3Nm82UXpJRm1XZUpkQXhZeUozcEdyWExpMWlNd0hNcw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:19:00 GMT",
+      "description": "Health officials urge residents to check measles protection as Ohio cases rise WLIO",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Public measles exposure site - WEAU",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HTk1DLTRfSzBYZ2xJNExadmJNbW1YVTdPanM0a181SmYzLUVCcTJqZWtBNVFOLVJZQW5nLTNfaE5NN3FEdVNnZzg1S2hJR2JrdU16NmxxOXpNU1JnWXpBd194TXFMcU5XVXpPY1pFUEtrYzM5Tmc?oc=5",
       "pubDate": "Mon, 07 Dec 2026 22:10:00 GMT",
@@ -435,28 +489,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Vote to be held on defining 'measles death' - 13newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3FnUnRsNUNGWmVfYnVrb29NOUROM1FMMldqYzJXUU5mUDU1a1pXakladk51QkFRemlLM0VYVnp5NEltM01kMWxhaG1Md2Y3X0NVdERUSWwyVDY5QXFZNlBHLWZXd0xId0hWb2x1TkpqSDJyeW9nWDQyQXJEd0NvV0dtTG05eUJOS0RwZXFDNUVGN1ZROTZrTm9tZkQ4RkV6aDktRHhjbk5CbjhmSXpNYWhDdFdiaG9tZzBIZVpUTzRPM1BY?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 21:43:00 GMT",
-      "description": "Vote to be held on defining 'measles death' 13newsnow.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Possible measles exposure investigation at Miami Valley Hospital women's center - WKEF",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpuLW1XUUxMVXh6TW5wM2FJRmdmRDRJTEJZLXlnZ3B4RHNWTzNpUGU3dVJoeVVQUk9xSG9lanJKOXB5UERuQWpxVXdhVnliNDZ4RUY3amlxbWxaXzNwUkZVaFU0ZjJEejlmNFpMbU5aWlNpQWNiY0hqNzVsbDBidlJNTWNmcmt2QkMzVElDSTN0enBWWG9raVgtZ2hNaWZ1M3BnZy1sa3dQdElYT2pDa0FEeGc?oc=5",
       "pubDate": "Mon, 07 Dec 2026 21:39:43 GMT",
       "description": "Possible measles exposure investigation at Miami Valley Hospital women's center WKEF",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Sedgwick County offers measles vaccines at no out-of-pocket cost in December - KWCH",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2NXMEhQNkFFOV9Mb3hPYVVSQ0VMcEZOOEVld0lqcHFDWjhIVnpQWlJGNDNmRVhpbVVqcG5zTTdnenk0cWl5SExFQnB4eTdEVkJ0QktYZXh4bXU1UmhiR3c4ZGpvVEdZMWpRYUJnU2w4VlRTRnFSMmhEZ25tLXJsVE13VUxlTExlQmR5YVpvZzlmZ0owT2h4QWxQLWtoWE56N1Q0bWN3?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 21:25:00 GMT",
-      "description": "Sedgwick County offers measles vaccines at no out-of-pocket cost in December KWCH",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -561,15 +597,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Health officials warn of measles exposure in Eau Claire - WQOW",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTg4RWprdW5xSkw1S2VqU3pjT2Npc2tqMG9seERLM1J3Z0ZOVGIyNUkzNEFpTWI5R3pQVGhhM1AzUTFVT0Q0c3hPWEM4STFweGRHblNMY2F5SEh0Y1J6Mk1fUU5BYzFqQzNlbU1nbDgzZWZDekNnQTI4endwRjlqVlg2OXY0WWRQRXZ5cGhYaW9CbTVDTERISXBsZTJ1YThrbUVEMk1hUUk4WDRZZnh1b1ZEVnQzR2dNdEdIRUdpT3ZaczViNm1YYU1xem5XN1NQSUdYTXJB?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 18:07:00 GMT",
-      "description": "Health officials warn of measles exposure in Eau Claire WQOW",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Health officials warn of measles exposure in Eau Claire - WKOW",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFd3RHFuS0h0aVFzZ2JINFJNSjgtS1JMb3o1dUVCZUk2SWNkazRWeGhYSVZRcHozaGx4WlEyd1FTejFRMl9UMVNSekxZWW15UDlwUk4welk2V2tIa05oa3lUQmdlMHdDN1M4aHh0WWZsdUlrQzdRQmJVaG9Ba0ozOTQ4RTNaWnZrNkFLR09vZFlvT1RIeXlFNHE1Q1BIS0ZJR0FoTE82TzNDaHoybE9VUTNQdUk0TVNVQTJodlZjUVNiVUxBWjdVNEV6UEMwOG9TVVdTcHpTNUUycTA?oc=5",
       "pubDate": "Mon, 07 Dec 2026 18:07:00 GMT",
@@ -583,15 +610,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanVVbmcybU4zM3FkX3JSVTJPYk5xUHV5R2UycWVaVEJSVUo3aHhuQVBVVHJnR2E2N3JRcFhlQTc5ZG5URVJJVi1fdUQyX3dIWHpjVS1iRGZWVl8tQUlsQWRLTmRrUVQzQ28xckpSZHFBVHZfUXJsQVNWYkRhSVlhTm5lOUVuN2hTcGY0WHU3MEJMU1FIaWNoV2tR?oc=5",
       "pubDate": "Mon, 07 Dec 2026 17:01:57 GMT",
       "description": "Why Value‑Based Care Remains Our Best Defense Against Measles DocWireNews",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Number of confirmed measles cases in Kentucky reaches 269 - WKYT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3NyOXprQUp0ZDk2ZGdGNG02SlRCX01DT21sQVJLejZwZUV2SjF2SjdlSHNZZHpmS3YtcGJLNlJwOFMtb01oOUpva1U5c0dTSTE1NXhQYXhHMHRKNTRiUHBLRi1NNEEza05FeWNtQTFURVF4NzZQc1g1eWNlZWtxNW01dDY4MEQ3U2w1bw?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 15:44:00 GMT",
-      "description": "Number of confirmed measles cases in Kentucky reaches 269 WKYT",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -664,15 +682,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
       "pubDate": "Sat, 05 Dec 2026 23:45:50 GMT",
       "description": "CDC issues long-awaited measles alert as outbreaks widen The Washington Post",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Confirmed measles case reported at Mercy Springfield, health officials say - KY3",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2dxdzNxelpZSlp2VUptSlpUc3gwbUY1Q2pQQVkyV2FQdHcxMUZWRkcwWU05SXdOb0trd2x5bmRuTXdKOEtmbDhZaTFqWWZselRKVV9mczYxYXJuZzdMOEF3dnp5UXVfWExUVE5SZDZ3cHRFZWNYSGFqT04tcFlFOUJOaWdTQkcySEJGa0pHNzFtT0pQbUxhRVBRY1NTdDk3TXNweNIBuAFBVV95cUxOOHRRTVQ2Smxqc2Y4WXpPN2JOUmFGalJZNzU2emNrVWM0NzlLNFpSQV94TnVUVmZMMGFweEczUy1wdjFRZEdIOVRBdk81cnZjZjZuTVFpbDhzVkNHX09DWmxJcHJTdi1yRVVfaW9tLW9zZmZjb3lLb25LRnBqTm9lSjhzeGZHdzlRVGVkU1p3RzM0ckh1ZXd1TklER2doSFR6Q1hXbzhjc20xMXVNREFXczhiOVlXeXpq?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 19:37:00 GMT",
-      "description": "Confirmed measles case reported at Mercy Springfield, health officials say KY3",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
