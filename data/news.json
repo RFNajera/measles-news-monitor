@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-08T05:15:57.562Z",
-  "itemCount": 94,
+  "updatedAt": "2026-12-08T07:16:15.336Z",
+  "itemCount": 86,
   "items": [
     {
-      "title": "States urge CDC to raise measles death toll, adopt new definition - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOC1KMU1wZmFMcFM2V0pleGRibGRJQWc3VHJIYzRsS0g2WnlBY2ZFdjc5OFFvQ1kzcEFZSnFMQmZ1NzdaU2d5UkxGSEFyNHlNWHRoWjhyYmY5aHdLN0QzUHM1WjZIWjdPR0owMVl1NTR6WHJIYV9faVJINGtiLU1kMTNwOTdOeW5zX2NGOW5KNnBiNEtHR2JFWldrcnFyRUNpYWJ5VjdOY2xJaWszanNIZQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 05:06:09 GMT",
-      "description": "States urge CDC to raise measles death toll, adopt new definition The Washington Post",
+      "title": "Forty new measles cases last week brings state’s total to 265 cases in current outbreak - NKyTribune",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlWRUthQktGTy1makJXMV84Y2doRU5oRGFwSG5LdGVlT3JBOFZXQ3IwZXJncF9nRmthM19CWHNqbGNKbXUyN2p0Mk1rUGFyYTJlX3BidUxmMG1pQTUycmlnYVkwaF9mcFIteVpnVVlSRThDTERhVHVzV2FySTc0OEtyVk9DTDRYd0ZGZ0pyMm1QZ2ZrTGluaDFCVlRFc2JiRVIyS2NOMG5jdzRRak12N2RlcmxGbXBwa1E?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 05:36:05 GMT",
+      "description": "Forty new measles cases last week brings state’s total to 265 cases in current outbreak NKyTribune",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Preventing the spread of measles - KWCH",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yVFRNSWx3QVVDRENpcjVtdnpsWVlJRF9zQ0Z4RkZWc1hpeHhrVV9KYWoxZFlsTHlhZk9oNVBDY2RDYThxQjRob3NTaTdNMnlHMXlOTmlNeVdMR1BOMnh5V3BFb20wSTV4RDV1ZlkzRllNQQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 05:17:00 GMT",
+      "description": "Preventing the spread of measles KWCH",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -25,15 +34,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVpBb2JRd2M0OTNBQ0U1X2hzbnFZNEhQcV9MS0RtZ2RQMGhJY00tUnJjc3R5RE5YaTY0NzhfMnhnSkFDUWJBei1wZGNDM3RYZ2Faa284TnFlOUVHQ3dNN0VkMlFwNC1oS0xKNTd6SWlJSlN0YV9YanYxZEtra3lFT1BObEFNX0hPTDZ4ZGtwdVRWWFo3V2ZlYVJDZk1mR0pwZ3ZRdkxjc0JwUmdNSEhGWTBhWTdlNjV5UTdza2wxUDJ4OTdITnlF0gHbAUFVX3lxTFBCSGJwMWtrdXBySlpiZ2ZIOUZvYWpVZ3puc1BBa3ZCMlJKaEg1RnFueW1kT3dVU2NnMzFEX0FVczljWWdqQjZkT20xS01BYUtLUDN2U1NRWGd5WENyYTI2YzItdGdVUVBhZU5uYUFaZzNwMXpycWVXTDFBM1RieUZIdGJ2VmxYV3ZqRW5OcElvUXZSMjlDTlNUNFdoN3g1b1ZYakEwbXZTOXduUEdpYU1RR0FSbWxoWE9oRllQNlRXcTBFT0lzcFZ2VlBTMDIydmZxTDhBZjFDcU1ZUQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 03:52:00 GMT",
       "description": "Health officials express concern after 2 measles cases across region WHIO TV",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Baby born with measles is among 4 dead as Wisconsin outbreak tops 1,100 cases - The Cool Down",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmZMaG9vLWk0X0dzVUhMRmozR1JYUGpscDhuY3BJaTk0WjUwOFZXamFqaXM5WHJMNUozODZhWVJhRzBXWVVkc3R1cjdUNUc3ZDlvS19YVzBPRHZOYkJ5bDhheVNyYkhQYlNnNWx5eVp3QktpaUlfOUl5ME5sWW5RTzFiMFNxMEZ5d0dERjNR?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:50:00 GMT",
-      "description": "Baby born with measles is among 4 dead as Wisconsin outbreak tops 1,100 cases The Cool Down",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -75,37 +75,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Ohio reports 456 measles cases so far this year — an 891% increase compared to last year - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSk5TOUVidE1pZENDRlpSeVZBc0pwZENiNnJsaDRRenRUc0lTSHBsdEFkUE9LWW1yMjhKTzVYVFRPSll2RkVwQjdZQkNxQ3ZQUWJKdk9CdUtyODlPSzJaeDRCcmhLMTI1cVAxNkhubFY5ZHhOSkpHVmthNkRqYWs3Z3RERkJ3RlJSaER3aw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:21:00 GMT",
-      "description": "Ohio reports 456 measles cases so far this year — an 891% increase compared to last year Yahoo",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Michigan hospital requires masks in ER as measles, flu cases surge - The Detroit News",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMU0xLVJFMU5UNEtMSzJHZHNxQVA3UExPQUtHd1J6N1JDXzVBOGxFRGl1eDdweU14ZWRYV1ZjY3BtaTdwTWdEV3UxVGNHRVJHUTEtLW11VndTUWdIRlA2RmJqMEhEVWs4cTZOVDVNajBLYVBsRDMxbVh2TDBGdDVqUGJPOXJJcHY1SlAzT0hjemwtMnotd1hlM2xCTlN4YnJxc1ZOeW82Z0VLVGFESzU2ZWJEbzRENTVjbms1YUVpOGZtaV9ubVBBSVRoX1JOSGRqWGN3WUZaMA?oc=5",
       "pubDate": "Tue, 08 Dec 2026 03:12:00 GMT",
       "description": "Michigan hospital requires masks in ER as measles, flu cases surge The Detroit News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - Clinton Herald",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZXJrb2w5VjNfcEcwYnhiZ0N5NW53SnpBT3kxX0lLVW1faGlHVjlOM205UHh3YnV3ZlA3cXZTVmJYRTBJTDlxVDBESldiOTBJRTB5UWtYSWhCaUNXVXRwNE1TMFQ3N1g4Z1EwRHpuV1g1T0h1WFF1WDFyRXp2azF3NDNqWE9hVVFqTDdwSjc1bmgxVWMxOXVsVGR6QmF6UHZJXzNqNFJ2RXRNS0VkMWkzRk13TC1nVWVYNnA0ZVpkdUVZSkpwb2NqNnp0Rk9qcDE1SHFtQWhtckhHeG01TlNIU2l2QTRQS1ZTYmlMdDRzZDhzeWVXU1pvNC1RTmpUUldjRUVlLVcybl9vVHVPZ2RDbDNsUkdsWE9ycUJN?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:03:01 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says Clinton Herald",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2QzQnF0eUVjUTI4ZVZxbmI2OG1iRjVKeXFMQTY5blFVWlhLRXd0MEhHbndUemYyMGRfVzloMDJ2dzhfRE0zXzR0aEN3aHVHUHNZc01qLWQwT2RNS3d2SUJDbkpiR0NOamphdi1RMExWLXEyWFJUc2h1UXpLb2gzVEtSS1BqcUlvZVROSlJmc2RmQ1YzRXc?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:03:00 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News US state health officials agree on measles death definition after Kennedy controversy Reuters What counts as a measles death? State officials’ update urges CDC to accept their to",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -124,15 +97,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUp6bzVER1BQdlpLUHdtazF6NVVKcW5fMkdBSDRPQUxOcGZ4T2x0dlJhdWpXTmREUk9jVTZlczFnbXpFS2ExUG5GNXNnTDhvX25tLWowbTl1WHlyaDh1Y09kZ1l4S3U3dk5lQzI3d3ByX2NheFA2RWZlVUdBUG9WbC0yYmtuN0NhYzBPVQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 02:46:49 GMT",
       "description": "Indiana reports its first measles outbreak death after an infant contracted the virus before birth Medical Daily",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Health officials warn of measles exposure in Eau Claire - WXOW",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnN1T1J0VElxNGlZZmtFc3dNcFR4dzNiRGhpSDZMNFdRWmhSVzJfSnl6b1V5dDBGdTZyU1h0OUNGSlQ4V1lfNGVCYmMwckN2SmV0Wi1MMTZZOWEwZXpyUUcwZ0FhZnM3bVloSWxOcGtLeF82ZWthN0VmYW5SVDFaTWFGREdPVXdNX1F1Y3Y5RFVSUnB5TlY0SVNJUVdXeXV0dHZwMVNNMTlPZ1BqNFJYbzRVd2dZWEVwaFB3dUpNZ2NGOG9XTE5tWm93?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 02:32:00 GMT",
-      "description": "Health officials warn of measles exposure in Eau Claire WXOW",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -183,10 +147,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "US state health officials agree on measles death definition after Kennedy controversy - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRENjUXNWaW5UenRtTVg2RWx4MDY3UnhZcnFGQlI1OTctUHVsQVJCN3B2UFowZm1yMkhkczlKZTBCZVVuNXpCc0hlcDZQcGJya1lDWk44QWtDMlZvYlVhd0Y2QWNBNGN2cmFRc3FvcHRuU01qQ2JBcmpwRXZxMkZJZ0gydS1vZmNLNnRtbl93?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 01:17:00 GMT",
-      "description": "US state health officials agree on measles death definition after Kennedy controversy Yahoo",
+      "title": "US state health officials agree on measles death definition after Kennedy controversy - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEFCcHpqdU9OVGlDMTJTMENJMkUwM1ByX21lZzh2bDg5UF9WdEpHbnlLbHpGN2RhWTdlOXhvLVNNOUowVnN6LU9aNmxEX21CR0F6U3ZaVmZ1bFZ6NHp4VHFWak1vR1FQeXI2anhJcEY4S0pkeWFRVUpXMlpyUTB4TTE4QUllRlQ2bzVtcVVMQ1JVSEFHSEpuSV9vN1F2VmE3Z3NMd1RGb1lhUUdkclZDcTB3ZWVnNlRjMmc4dURyUFY?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 01:19:13 GMT",
+      "description": "US state health officials agree on measles death definition after Kennedy controversy Reuters",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -210,10 +174,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - Gwinnett Daily Post",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPU21fMmRha096VHNhTWhCdkN4aW40R0VoS1ZEMlNkUTB3NGJLdTFMaVJUWHpJajI3NFVCbUhZSEg3aE91SGhzOFozN2dJaEVXNHVJc1pUMHoydnVfY1VpMkxXVE5JWjR3a3FrMGVldnU2NFZMZWNwNlZMNEZTY05GR1FMQlZTTmkwbjhiamZHV2VwMDBnNFIyQTRlM0xsendvQW84dlBoSVBuTFEzajNRMjREdmZyeW1BTmdUS2VTcjVkMFY5eWxQY2x4cVIxV2dNY3MwQjA3VjdRYkx6WnQ0c1lNYVVLQXlSQnFQdXhRLTFxZEZWckF4UHU1R2RtYk9CTndiaEc1cUxZUU5jQ20wR0NEN2hzZDBiaWhpMjdTWQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 00:50:43 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says Gwinnett Daily Post",
+      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - Bangor Daily News",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcEpBSThNbzc2dlllWk81MzFEQ3ExZzJWUm51bnhVa1Ria0I0UmFZXzdXcDJrVzBzTjYxRGxnZG8tdmpnckoySU1tTS1QbWpGV1IwOUlEbkR2a2F5X1VmNW5WWXM3NXlBbUtNSF9MaFJQN3RWM2hwU3pySGJiMFdMcGljU0Y5UWhtTTJKdFRqNUktTUtmMEQ0OGJsTnJEckdTUm5PUHd6RktrZ3g3dDFZYnV2RTBVZmtGQy1NanRGdUtKdDgzV08tNURidUVNZ3ZOWGJvMjZHQU9Pd1U?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 00:50:42 GMT",
+      "description": "State health officials should make the call on measles deaths, US disease-tracking group says Bangor Daily News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -228,19 +192,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles exposure investigation underway at Miami Valley Hospital’s Berry Women’s Center - WYSO Public Radio",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNS1sQ0ZkeFdPZEJDNloxczlLcGNpS0Y3NkRqQm1Dc194cmpwemNFZDNTSU9odTdJRktTb29BdV93Zm11VkJPM2FJRGxsR0VkT2hhSE5tU3hneUotR1E3UGlVQmpfalhfYm1vZUJaTXcxaDgtRHhaVElqRE9iRklPQ1d1TUdPdDZTOUctYUNvRHhWUG1QekcwUk40bk5sWl9YSEl2VUxFbWtUeVEzNXdNbjMtWm5SMlFzaHk3S3ZOYw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 00:31:00 GMT",
-      "description": "Measles exposure investigation underway at Miami Valley Hospital’s Berry Women’s Center WYSO Public Radio",
+      "title": "With measles at 35-year high, CDC emphasizes vaccination and awareness - Northeastern Global News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91Wnc5REtkWXQxYlZlbEJ6VmhPU2dnMmpJMXQtdmcyeUhnV1NQZ2p5VTlIQVNDaTlrODVhRkl2NkZfSG1mQjBPSlJDcUE4SDV6WEl1bm9HNTVoMkJfbGpOVm9xZmlRSGc4UVMtQi1LcHN3U1FtRVhjY1Rn?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 00:35:10 GMT",
+      "description": "With measles at 35-year high, CDC emphasizes vaccination and awareness Northeastern Global News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "With measles at 35-year high, CDC emphasizes vaccination and awareness - Northeastern Global News",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91Wnc5REtkWXQxYlZlbEJ6VmhPU2dnMmpJMXQtdmcyeUhnV1NQZ2p5VTlIQVNDaTlrODVhRkl2NkZfSG1mQjBPSlJDcUE4SDV6WEl1bm9HNTVoMkJfbGpOVm9xZmlRSGc4UVMtQi1LcHN3U1FtRVhjY1Rn?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 00:23:36 GMT",
-      "description": "With measles at 35-year high, CDC emphasizes vaccination and awareness Northeastern Global News",
+      "title": "Measles exposure investigation underway at Miami Valley Hospital’s Berry Women’s Center - WYSO Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNS1sQ0ZkeFdPZEJDNloxczlLcGNpS0Y3NkRqQm1Dc194cmpwemNFZDNTSU9odTdJRktTb29BdV93Zm11VkJPM2FJRGxsR0VkT2hhSE5tU3hneUotR1E3UGlVQmpfalhfYm1vZUJaTXcxaDgtRHhaVElqRE9iRklPQ1d1TUdPdDZTOUctYUNvRHhWUG1QekcwUk40bk5sWl9YSEl2VUxFbWtUeVEzNXdNbjMtWm5SMlFzaHk3S3ZOYw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 00:31:00 GMT",
+      "description": "Measles exposure investigation underway at Miami Valley Hospital’s Berry Women’s Center WYSO Public Radio",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -318,15 +282,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin measles outbreak carries up to $58K in public health costs per case - WAOW",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVFRDd0x0MDV1T1M0MGlzdHQxbFctWmNfTWNRVHFhdU16RVNXWDAxWGJBOFg1VnZXdDdmUjhXSHdreUlMdXNBZVY1am02ck1KUWdKdUpmRWZGZ081eDdMMGZ1UFoxbGVyTHVYSTREWkc5UzRoc1JibFBSZVl0bHFmNjZtd2tqdFY4TFcwWE4tMFZ4OHQ4b21RdjhyUXcwYXJENVdQc1ZzLU9RTXNZa2Q2WEdBR3MzajhTbkFUYmpaeHVjTFVBMGVNaktYWGtxd1BSNEhoX1I2ckNmZUJWWGczaUhuQThyWW8?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 22:49:00 GMT",
-      "description": "Wisconsin measles outbreak carries up to $58K in public health costs per case WAOW",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Seventh Wyoming Measles Case of 2026 Confirmed in Weston County - GoCoNow",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXA3N1ZISk1DQUdIV0JhRVI2X0FKWHoyaS1zYW90dEhERXpYbndDV1MtRDVjNG1JVFUxbTRJdk9ERy1qbHVPbjNrcTRJVFFsdVNvX3ZxRE5oRlZqbXpSTnVabnBNQy0wdTZSWEJRQUpHdzhjMHdxSW11cU9HZjluOWdaS2dsLVI4eDNHNA?oc=5",
       "pubDate": "Mon, 07 Dec 2026 22:47:36 GMT",
@@ -381,15 +336,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Health officials urge Ohioans to check measles protection - hometownstations.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmwyNXpJay1qaVc4WW1vekdsdnVuYld6aFVVTEhyaEJYWEdVNjJDVHExWkZGVjVBdDlmUFZ2Rm9qaGMxc3A0T2hoX0x5aFowbm1jTlhjU0I2aGItQ2h4alp1UVdoVVRDeTNXTEJqZS1Fb3pxNURkWTFZNkdfYmVITWNRZTlwc01JbDYzTXpFdVlBck1GVGtrOVNzdnNyUVNGWnFMT19lVmY?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 22:13:00 GMT",
-      "description": "Health officials urge Ohioans to check measles protection hometownstations.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Public measles exposure site - WEAU",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HTk1DLTRfSzBYZ2xJNExadmJNbW1YVTdPanM0a181SmYzLUVCcTJqZWtBNVFOLVJZQW5nLTNfaE5NN3FEdVNnZzg1S2hJR2JrdU16NmxxOXpNU1JnWXpBd194TXFMcU5XVXpPY1pFUEtrYzM5Tmc?oc=5",
       "pubDate": "Mon, 07 Dec 2026 22:10:00 GMT",
@@ -412,6 +358,15 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTR3MVpVS2VxVUdRQmRVbmd1VUhlT0tuc1pVV3hhbmJwdmR0cGpEeU54MV9ncmdlcGZRSGFhbTg1LS1GdGlDLW92VktNbDBpM21uRE5JS2xVajlmaURkUlh2d1hnTVh5OEt0anJfbENReXpYMExGMXQwb2dkd2RuWFZlcVJwR0dWRjNGcEtoMFlyNHFJTFQtekE3VUxjUk1QQy1CV3hDaHZ1R2NIVDA5UHoyVE9ISkhZdVlv0gHPAUFVX3lxTFBHRHVlTWNnWE9XejVjT0lBNmYxdmd5Zm14S08yM3pSQmIxUjJOS1ZXNXJIZjRpS3lUdl93amFHZTFrY2JvajFCYUZYaE44b3VkRDNCN05YN3g3MVFUSVQyaEtlelZoVUcwZHN1ZkNlNTRtMEhWOGcxMUNjcmdmRTFKcklXTlZSZG5CX0VUVDBNeW9ERXpQS2JoN3BjdzAxVVhTTFV2cHVweDlXSC1WaUxYSzNRcUMtakhHdGFGTVRXS0VMeFBMbVJPeVFqX0d5SQ?oc=5",
       "pubDate": "Mon, 07 Dec 2026 22:00:00 GMT",
       "description": "Mercer Health issues visitor restrictions, guidelines amid measles outbreak WLIO",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Deadly, ‘very contagious’ virus case confirmed in the Carolinas. What to know - Charlotte Observer",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjBCWllfNVRmVFJMU2Z4SUFsX1R4bGdMSzhMWWNFNllzT3VCSzg4a0ZiSkkyM3VZX2dtaC1yWEVoZk91N3FHZVlxRUFUTW5nUmVLVFh4LWR2Rm5zWU5odTY0VE5lME9zRHRCM2VXT0ZWZnM3cktxNVFucmtxc3I5VTctYnhDUFE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 21:49:12 GMT",
+      "description": "Deadly, ‘very contagious’ virus case confirmed in the Carolinas. What to know Charlotte Observer",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -462,15 +417,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles exposure investigation underway in Montgomery County - WDTN.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdnh4bFRJdDEyV0ZSTTU3X1dQMVR4ZDFGNUdFRDRINjA3OVNuVEIwcjZIWk9xY090VGUtNl83aTJ4dEQzQWN0dFRLUzVxV1FJRG1aMHZwRW1TQXpDSndhdGY4bDB2UDhQZTBpT04yWG9SU3QtYVNldkN2MU5xZ2x0QkNEbURFelAycTVPNXl3V0ZBWkNWdVJpekhR0gGfAUFVX3lxTE5YZ3ZGU1ZscUp3M21iSXhIVTE4Y0lKMmxhZEg0MU1LeDZqRFE0TUxQc2JXeVJSQzlyX2x6Rmx4NmtzWmNqYTJUck9ZVm9TWElTdFExS1JWQ2hJSXh2TU9BQjZLemZLSTFKaTlpSE9HS1dSeWNnLXhieVNsU1NqZU1yaGx3UEh1WUV5aGNjWG5HOGRHb2xOb2YtMGpyUzBIOA?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 21:11:00 GMT",
-      "description": "Measles exposure investigation underway in Montgomery County WDTN.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "After delay, CDC issues national measles alert as holiday travel nears - Medical Xpress",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbVJrMFVaS1p5M3hKRU9ENEtUV0tXYjQ1VUI0enJ5ZTE1dzFzaG56YjFoWkYtWlNEazEwMS12RjdlNGZhWjZ6R01nZGFZYkMtdnlmTUpQQVIzb1ZNMDBKS1A0Vzc3WHN2T0hwMmM2My04VnY1MXMxWktLb0xqeE5qeFVMUQ?oc=5",
       "pubDate": "Mon, 07 Dec 2026 21:10:04 GMT",
@@ -489,10 +435,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Sedgwick County offering free measles vaccines - KSN-TV",
+      "title": "Sedgwick County offering free measles vaccines - KSN.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNlBwM29YR0NMV054MzFMRTlIQmVzMXhDWU9Hd3V4aDZFakVXSmF5N1p5aDNfZWhsZS1hV1lRaGtzOUU2V0lneGpjbzk1aU1OY2RQY2JpTVFkN3djeWV0aXlRcWR5NXhtWEN4eWpON0c3cFVhRkRkS0JZRS1zaXJ5ZG94YWFkZ9IBiwFBVV95cUxPTWlYVWl4T0tlZkpSSW8yTzZJd1FPTmZLMFZndXZVcGRDYzltSjlrZUVsZzhtQ2FfVmUzYWt3R1JxX2JZcWFKR1dpODdoMmRadWNIeVB2ZF8xa3cxUmFrR19kcncxbnhnU1IxMVB0X0NqMFZFakFRV2xQcjFRVFpxMjNrTEF0STA3Vndv?oc=5",
       "pubDate": "Mon, 07 Dec 2026 20:59:05 GMT",
-      "description": "Sedgwick County offering free measles vaccines KSN-TV",
+      "description": "Sedgwick County offering free measles vaccines KSN.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -502,15 +448,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFZsZmZCOGI3MmYteXExUUdiN0l0MnAtbnlmTFduaVJKalNtdGV2RDVYTmxyLTBvSGlNcGxmaWRFdnI5SExzSGNRQ0d0Z3UzNENDbG5yQ2owZGI2TXdmazFnMFJWNVJhZjdSMllPRXJCTWdHbjZZdTg0WW9KcWp0UTk4ZzQwYTgzeWp0ZlNlaEs2MUdYMHZiZnMyRjVHX1Fod2c?oc=5",
       "pubDate": "Mon, 07 Dec 2026 20:56:18 GMT",
       "description": "2 more children die of measles as US confronts a staggering 900 new cases CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Dec. 7: DeKalb County reports first measles death in Indiana - Fort Wayne Business Weekly",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXpUVWJEOTdqTnRJcy1hYjVZSlVFbmZWOXJ0czF5ckdxaDliM18wWnVFUEthNXYySDdpWHAwaEo1dDNLS2J1S3FQeFNIRzhnWHhWNEpaSHlpN2FDc2ZvNUZqbjJmSHlJZ0VTVWE5SFk0d3NWd2tOUENIRjQ0ZWhfSWQwWTdDb0Nh?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 20:45:00 GMT",
-      "description": "Dec. 7: DeKalb County reports first measles death in Indiana Fort Wayne Business Weekly",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -590,17 +527,8 @@
     {
       "title": "Southeast Indiana school district says testing reveals no measles found at elementary school - WLWT",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0ltTXhiN2kzQ0NzT1BwQ3N2M0hoNjhITW9CUDNpeFY2SGRJYl9rY2E3dS1GR2tXVWZhX3N1S3o1MGRoMWpKeFRISXFUNWJZU1B4WWoyNDMxQThMVWRfN1lzb09NWFFqMmdnNHFqQ3I1RHh2akdvTWxkbnY3MTUxN19CcFY2N3dlbV96Z0c5V3FBUV9sa1E?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 19:02:00 GMT",
+      "pubDate": "Mon, 07 Dec 2026 19:06:51 GMT",
       "description": "Southeast Indiana school district says testing reveals no measles found at elementary school WLWT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "What constitutes a measles death - news8000.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzBtRTRYRDFHcWphdDZjXzhoRU9aaGRfSmQwQkJlNVI2eVRhcWF3M0xocWR1MWh1ajNveVVDZkxhVlZjcEEzT1Y1M2ZPaURDenRsOWtUVFozRGplVmFnYWY5MkgzSnVhWU5vUm0wTTNLamJNWWREU1ctRF83YVo3Um9pN3V5bXZLRHFBSm10SFRQY3RVV09oeFdGZ253QWtrb1NkdTRYa3ZoOWdCZmd1UjYwQU9lN2M0NlhLb19tWQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 18:53:30 GMT",
-      "description": "What constitutes a measles death news8000.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -642,10 +570,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Why Value‑Based Care Remains Our Best Defense Against Measles - DocWireNews",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanVVbmcybU4zM3FkX3JSVTJPYk5xUHV5R2UycWVaVEJSVUo3aHhuQVBVVHJnR2E2N3JRcFhlQTc5ZG5URVJJVi1fdUQyX3dIWHpjVS1iRGZWVl8tQUlsQWRLTmRrUVQzQ28xckpSZHFBVHZfUXJsQVNWYkRhSVlhTm5lOUVuN2hTcGY0WHU3MEJMU1FIaWNoV2tR?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 17:01:57 GMT",
+      "description": "Why Value‑Based Care Remains Our Best Defense Against Measles DocWireNews",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "WA measles cases near 60: What parents need to know - MyNorthwest.com",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtZTd0c2t2X0tfWXljV3dpNWt0SktBaXpwQ2VHcFdmYl8xb3BBTGxhZDhITTh0YV9iNWFyRm1QVDNqSjJhT3BneXItQTV5UWVCdlRESjBoNUl0X3BZcnYxWUFzaENZR19NQ1N1WHkya3dUMzRzOFdvWDBn?oc=5",
       "pubDate": "Mon, 07 Dec 2026 13:00:34 GMT",
       "description": "WA measles cases near 60: What parents need to know MyNorthwest.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "What counts as a measles death? State officials’ update urges CDC to accept their total - CNN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oa3pCTHhIT3gxa21ZLVNPcmFWQW4zUXpaenlfVklMVDJpRVVyOVNMMW5lMUdoNGV2elc5XzZudmtPTmtKaE9kVWVxVWdGc3lEaUtfVTVTLWlrdG1SYy1IdWJtRWRFVkN4SmJ2VEFudw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 13:00:15 GMT",
+      "description": "What counts as a measles death? State officials’ update urges CDC to accept their total CNN States urge CDC to raise measles death toll, adopt new definition The Washington Post State health officials should make the call on measles deaths, US disease-tracking group says AP News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -660,15 +606,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Marylanders asking more often about measles vaccines amid rising cases - Maryland Matters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2MyM1hWMVN6XzNXRFdWYUhQc0xqZjFSOHg3YlR4VEVsZnRKM09FRWJPT3owa0VRY1pGdE1FdGRMeVRZVkMwbkpWZ0NFTmhMQ0U3SWlfQVN3LS1nY0xBZW9jNXFZWWFxM1NEZ1Zrc0g3a2VWLXNZWXM4ZVpQMXUwdjRkWFM1ck43V1pUX2FNY0QxWHpyTmhrWDZET0gtc3hocDQ1Ym1MdjAyVmNuUkRj?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 10:36:45 GMT",
-      "description": "Marylanders asking more often about measles vaccines amid rising cases Maryland Matters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Infectious disease specialist discusses the risk for measles in adults - NPR",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHl6b1ctS1R4enZPbUFDckFLdmpVeHJnbVp1cncyODJKU2tMU05qVVVWNktaN2g2eU1BY0UtSjlUclRoNER3UlFtQmx5dXNqQkVnd1phTG9RVTV1X0RYTVhDV1QtdDNORV9VZjNUUmUyYjh2di1QcXlLX3UwMnlfRm1mcHVEVUFfQ1ktMG1tQlpwSVozcEJRVWR1WFdyS2VDM2poU1ROa0pDOGliMTIwMUQ5VHU?oc=5",
       "pubDate": "Mon, 07 Dec 2026 09:45:21 GMT",
@@ -678,28 +615,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Six governors: ‘The federal government has abdicated its responsibility’ on measles - STAT",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEp1akxfMjMteHR6TTR6cDJ2dXc0SWpfMWtHXzloWWVQaWVRSEdZbElkanRqbmk4MWl0VEdOd0NTTmRsQ1l6YWRpRkZCNGhfdko5REoySWhTU3Rpb2JVbUZkNHMtN1JVY0dKSjZNaVV6Vm9LRVJtWVNCMnhCVmZTSnFJRkdUdGYtRS1uelp3ejVDNEtpb3E4Q3FDSjhPN0hBbjJubW9NY2gxeVBwY3RlN2hManhaelVBeHNTUWZmNk5pU0Y0aXpOaEcyRQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 09:34:58 GMT",
-      "description": "Six governors: ‘The federal government has abdicated its responsibility’ on measles STAT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "RFK Jr.'s rhetoric and the expanding measles outbreak - CBS News",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2E2NnEtM20yb003T0FfLTBUTUJjTG42Y0Q3eXJqTDdNTi1OUzZXX182TVd4UFpYMFFoUENMc0JLOEJIZ2QyZmdENW8tUzJ3MDIzXzFRWjBVS0lhZXBlX09fM19BU3dvZXhZdnJ6bk5fMnVxSG9ZZjJ2ODc2NEJzeVdHNFVvX3ZZdlE?oc=5",
       "pubDate": "Sun, 06 Dec 2026 15:25:27 GMT",
       "description": "RFK Jr.'s rhetoric and the expanding measles outbreak CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 23:45:50 GMT",
-      "description": "CDC issues long-awaited measles alert as outbreaks widen The Washington Post",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -717,7 +636,16 @@
       "title": "CDC releases measles alert as cases climb - The Hill",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWk9HUHJ0b3ljOXQ3cVhicGNwbkF5T3lDSWhIV3E1cXRvRmdDeWFsRElGR0Z2aFIxNUdCMXNaNGxCNDRmcFc4YVBOdmlYTl9zQnVfZ1QzLUp0bFR5bTRVYlZHazljVklVWmFocWhnVEpXQS1yUl9BM0VxcjZWMk5jVENqYnJFZW9yS2fSAY8BQVVfeXFMTTNYb0MtdndJc0dPR0J3RmFFbzA1a3hmdENQb1NEcmF6S3FHQlp4WjZkZmRSSTNTN2FMNWFSMm9kY1AyOVRFbDNIYnZTeG9jVks2UEpxRFctMkV3UVBBcGE2emtvMDZjdzFGaV9PSmpEOWVpMjNJeml4RTZ2OUtRMldiQ0pZbGVkVjYtbmI0WFk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 17:59:00 GMT",
-      "description": "CDC releases measles alert as cases climb The Hill",
+      "description": "CDC releases measles alert as cases climb The Hill Marylanders asking more often about measles vaccines amid rising cases Maryland Matters Six governors: ‘The federal government has abdicated its responsibility’ on measles STAT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 15:46:51 GMT",
+      "description": "CDC issues long-awaited measles alert as outbreaks widen The Washington Post",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -727,15 +655,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5",
       "pubDate": "Sat, 05 Dec 2026 04:00:08 GMT",
       "description": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting Centers for Disease Control and Prevention | CDC (.gov)",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWZnWjVwU3ZKQ19SWkFOWTVrb2FIMUhadkN5bHBIc0JxUWV1c09mTDBiVElxRFE1WEhITHRVZWNqZlFxM2Rxb2FoWGFZeTk2Q0lKT1Q2dDYxdkREVGR3Tmk3d3Vzd0lWWER0M2FSSGxDVWNmRW41WHdEajBycklPSjhRMUl5dEhEc0tTc1RTTVVtdy1lODhMdEgyZm12SXJoeFNBYXI1RF9xX3hPQnZfWtIBtgFBVV95cUxQWWpCTk1xMHhwU2JrQVVmNGlod1R6cmVIdTd0ZzlMVUIyT2hGUmE4RXF1UllUS1FfQ0RxYlppUEk0MTVidmdQQ2J2LVZJMG9mUTJ2YlR5dEM0Z0xiQkxYTTdSVGE4Q2R6VjZ3dDQzSFBQT0RMblBfZVd0bXhkNVlzWG41LS1fdWRPY290STN3MWpDNzhWa3NpcUVSMGNfeWVXRGpNNElyTC1tZTJnX0c5Q3hhUGdYdw?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 01:02:30 GMT",
-      "description": "Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades ABC News - Breaking News, Latest News and Videos",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -763,6 +682,15 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTFFS3FlRVEtd0kyQy0yRHRrVHJQdVA1Nm1hT0ZfeDRPMV80TVBLMnJjLUxlT2NyN1NoZy04VDBEVVlqcDlReTNNak9jV2pMR05KMk84dldkaG8tRjBsSzliejhsWDdSM2ZQbG82MWVVWWMtWi1ObFlIWWM4OGYxc1hB?oc=5",
       "pubDate": "Thu, 03 Dec 2026 18:36:31 GMT",
       "description": "Measles Vaccination: What Adults Need to Know CIDRAP",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin reports first congenital measles death this year - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 00:33:00 GMT",
+      "description": "Wisconsin reports first congenital measles death this year The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
