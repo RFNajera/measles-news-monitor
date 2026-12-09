@@ -1,12 +1,66 @@
 {
-  "updatedAt": "2026-12-09T21:15:46.884Z",
-  "itemCount": 87,
+  "updatedAt": "2026-12-09T22:16:00.656Z",
+  "itemCount": 97,
   "items": [
     {
-      "title": "Measles Outbreaks Prompt AAP to Back MMR Dose 0 for Infants - Pharmacy Times",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGliUy1YMUZMODZZVGFYRG50MXQ5VHZEek9jOUkzRVN5eldNTExfRERTSmFEZDRlQTRyS2xGUU03dTZzN0NzQVF2S2RxeFRXSFdyNDVzcF84dUtyQTVDdjZ6WTVJeldNZ092d2hoNm4tdXJVcWt2aDJhUW52ZzFCa1g4RjIybGZUdGljakxBNk1DQjg2Z0E4VDdB?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:09:36 GMT",
-      "description": "Measles Outbreaks Prompt AAP to Back MMR Dose 0 for Infants Pharmacy Times",
+      "title": "Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMy1JS01JLXU3R0tSS2lzWDhReklJWjcwV1Z0VE9JT3dmY3hsT2FRTmJxbWh6MkdFS1p1SVFGQlRTLVpsaS1rNEwydzExbmtVVDlXVzl0Vjd0RzV4OU9xX1QyM0l0MlBRT3o4Mm5Ob285SWM2eThSWFNmNGNRTDJvYlE5TXBqZHZqUzN0Wld0ZjRETmh4a3Vqak5iUDJUd2ZEVlVfdm5RVG1DTWtBTGZz?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:12:53 GMT",
+      "description": "Babies traveling in U.S. may need early measles shots, doctors say The Washington Post",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Health officials warn of possible measles exposure at Mall of America - Star Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUVpM05mVXlidmZfX0N1RWNoQ09mYlZFQzVjeVY1bjd4YjNkSEd2dU5rYVJ3eFJ1SUl6Vlhfa3F4aXhNa19HVExLVXFwXzhWQ3RCSTQycVZVNVRKS2ROLVFwZ0hYdkY5YkJ5SWJYNGNCQnJmS0RRakROMHRTZDJkY3JZSDBHSXV0OWNibXBPQ3pLZ3RVRGhqbWw0bzhhVjRBSUFjSW1wa19iRWs?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:40:57 GMT",
+      "description": "Health officials warn of possible measles exposure at Mall of America Star Tribune",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WTVG",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXJ2R2U3Q3ZfLVFoM1d3cWxvbGFOWG1GeWU0TE5ELVYwTUs4aGxVVVQ2SGpBOV9NV2E4eGxudTJYa1pFVmh1T2hLYWhjU2hzRlRnUTZCZ3p1a0dUZjVOTThMOWR6eENka1pWRXJmNTJPY09zT0JSYi1ZeFBpTXctVFVpN3ktQ0U4ZkpaODdudE81UktKQklqaGRaOTZkb21OZ3pQaWdlOHhQaHZucTZkQ3RjRHFnejg?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:40:02 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WTVG",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "MDH warns of potential measles exposure at Mall of America - kaaltv.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQm5yQlR6MDIwYnJseXNYOHZrNW9TT09vYWtqb2NKNjI3d0JvZHZCMnBjSXRhd1FGbTE4dnNTQkxRdm5mY1hGcmE5aURoV2dIX2FXOU9XVTR0RUNqRXViTEZUNTdKc1J2V25tcmpfVGdwWUhSWFU5VFIzUDZUc21pV250Y1dMRk9qenJvZVhUWFZmZ2dVTWRoVWc0aFZTZ1k?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:39:13 GMT",
+      "description": "MDH warns of potential measles exposure at Mall of America kaaltv.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WECT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUdjbDFHRmI2LUhlckVuNGdmbFBtT28zT2RjdzFVMjlQSlktb1ZTb1pmOWtRdElQcUtFalg5eVBRNFh3WTNZTVFONzJjallRNk5XYXRWT3NtNk94U3o5VC14RnhCOEFTbVNMdGk4N2RUQ1ZaTGRlT2xia2VoMTRZdTNWbThfaFhWSk1vU0FMQ1pBMkNzRGYwUmgyUVpEQk1WR3E3clJpcE9uQVRWTTV0WnNRaEswUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:38:45 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WECT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Alaska's News Source",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUlViNjRyVDdhMHN1SnNXNF9faGZVTXNvdzRtc2ttVUxQQnM3MTVaX0tvdlVUNmRxMmNyRC1ldXQzQ3dYcll6ZHBYZlJzbWJGWkxIRk1pTUl2NkNjVlg4dGJvaXZ5UWxMbHZCYlVheUV3NzNiQlVHMFBiZnp0NXpnRXhCYjd6cURKWnF0ejZkTmxjMDE1XzdhN2JfWTk0cG1obnVJWTJRMktQNllXeUpOd2QwLVF6TlRPWVYtYU82VGZKMmNicVFF?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:38:45 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early Alaska's News Source",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles outbreak reported in Mecosta County - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclZvNGRyVGVFTklHZWNXZ1lnbElvbXhDbDd4d1hVUm9MN0c3NWV5WkpZNmt1VFlwaUN0WlhsTjl0QXJQd3lCMUs3VFI0WjlrRk9mNHYtb1pEajd1NXBCY255Z0tKZWc2ekhKTDFRTFYyWmk4bXFBN3c0NU1KSVFnYkFQV01vWFE3MnhF?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:30:00 GMT",
+      "description": "Measles outbreak reported in Mecosta County MLive.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -14,8 +68,143 @@
     {
       "title": "Pennsylvania measles cases reach 1,864, with 44 new cases reported - fox56.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlBuM2tud1BkV21uYjJULXp0cDdtYjV5UUFxNFRRRGJlb2dRYXVmbW5ONlIwTGItdkFKblNneVNESjhsX19GdjJ1ODY0eGdFeS1VN0tqUmxNT3RIcjlMNDJ1cVpDUHdJdDlDREM1d0FocXowakdqbEo2RlNvcWhDYXlXZWdTTEU2TkZQZ3BIYnZNUXVUMm9sdzMtUlZBbmdKbVZxMS1vNA?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:05:01 GMT",
+      "pubDate": "Wed, 09 Dec 2026 21:27:46 GMT",
       "description": "Pennsylvania measles cases reach 1,864, with 44 new cases reported fox56.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Minnesota health officials warn of possible measles exposure at Mall of America on Nov. 25 - Valley News Live",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1NTUWRmWUZ5Q2dibEhCUmhKTGVqRmtEMVByVllPLVgxNXR6ZHpha3ZCVUdGakMxLVZ3Nk5PMGJYU3F6UjNPbVZOR1RKaWdTbnVGdnBxMHpFODZzWGVWNVpoRjd1UnBTUzlZeC1yOE81THpqTlRDMHNWWVc0QWw4WTh0Y2pWUnhZZ3NFcVEyZXJNN0JLa1E5STFPeTVFd2dCTDlkU2ZkRzlBVVdwOV9ZQmk5bTYtSzJOMGptUw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:24:00 GMT",
+      "description": "Minnesota health officials warn of possible measles exposure at Mall of America on Nov. 25 Valley News Live",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - KMOV",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWJmQ3lRMDZKS0lGbFdfLWRNSWtDak9pa2RJY04wSVFJLWVvX2xmWF9ETHJKUVRCWl9zT3phNlZPbVFkZ24zaV9pX1ZiYkxORUtXeThNWGhlWXBLUTFlaG1CUXl6T3lqWFBJRjVFTGlkbzE2U01vUEZBaEpEN3FYN0FrRk1vN0hRb3dzSktpZlZXWWRXVGFDSlZpOVQ2cm1CY1FlVldUU1dMMkZkU3h0V1pOdElYbldfUjczY01rbw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:22:50 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early KMOV",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "MDH: Measles exposure at Mall of America in November - WDIO News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3pGNnMyd2hzNVh6UFJiRWVpX1NSX0VZQ0Q2ZDRnUDJDSDVxblBzTVhSc09JYlU5QWZqdUZaZUllR21IMmRnb2o4TEdDZDJ2ZnRJX09iZVMtTkhxNVNLNmtBSHp3LVBhRUxIRnJGMHcwQUh3X3Zmck93NU5iY0VCTFRsaGtfanB4aGhzaVJ3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:21:43 GMT",
+      "description": "MDH: Measles exposure at Mall of America in November WDIO News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Leading pediatric group recommends earlier measles vaccine for some babies - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVUyZjhlZlVGMHNaN1dOTDhyLUF6a1RfbEpPMG1LbVRVRFZPSXN6MXR6R2wyQmR4c1JESktzak1rM0gxX1hTMmd3Ukg5QnVwckJSb2xNY0lMVjIwNTZENktsV183Vks4aXpDMVdyak9iRER5TzV0S2JkdHh5RWNuR1RBYWlETFl1NHJlSWlJQ01WLWxneEVB?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:17:24 GMT",
+      "description": "Leading pediatric group recommends earlier measles vaccine for some babies CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WAFF",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVVWZmZyZmcyYnVGcFROd1JFZlU1dnhBbWlPZ0ZqMnI1a2xtZmdEbDktdnVlTzJvWHllaS03ZEozNzJmcnVabkQ4UXpfRGxoUlJ5b1hBZE9HWHFRRm5jM3VIaFVuX2VRXy1Hd2JOZDM2MnpscnNTV2pfMmx1WVZONHZlSG9CbjBCSGV5SnZ3RldKWTllUlBmNXFtWWIwMEp6emlKNlYzMlJaam1UcUJRMUFueDV3QQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:13:50 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WAFF",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WILX",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWZnelJaNjFoZ1BEeDhFNmM5ajZjb2xEeUNDSURLNkFYVnVObUZlRWxhMVlNTHFOVFd0djhhTjdVS0FTbGlKMHZMUXNlSE4xOXBXVlhYMVlPUW1jbnFlZWxNX1hQX2lZdHEyYUtKSC1qa2NlN3pFbkl0b004eXNIc0dyM1RPZnZYUkhBTkNwX0Jkd0JRLTMtQVVBZWJqS0JycDFWQndyWjNpYXZFVzNJUEdRTGwyUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:13:06 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WILX",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - KOLD",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEM0ZjNtbWl6QkFjQ0ZCTFp6ZHRmdUowaDczVWV0YnNUSkU4UG1mcHo3Vl9PUDc3VlA0RWxVLW1LUWJwMVQzRTBqSTNtRzhLblBqejNwODZkUWtkZDBHQWt0NnJfeGYwb24zdy0wNnF5a3BkeVBqS3QxQnBBN3VDYm5WUDEwRDZ4LVJqcGgxRkhtZlU1ak51SjhNUWw5OXNqMEYtN1ZMQnR5ZmtkYXZNak1xU0hZZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:12:22 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early KOLD",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - KFVS12",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2U3YkRXbEdEUlBMMXE3MVlITFlyMC1ad2tuVi1pbkJvNV9PTXlJM1A4cldfYWNVbkY4MWxhWl9ZeFRONDM4cVF4QjMycHpUb29VZW5vN045SkxRTmNFWTlzRVpRQTJIVno2ZjFWaE1UdWtPQ3R4MVV4TzZTOEZacWJpTXFzNlhteDlfRzZHNmtNVjNXbVFnV19YaV9MVXVVSl9hRWllOHlNWXNWa1Fhck1pbkdwQ1Nv?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:12:19 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early KFVS12",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - FOX Carolina News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTFWMUQ4LTlpWUFrWDJHUTlEaTM2aTJKZGZXY0k5LWEyVEFpcGRWNHM0a2Z6Z2hXXzAyeXZVWXlmbXF4OWFkN3RCajREYUtHZEMzbWM4WVI1bnZvZEotVXVnN2ZTNWZNMGx5cGlWZGdtTE5uZGpuZVJmX2hfRXRjeFB1T1UwMV92TnhFaVlQM1FKUHN2UHhJSG1MTUdjQS1WTkY5UkZtTktlcm1wRUcyY0ZITUxjSjk1NzllSUJOaw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:12:06 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early FOX Carolina News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WSFA",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVBhYmNYTXJFQS05clAwU0JIcm1YQS1LRHZDQ2RVQ3BESWZhSVRjVDdSU2dGVjdRTWw5NkxCa0tvTTQ3NmZHaEdtRlAzT3h4bDJXUUhib2pkQzlmdXFxN1BRY25BdlcxakJMTnViRXQtMk96Y1dibEV0bTNSSFVyUmFKSmNfa1dRVmowM2tRdUlCdzVjX2dVclF1SU0tTjlDNi1GUXlvM19XaGREa2U3SThQeXNGUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:11:56 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WSFA",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WKYT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0lVNGFSMC1IQ1JVV2hmal84UFhCZ0U0dTRvTFpTSXNpc1UySTk5MXh2cHZ3d3ZXWk1tQnctYjhTNWdEb3hCNlAyaTlDbFNQZG1ISURDX0xZdHdRLTVVeWRkYjdQdUVGNXdyQ1hlTDl2NDNIZmFRcHpzTGp1SVVsSURNdXBJclVNNUR5SnFYN2daVkJ3WnUyamE4VGx6M3JEZTF0M1o5bWZtdWFvc0JjRGR1SDJmUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:11:54 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WKYT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - fox8live.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUlnYlpjaVM0YXVEd1JEN0FWRGFjZTN3ZXlscnJ0Vk93TkJtNWhYTEI0cEdId2FTdnFrcVk3UmtxM09RaDRJeW84WmZqRjlYS3NCNTdGRXkxOVlMa1FkMFVlMEo4UElZeGVtYUU4YldmcERPNEFSYUlRXzlvaUpRcXJPYXVEam9qWmR1OFlHTlBSMEttYzJYWlFrSFFfeDVrSGUxOFZDWUtOYzVpOHpTVkVkSlpNdlNUZEdz?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:11:36 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early fox8live.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - WSMV",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFZLbkdsaWxvbTc5QkNHdzlVb3lhUWphZDhKQ2VpeHgxbjFmM1BfWmxpZlExdDF0ZUZ3NGFzRE1yOXJXSTRwTDBQMU5XamEtVWdOLVBZY2hUQWdzcHVOeEhRbGFMbDJ4MkJvZFRiU3pnNHNyaC1pUHYtSHEyQTZXRWRpTFhodWZLeko4NlhsX1VPbng0TkhadkI1QVpLSWJuOWpaRFRLM0NCNDBuc2F0T0w3X1E5Zw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:10:46 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early WSMV",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Bangor Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXUtdkhRSzk4NWcyQ3VoR0J2azRlczlEQ05NQ1cyODEyRjJPb2hrYlJnWmJ0a1hXUFA2dlAzMXlKT0VweWxyRUZzNlJyQnNVazlUeDJPb1JqYnJaMUs3SDUtYTZwNDd3RlpZN2cwSVlJdV9lUVNzQWVsYXNSNU00Sm5hUUNsR1p5NmVsZGFFbkgwanVxYWJIN0NwZTlCNC1mSmc?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:10:00 GMT",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early Bangor Daily News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles Outbreaks Prompt AAP to Back MMR Dose 0 for Infants - Pharmacy Times",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGliUy1YMUZMODZZVGFYRG50MXQ5VHZEek9jOUkzRVN5eldNTExfRERTSmFEZDRlQTRyS2xGUU03dTZzN0NzQVF2S2RxeFRXSFdyNDVzcF84dUtyQTVDdjZ6WTVJeldNZ092d2hoNm4tdXJVcWt2aDJhUW52ZzFCa1g4RjIybGZUdGljakxBNk1DQjg2Z0E4VDdB?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:09:36 GMT",
+      "description": "Measles Outbreaks Prompt AAP to Back MMR Dose 0 for Infants Pharmacy Times",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -30,10 +219,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "MDH warns of potential measles exposure at Mall of America - kaaltv.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjFqcHg2OWpxVGdScHNUM0tidnRhQVo4YzZMOGVhaFhHVWs3cE1vYzBIbGk4eWZkdWhmNnptRVlnOFQtSGdMQkNXWUN5WTZpcDRQNTVtcV9HdjQ2OWZyT2JvbXdGMk11enpRampsOFdjbTZQU01OVEZPSzJMZDg3YkFERlVqWkN1VDZYS3MzbUdWaEVjTVZ3V2VsRUs?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:00:56 GMT",
-      "description": "MDH warns of potential measles exposure at Mall of America kaaltv.com",
+      "title": "Van Wert health officials announce cases of measles in the county - WLIO",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUTRRa1BpYlBaS1VVdk9EczJKUkZOeUNGMmYtc1paaWJMRU1YUUxqWHpBOTFtN2VraXJzbDZEUDZmYWlzRUthRzVPM2hjN3B4Smo2XzIzcmFiRm1yeXc5enJwVXN2UDM3OFV4aXVGMXRMM20yMEh1TGdmQ0dVSW5fRXFrUk1EblFCdGRzbnVtakVwdTctUzlwUTV6Skh4aWVLbXfSAbYBQVVfeXFMTlZWUXUtemllV3JCUWZGQ1M5TGZIYWdla1JpVU5JMkZaTjdCSHRsMmh6YnY3MDh4MnQwT28yN2ZKSkZ4WkNFVFBOcUFsSFB2RWZhNlVna1lEY1BDWHd6LTRBN21wMHFfMjctZ0V5amlUclRhYnlRSDdSNHhHQjVvSGN3cWJ4Zlc3UGRQODJzQ014N3Jqbnh4ZmJwelYyeThacnpwZ1IxcjFad3hiamY1SzI1dXotX3c?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:03:00 GMT",
+      "description": "Van Wert health officials announce cases of measles in the county WLIO",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -75,37 +264,19 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Wisconsin Adds 205 New Measles Cases - news8000.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc05FZjAwSGZ1SUtfOVd6LTdFVlU2T1hYd2d2V2JEVUt1N2xobVdmUUNEaUFmR1BSRkRZSmRuVXdHdDdEREVkRnE2R0tmQnowdzFEMmhhN1FiRDA1YzBwaTd2elVDM3FreXpfVWpqVHNqc182RHEweUVtUFZEQlRrem9vdlNiclRCMlVVc2Y1SnhPZHlEam5CMzVTQmttMERjQnpwYnR3Y0RoOEZZLVY3ZmMxLVc?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:35:00 GMT",
+      "description": "Wisconsin Adds 205 New Measles Cases news8000.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Berks reports 11th measles case of 2026 - Reading Eagle",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWUlYdkxJWThaMk1Tck9uQ1VkMl9IVk9BSy1oVThLMHpteWVsX2c5ZUw0ZUQwOUdzSEEwNjhoT3RwRzZFUWJWbThqb284V2hoTUVrenJjb3ItZEo3ak1ESlBTVlJPLTllNHVwaVFhTjBrbVhmSVRJdkJETTZnallCN2UxWEF0WW8?oc=5",
       "pubDate": "Wed, 09 Dec 2026 20:33:40 GMT",
       "description": "Berks reports 11th measles case of 2026 Reading Eagle",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMy1JS01JLXU3R0tSS2lzWDhReklJWjcwV1Z0VE9JT3dmY3hsT2FRTmJxbWh6MkdFS1p1SVFGQlRTLVpsaS1rNEwydzExbmtVVDlXVzl0Vjd0RzV4OU9xX1QyM0l0MlBRT3o4Mm5Ob285SWM2eThSWFNmNGNRTDJvYlE5TXBqZHZqUzN0Wld0ZjRETmh4a3Vqak5iUDJUd2ZEVlVfdm5RVG1DTWtBTGZz?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:32:05 GMT",
-      "description": "Babies traveling in U.S. may need early measles shots, doctors say The Washington Post",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Health officials warn of possible measles exposure at Mall of America - Star Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUVpM05mVXlidmZfX0N1RWNoQ09mYlZFQzVjeVY1bjd4YjNkSEd2dU5rYVJ3eFJ1SUl6Vlhfa3F4aXhNa19HVExLVXFwXzhWQ3RCSTQycVZVNVRKS2ROLVFwZ0hYdkY5YkJ5SWJYNGNCQnJmS0RRakROMHRTZDJkY3JZSDBHSXV0OWNibXBPQ3pLZ3RVRGhqbWw0bzhhVjRBSUFjSW1wa19iRWs?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:31:52 GMT",
-      "description": "Health officials warn of possible measles exposure at Mall of America Star Tribune",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - TelegraphHerald.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzdSNlZNblY3RXpZd1d3T3k1SnFfLW5QWEczckVLMENSY3FhNUwyWHVwdWNaUmd2YzlZblU0UlF5QzFTSnEwNjZpVkFQeThhZXItXzluQVdCOW9vd3p1MmVyZkVtY2pYbnFTUW8zMS03Q094YkxkMktteUtfMlAyTVFnT2tiYTg2dF9LU0laY1h2VFFRNVQ5YTlKNUI4aWNiaF9z?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:25:00 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early TelegraphHerald.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -120,28 +291,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Durango Herald",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQTIxWEgxenpwdlBNR083WE8xQTFvdXQ2Nmh1RnJLaVJvR1R4MG1XYTItNGVPWjJkemhTQ2hLOUZRbkJrXzVuQjYwM2ZzMVk5UlVBX09kd3pYQlMweXZjVTFXNXhLSmNhRlZYOW4xVXFwSklpWXVVMTV5RkZfci01UFZoY095NEpxVjYxY3BBZVg3VE1RUzFQNDBfUTg4N1dzWkJWekxuQUxqTVhUZmdZbE1zbUpEMU82UVBQMXVIVkVCbGdsMnV4cXQ3MHJLZw?oc=5",
+      "title": "With measles spreading, U.S. pediatricians advise vaccinating more babies early - New Castle News",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRzlDV3lTd2JCSi1BdEp1UFJSaHB2Ni14cURpY3c1cXJVVnNSem0xc0xycG03RHVmanFuVmoyN0pzemZ3N3hpM3cxMGJNVGJONWVVU3VfOW4ydGtZQ3o5MGlCc1Z5TURsaGJxd0NTa1FMcGNleVZzWFZLVHMyZU5HXzgzOHRCeGRUNDFZcnpIQklzUWRpRXZYTlMzQ3FpcXVkYm1GV3ZnRmMyZGRleF9EOUZfbDF3VWdkMUZ4Q2Jyb0VLTnZEeFJjd0RkZFNJeEptWjdpOXlCN0pOaVcwMm5hbVdfempMS1BhYnBqYmpNd3dINWRVbGZ2RC1BRGs2NkFtWFE?oc=5",
       "pubDate": "Wed, 09 Dec 2026 20:11:00 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early Durango Herald",
+      "description": "With measles spreading, U.S. pediatricians advise vaccinating more babies early New Castle News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:09:47 GMT",
-      "description": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "MDH: Measles exposure at MOA, unknown specifics on exposure window - 5 EYEWITNESS NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVpfeXVCb2VPZl9hM2dKNlR4RHIzQmdSVlRxSUp3TDNfYWs2ZzgteVQ2Nlk2eU5ucmMwZktlOUV3amJjb3NockF6anZIUHFqOGVxa2FnS2NEaFN3Qkc2WkZtN09hcllSNkVOTkZsbG5FVEwzVHlMSjg3MnYtZDBBd3RvRUl5ZXlUbW1UR1lvLXlLZkQ4aFJNckJfdm9XMnQzcmQw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:01:32 GMT",
-      "description": "MDH: Measles exposure at MOA, unknown specifics on exposure window 5 EYEWITNESS NEWS",
+      "title": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQThNT3JoclFLaUhleHBRRWtBSjdlVG5GRG4tRFVkWXRwSXQtVWlQUldGSmY1bVRqR2Y0MG5FejhXRWtQX2tVdndmX3dCZFV0NzBJQS1ZY3VEZXctQ2tCc2RXYmU1dG11VXBaenB0WkpZTG84OTd6VDRpQ2FyakxTQkl5aDVMVGdHeHU1ZDljVEdGWDYtWlN3OHBrR1hXaWNCdDIwanBETXRiM3FHUk1odVZ6cUVyUkY5?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:56:14 GMT",
+      "description": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges Reuters",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -169,6 +331,15 @@
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSVVTSVloZ1RYeTF5d1VlRzE3cG9uLUc4em9uNUdWTTJsSXQxYS1QSDRfbXVBOE5ZYThXUUZlbGQwcHFWTFFiSmF2ZV9qV2lIS2pSRHJnYk84MDU4MjFuemxzNFV6VHZoSXA5Mk9lLTJKOHE5T3BqbFQyRTMybDZKLVc5bVNWMU1uY0dpeDBPQnNLdDNBdWJFeE9EbmdyU1ZqbUt1dFdsdnpLWTRHZVJRdlBnSXRSU1pTbU1JeFFQN2hneDhSX0luWklFdWVLZU5qOWI5a1FuM3h4SlJfTXhXWElSS1p4X1ZGN01qa1BpWUluTGdmS01TV2NIR1htY0xfd29B?oc=5",
       "pubDate": "Wed, 09 Dec 2026 19:40:00 GMT",
       "description": "Measles in Minnesota: What to look for, how to be protected pinecountynews.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Leading pediatric group recommends early dose of measles vaccines for infants - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUVqRzBEQWRuZy1KVEVpUkpUbzg2VVZ6TVBzVTVtd01qTzUwU0lHQlpSb01jbm1Ka2hjN19CTXVNY1dicXBMZDZibE92OFdnYTIyVmpsUXJLSlhtaEtrRXpnRWxkcG9hY1l5U0RvMlhPcjl2UlJ1LV9RZk44REM2ODZra0M2aVFvMERrTVFR?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:38:00 GMT",
+      "description": "Leading pediatric group recommends early dose of measles vaccines for infants The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -246,15 +417,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - yoursun.com",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWFZiRXk4dUhOZUFjQzMxYXhrbXdVNGNWUnNQRS1SdU0zMTRaQm9Mems0dnhiaTRxQ1VROS1ZS2dSc2QwRnNwZGhSc0Z3NTVETnBtUzFqN1NaMFd5WTYzaUdXcW5CRXFQMWo4Tll0WWVURXZHR3J0b21mVHI4cG9UT0JMZDk3OVhWWTZIRlliYzFBcEZfbUdqU3BRNXF1dzdMUDJONHpSWjU0N2RoSTRWbzUzVFZoZ2F2MWlsR1FUUVd5NVNDUFRGV0dOQ05uaEMwS1NCakU0OERQTTBRVTcwRjBwenBpLU1JZUNpaWJqWm8wSkFw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 19:00:00 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early yoursun.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Five measles cases reported in Mecosta County - Big Rapids Pioneer",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFYxdzBGUkNXR1ZkVllzQXItLVFnalhRQnAyY0hHSmpTX0VOaW11OG9Sd01BWm1JaHBfLVFpdWVLY2locDc4ZUUzQjdZdDVNWnBsUmtYNTN4dGw4Uk40TFNIbVVlOEg2MEo4b2tEMko2WHQ5emdWQjNkTzZQdlE4U3Z0b00zRDlRNVVxWldMcWk?oc=5",
       "pubDate": "Wed, 09 Dec 2026 18:57:43 GMT",
@@ -264,28 +426,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges - Dewitt Daily News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEJkeHNNVDRabUFNcUpPMDRnM3RxMUZDZ2NxNS1wR195dkU2d2p6TUFDUzlZMFpOckdlSGVwWk5ER1RwM05WYzRudmt6ZXFyQ0xEdWR5NHlQM205OE5vM0tvRnFQSUd1YkxKeGJtbHd0MUpaMFNOWjQ5X1FlNG5OMU91LW1DNlVIa2pYcmNUS1lXNGJheV9vUU04M3Y5eThEcVJCYl9B?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 18:56:00 GMT",
-      "description": "Pennsylvania measles cases climb to 1,864 as nationwide outbreak surges Dewitt Daily News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Health officials warn of potential measles exposure at Mall of America - Post Bulletin",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXBzSTZRMDFBTDFuXzdJWGIxOGlRLXNhOEp0VUdUWWdPbm9lZjM3S1F2YWs5N0VPWm9ZTHYxZ0FPekRuUkxHN3cxMVZOenRjOHpvaDNpTmNmczNPVFZnejNCM3pjSXBRSFd4VW04WnBkM2lQQnFrUVByWUVVdGs5anR6VUhRYnN3XzhqbWQyc05GcmJjaDBFWi1hVDdxN0VCbkMydUs2MVNpUQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 18:53:10 GMT",
       "description": "Health officials warn of potential measles exposure at Mall of America Post Bulletin",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles outbreak hits Mecosta County as fifth case is confirmed - 9and10News.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0hyTWRPWF9LejF6LVNiNkhVdjFwSHVzdFY4aDA2QVRvU04zZGNqR084OGd6M0FhbTdZbjRqX3hERjFwNkxvdklhQmc3bjZKNmtuZXVucmdMQ3gzYXpzNmwxc1pIUHJhVmVlR3BFNWFpcVVDNTZXSUl6WEFveFpTUi1iOGpZcVYyclFZcEl4Q3BLYlVCOTF3elkxWFdfN2dzX3Vvcw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 18:44:43 GMT",
-      "description": "Measles outbreak hits Mecosta County as fifth case is confirmed 9and10News.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -372,10 +516,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "As measles cases surge in US, health officials stress importance of vaccination - Denver7",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGJYb2dMUk1pX3FUVWIwNU1TeVdqS3VVMFFwcC1iQ0VBY3dBVEU4YWUzT3ZhU0VhSDZRZ201ZzRzazEwOVdqdUIxUWUtZTRRRU1yVlJ3ejFIMk5nYTlkcC04cGZkcndieXQ2blhkNnY2bG9fR2xnY3d3REJvWTJyb0I5X3V0WnNZeDhqSmIxLUZSQldKaUFsc3BRVktzdEtCekt4TGh0ck9KMWR2U2c?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 17:28:42 GMT",
-      "description": "As measles cases surge in US, health officials stress importance of vaccination Denver7",
+      "title": "As Measles Spreads, AAP Advises Vaccinating More Babies Early - MedPage Today",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kSlZMVmJmYlp1aWt6VmJIMjBzY1F0YTVUaHVqQjlKZ1N1YWFYTGE0dWlUUm1NUHVWYy14LWh6MEQxUUxHVC1HUnhUSFdWbXBVdk1MMGFMZ2M2WUZhSWhsVklXMEVzSWJFSkQzYWpn?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 17:31:30 GMT",
+      "description": "As Measles Spreads, AAP Advises Vaccinating More Babies Early MedPage Today",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Experts say infants as young as 6 months may be eligible for measles vaccine - WCVB",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEt5V2JEc1ZqcWNodm50RGZwZVhpZFJGa3ROVkFIbS1ZWUJIY2pLVG9kTUw0UGVJSThrSm5ZejZuZ2JhUDgzYW1ueHA2REZodXcyRDBRYkxGX2RUT3VwUFVxTERmWE5hUVdmeUszXy12VTZRckV1TXRrX3hXd3Zwa25oWWJkcGM?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 17:28:00 GMT",
+      "description": "Experts say infants as young as 6 months may be eligible for measles vaccine WCVB",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -411,7 +564,7 @@
       "title": "With measles spreading, US pediatricians advise vaccinating more babies early - AP News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT181U3JSOVgxYnRTWGxaQmN5bXIxOTJQOTFHSlRqSndDWDMyeWR6c2Nxc2NpWkZCbVVMR3h0bldrcDQzbWMwMFllSXRiLTBESnpRQU1jSjBfXzJra1BiTElxLVBXZ2lOZmdFbURiN2JvRkdLLXBndlBtTzk1ZmUzTnhOOUNKelh2Zzc0cVl3MjZFSDdvckhlVHJuRDk?oc=5",
       "pubDate": "Wed, 09 Dec 2026 17:04:00 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early AP News Earlier measles vaccination recommended for infants traveling near outbreaks STAT Leading pediatric group recommends early dose of measles vaccines for infants The Guardian",
+      "description": "With measles spreading, US pediatricians advise vaccinating more babies early AP News Earlier measles vaccination recommended for infants traveling near outbreaks STAT As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies The New York Times",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -471,37 +624,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles cases identified in St. Croix County - Pierce County Journal",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3B1NHlKYnZTd1k0RlhGcGJoY1puNk53SXdKbDNRdkpmUGttMDFuTkpsRnRVNjk5Mm5qUF9JcTBYdGdGR1B3VzNEeFpXdDJFckQweVgzelRuS0RvSF9zRjJtMGFDMU9fVDlOcl9Zbm1JSURVLUg5aThkYmQ1TVpkMnhQaTJMNFQwOUViVVowTEJtY3pvcy1WdDFYQQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:14:00 GMT",
-      "description": "Measles cases identified in St. Croix County Pierce County Journal",
+      "title": "Pediatrics group recommends some infants over 6 months old get an early MMR shot - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZURKZDlhcE1rYVFlN1dZcHVnODR2bW1CcGZnLU95allwYzA0Rnpha2VJZ0tMU1FnbVAtbXM0c25fQXc0d3NtOEtDcG9QLWNZYzNJNDBUVjFZRHpTVUQ2TlJjMU51QlNsa2NLTEo5M0VGMjRadTM1aHFGQS1IaE5Fa2pXcmllYTVJRHRlZm1QVndQWFF2UzN0bk1LQmRqeFJHWXfSAacBQVVfeXFMTWxFOXlwOHpPbnJvUmpna1pNWWdSVUpQOXZfWGIxSmI5UFdMdzZPa1pLMFBZeG9xQ3Nhbm4tWHdnMERrSWFDcHlnOVBQQy1jV3pMOU5Kb3BWaElSMW5reFV3ZWpKTEVtLVhTRExYb3VkS2gzc0JjY3ZoQnJvd19ROERZUDZ3d05TLUFybkhEd3l3bkl2OVpoUjdVYXMzbVBwMUdsX250YUk?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 16:27:56 GMT",
+      "description": "Pediatrics group recommends some infants over 6 months old get an early MMR shot ABC News - Breaking News, Latest News and Videos",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Surrounding counties report measles cases - Pierce County Journal",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFhfM0Ribng1N2NjQ2xlTFJHcXk4VlROZTMyNjBsbEM3bjZBbWJJS2ZSUUR1eGpNU3Qzd2JuckhvNk9YN2R2a1VuQjdqb0xlNmRBbXlFbGYyTE03ZXRUbGJWbjM5N2pZT3pmbHdnTGl3MTlSYVJndnVmY0xpdXVHbjZmbUdtMzBCM21YZkp5a2djaGJXX2ZFcw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:12:09 GMT",
-      "description": "Surrounding counties report measles cases Pierce County Journal",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Bozeman Daily Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdnNtWmtZMGVya2VnQ1hnZGQycXVIdWlPLXJwZlFucXRIM25OVlNBdENWLVVpb1ZDNzZkTHdfa0ZaNXNIb0JNLXNPRDQyNWsySG5lMzl3RzV1NndVWXM0MTB2cGNhdDlpeDRjZGwwbUxqc2RZeERTZDBpTTRueHd1NFJlMnVVcjByTmR5ZmNhN0hXdXR0dVBRYlF1ekZyRWlhbThWOFo4RHRXcGJ2anBMVEE0NnJlejZOeFFSSmdNYS10WE1IOWhJRkpUS09MQnh4VzFsZVJPRTBuUm5kSVdPNzlVZDUtY3pkUXRDaGhSNHBlZjdLSXJiTUdHRDlvZDc1ZV82Sw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:00:38 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early Bozeman Daily Chronicle",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early - Oskaloosa Herald",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaWh1VXNSZ011Z29HaG52QkdIWGNlTXFmbnFwd3lpaVpXeGVidkhnVG1MeEp4Q3dOUUphVTZkbC1walNfRHN6czNleThkdEI4TjluOHVnc285MU9CNDIwclF4cmxrblNTRWdwSDl3WFl2d3dLemZJOGFUdk1oQWNoSWxyR29vNnlLUlEyRHpWME5zUm14WElyU3l2cjZnb0FiMHZVakFXSl94VWo5ZUlrbUZET2trRlItVjFVMG11T19pVTc1V1piMW9DcUtjcTkwZzBsR1h5cnlCNFRBWGczdXJXbjBwRVJYdW5mcUhxNDhIQ3diOWI4NTBzWmE3M0lO?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:00:38 GMT",
-      "description": "With measles spreading, US pediatricians advise vaccinating more babies early Oskaloosa Herald",
+      "title": "Do Adults Need a Measles Booster? What to Know as Cases Rise - Stony Brook Medicine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2NMRU5mSGpYdmZiYXVERHh2dWZDTnhfb29uVm82c19PMVlQRWo3Mks1THQwSEpYZ2RrZGhKR0pmWk5kdXNQTzJOQjVUQTYxd3NlOC1TUkxPaVBPby00QV9ldXhabmZkMzNtREZGMlVjWmhlcERWRGNPTU42TmR4ZnRRX1Etd0EzczdFd1ZOY294OEJD?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 16:15:48 GMT",
+      "description": "Do Adults Need a Measles Booster? What to Know as Cases Rise Stony Brook Medicine",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -516,33 +651,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Experts say infants as young as 6 months may be eligible for measles vaccine - WCVB",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEt5V2JEc1ZqcWNodm50RGZwZVhpZFJGa3ROVkFIbS1ZWUJIY2pLVG9kTUw0UGVJSThrSm5ZejZuZ2JhUDgzYW1ueHA2REZodXcyRDBRYkxGX2RUT3VwUFVxTERmWE5hUVdmeUszXy12VTZRckV1TXRrX3hXd3Zwa25oWWJkcGM?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "description": "Experts say infants as young as 6 months may be eligible for measles vaccine WCVB",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Do Adults Need a Measles Booster? What to Know as Cases Rise - Stony Brook Medicine",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2NMRU5mSGpYdmZiYXVERHh2dWZDTnhfb29uVm82c19PMVlQRWo3Mks1THQwSEpYZ2RrZGhKR0pmWk5kdXNQTzJOQjVUQTYxd3NlOC1TUkxPaVBPby00QV9ldXhabmZkMzNtREZGMlVjWmhlcERWRGNPTU42TmR4ZnRRX1Etd0EzczdFd1ZOY294OEJD?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 15:58:47 GMT",
-      "description": "Do Adults Need a Measles Booster? What to Know as Cases Rise Stony Brook Medicine",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles prevention, preparedness remains important in Darke County - My County Link",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmV6Z25Vc3pyMmZKYkFNdlpzZlJRT1ZMTXdxSG9POVhPMFpxamptc21CQWNqa240a0s4dTRTQmFwdE9GSGNDNHVLbU5kZ1puak5SVDNUUXQ0S1VTZlozWlhZSFRCZk5OVXBsaEROT1ZiQVlsSlJtYU9SVjZDYUJsTXZ4QklWcWdONzZSb0xnX3NuZHdxeHc?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 15:49:53 GMT",
-      "description": "Measles prevention, preparedness remains important in Darke County My County Link",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "The Risks of Measles During Pregnancy and Congenital Measles - Johns Hopkins Bloomberg School of Public Health",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGppM1hyb3ZpdVJPXzdzQlZxc3VyUXlIbXdIQUMwSWFYVEtaN21EWFVPYWoxaUpLeGJiOEJvTDVsLUFmclcxNFZzaXkxZmNwX0xaNkVxWjVST0RwOUUyNGFSclhnYXVjbjU4ZFVNQThZeW11Yl81QUlhX1hiLVNTYWpPekZSZGh0Um5sS2JLZDJYMkNMRGU4ZGNR?oc=5",
       "pubDate": "Wed, 09 Dec 2026 15:06:19 GMT",
@@ -552,10 +660,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Officials share new location where Iowans may have been exposed to measles - WHO13.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHRDMEptalRHaVc1Nl9LUlVtd2xSQ29BVVFZUUlxX0pCSzJMdGhxNGJUWEZYRWx4QTBIc2hIOVpRVzhISEQzbmZBUTcyVWtWWHNzREpIZ2k2UjZJT1VIZ3RNWW5OMWtib0VJd1AyM1lTQ3dNVU9mTXkxalI3bG85UXlpRHEwU3d2OUR6cHlRODllVkVuRlBFbVJkbm96dUQwaXZEVll2SlpERDVI0gGyAUFVX3lxTE51bjIxUXpiV2VTM3ZNT2FzUVRabE5wdDVvQjJxZlJvcXpLYl9xYkxfUS1QV295Q0l3QkpOYThzV2tSWFRnZ2ZDcXM0b0tjek5acVU4YTg3dTdHZUFxUm1aZGtPSnNIdGNBOG4xVjM3RFI2SERyR3RDZHZKTkRNTzBkdGd2eTJNOC1kc05sU2MzYzlBQy0tdHJtNE16YTQ4WkVudnZ1Z21SaHloWGZlWlZ5MHc?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:18:32 GMT",
-      "description": "Officials share new location where Iowans may have been exposed to measles WHO13.com",
+      "title": "Before measles returned to Wisconsin, warning signs were already there - Civic Media",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHVnX0Rad2pIbDNmQjZlUVhjR3prTUs0SXVRWWNTbUdFVkdJLWZ2VkRUMEtVZkM2TlRMdHl4b0xUR1J2R09GcWFKQVJYdVo3eG13bmtZbTdQbGpRU3paeTZBeTBtVXZqSGtkZ3M5ZXEzbVpLTk5fWDhFcEhib2d0aXBlQzZxV09oTHBmOFp4UVdHUmdRVG1KUzBiLWY3TGdSQTJpQmlQX1pVOGM?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 15:00:00 GMT",
+      "description": "Before measles returned to Wisconsin, warning signs were already there Civic Media",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -583,6 +691,15 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRF9seFRySmRoNE81c3luYkp6WW1fQ2otTEJqRTZLUThlNGwzUmdIS2lJZ1hueHZTejRvbWtYTmtFZ2Mzb3g5dUxVc29uQzJGb3FLeEFGQUstM0N2SGpjU1Z0Y2g0RDAtZEx6QUFwNmRhalAtaUJiU09yVWVSSjl4Y2lMNEVVc0hHOU5qeTFTQXVqazdLZDZv0gGrAUFVX3lxTE5WUFpiLXNEMDlmeHkzc3JYTWlRVVF6bVlWczZ4bzA3UlBBU2JXQlNMcHMtSXJwS0NFWE1URkdXemFKZzVpVVVNWDNXTGp4aGpLR0RTb2E4cFNpR2xMV1BOeF9ScFpFR2VhcEVweU4tUkp6ZU9GR3ZTMW9WTmh6c05OX3JNdTVYeDU1OFV0SURRQnRyLVR2bDFYXy1zVERkSzV0OFhhQmpvTXpxdw?oc=5",
       "pubDate": "Wed, 09 Dec 2026 11:36:00 GMT",
       "description": "Vermont pediatricians answer questions about the spread of measles WCAX",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "‘When we protect ourselves, we’re also protecting others’: First measles case in Southern Illinois confirmed - WPSD Local 6",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQdlljLWpWT2ZBek5FaUtpTDE1d09mV3dWODF0bThmODlIWEFsb3M4R0xvS3pKWXd3Q25JRTdJdWpaM0g4MkpfY2VraGVjTDNnRWg4T0l5aHJCaGJPLUVqZXZrUWk4dzNNTUpyMlh1bGprRnhTNEUzaXN3aF9BN0J6WVJfM010VDdzdDUyekRNWmhuazJsT0hZNmNoYjlzRWFXSHdxWFhEZTMzU21xS2x1bUZnMHpVbUllQzlKNEotSHItMFhyeFFaOXoyNnBjMHhFVnVrOHRBTUxwZDlWZ3JDdHgwY0prY2x3VGc5NnZzc3lhLUU1cXk2VFIwYzdPSGlVdnAwOXY3ZC1aSFlOVXJNY0NxQVNPWHFmekE?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 11:15:00 GMT",
+      "description": "‘When we protect ourselves, we’re also protecting others’: First measles case in Southern Illinois confirmed WPSD Local 6",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -660,24 +777,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her? - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWlYdzN4YnUtTWZVVXZybzl5Mm1XNHBSUjhSVDVLZUtzWlVfQURJWWZaWjA4T1BrazRWLTB6WTEyenh6QWtuOF8zb0swSFBCSnV0R3RkYnhJTUZNcWNrUlBaeDhrRnNsRldITmFYNk8ydmxKTEFHeEMyZW41UmpVSTh4bk1xVVhvdFYxRWZ4SFBLSU9RQU9RU3FWc09vUHpnczJxdXZZSGpzUml4TFpVZA?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 18:19:30 GMT",
-      "description": "CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her? CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Prominent public health association tells CDC to count all measles-related deaths reported by states - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEoxMnlCMURuVXVvN0FMbWtOZkdjczNUc0ozWmVrWkdOeXJEMV9iQUhhckZyRFBPbXl6X2xzdW1EaUwxbk5IUUZXcnVBWUxzV01qb1hZdHFTVkNCdzVscXlEQUl4T1ZMM2U5S2FGQUt2SksyUGZLMWVIWE9SQ1dZUUE4TjhOWFJla05VQjdTc1M3NGwtYUVBOU9Eb01IRFlKMkZkQWJ3cjRQNWVGamlieXk5eTkyUy12MmU1Rm5oWQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 18:14:41 GMT",
-      "description": "Prominent public health association tells CDC to count all measles-related deaths reported by states CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "RFK Jr. says US ‘committed to regaining measles elimination status’ - The Hill",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVg2S01oZlI3UEI0X3BwbG9zYjRteGxGLTdqSURxOW1RdENNRmlsVE5LUUNtVnBtYVVIX3ZCQlhPTUdrNWV2SXd6WDBKRFhkY2E3dkRnbFhQZEFKOXJIV0drcVhGTGxnd0d2MEZUMnZzSlMwcHVWWG82c2Q0Rll0cmdGdU5UbHlQN3hUcdIBkgFBVV95cUxOQ21LeDFuOG9XcW52NDZYcVBOY3VMaXo3Y1NsM1VfalZWM2lYblBLcURkWTExdGZyTTFrdlBNMkVKUm0wb2pLZXZaUURDdEsyUndUb3RpM01lQVdqdXpoV0pmLWMzc01pX0RXN2Z1b0VOQUdyOHEzY2lSS3pYaGtwLVA0TF9mRDQyS3NKck5QdFNFdw?oc=5",
       "pubDate": "Tue, 08 Dec 2026 17:40:00 GMT",
@@ -736,15 +835,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWZnWjVwU3ZKQ19SWkFOWTVrb2FIMUhadkN5bHBIc0JxUWV1c09mTDBiVElxRFE1WEhITHRVZWNqZlFxM2Rxb2FoWGFZeTk2Q0lKT1Q2dDYxdkREVGR3Tmk3d3Vzd0lWWER0M2FSSGxDVWNmRW41WHdEajBycklPSjhRMUl5dEhEc0tTc1RTTVVtdy1lODhMdEgyZm12SXJoeFNBYXI1RF9xX3hPQnZfWtIBtgFBVV95cUxQWWpCTk1xMHhwU2JrQVVmNGlod1R6cmVIdTd0ZzlMVUIyT2hGUmE4RXF1UllUS1FfQ0RxYlppUEk0MTVidmdQQ2J2LVZJMG9mUTJ2YlR5dEM0Z0xiQkxYTTdSVGE4Q2R6VjZ3dDQzSFBQT0RMblBfZVd0bXhkNVlzWG41LS1fdWRPY290STN3MWpDNzhWa3NpcUVSMGNfeWVXRGpNNElyTC1tZTJnX0c5Q3hhUGdYdw?oc=5",
       "pubDate": "Sun, 06 Dec 2026 17:21:16 GMT",
       "description": "Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades ABC News - Breaking News, Latest News and Videos",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 23:45:50 GMT",
-      "description": "CDC issues long-awaited measles alert as outbreaks widen The Washington Post",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
