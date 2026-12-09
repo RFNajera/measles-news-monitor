@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-09T06:29:08.094Z",
-  "itemCount": 96,
+  "updatedAt": "2026-12-09T07:21:02.380Z",
+  "itemCount": 98,
   "items": [
+    {
+      "title": "WPHA urges vaccination to fight measles outbreak - The Advance-Titan",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVJkTlZ4cmZYNWNKYml3OGtwYTRyTU5qZ0JEckxMSHRNRE1BSk5FSDhlSVg3c0RiSUlMOTZLODNFeVA4NHFsdDZBdlI0cFlzSG45Nnhpc2plOFdNYXgxN2NiMWhPZWRuZXBMMHNucjhMNW05ajUyY0VnN3BBS3dNV0V0aWZMb2xIRFVRbnNlMGs1MFk?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 06:43:34 GMT",
+      "description": "WPHA urges vaccination to fight measles outbreak The Advance-Titan",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "‘When we protect ourselves, we’re also protecting others’: First measles case in Southern Illinois confirmed - The Paducah Sun",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcHV1SkdSd2tzbnI4WFRaV2JESFBGYjc1VHRVNEdydzl0d0RrVjU3U3lhSnlxVHJzcHFHZXA5dnRyMTdYSllzeE9GeVRFVThpUC1yVlVaSllCdFN1ZHNqS3VOUGJUWEZjeXpxT3JtenZLMzBRUjU5elM5Znd2Yjk5NTNabkFBeVZrZXpXS2VSQVJjbjRyZ1NfenFrNWFuTlQxc2FBVVFoZm0tWVZTSHQ1MnZSb2MyUmFRX0VDaEFTQ2MwbWZMUkNvQVdsTDZhb3ZQYmljVkR6My1pMXFNRmUwTXBSNDcxZTFrV3BOWUhuRUxLeWV2ZFNXR3FtSlM3aHpCYjFBM0tacw?oc=5",
@@ -48,15 +57,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties - KTTC | Rochester, MN",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXJJa2M0OUthYnpiMWh0SHlvMFlXeWRPZm1SY2IzT2xwXzcwUFIxdmxSYlRhUnhSZ2UyanBKVGhFUVdrNHdIM3BPQlppdDZSM1F0RFl6RXdEdk1CRVVqRVlDVi1LbkJvRDV3ekdVNksxSmpBejRHTUtKanJhbXMzZ3lIandFOTU0UFlqWllGclQ1clJ0YmdXbUk1R0xzZFppU1lB?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 04:28:00 GMT",
-      "description": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties KTTC | Rochester, MN",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties - fox10tv.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGxGZkVucGtXMUxNaUtSZjFoczVCc2dtSXZncmptNHdwUHRzYW5QZ3ZNVk5fMG9NZk1rYW5rOThZMzhDT3hzSmtJM2paNzhaNU5FTWZSdS1aZnZJcFFWMFMxTlVpTmdCVDlTSnJkcXFOc21JcFNIS1NyS2QxWkE5THNXMktvTzZINi1mdzBvOTF4MkkzQmxuZzBTNmhPN0Q3dWFRbUYxRQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 04:28:00 GMT",
@@ -70,6 +70,15 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVBGYlJ6MF9OeFVEZ3ljMWsyWFNTd1dFSHF3TjR3dkxtMHRFd2p6aUFpUnZPZENYSlhlSDc3cFlFQmYtSkdFek41dEYzYjNUY2pUVzFJVTRDaU1sTGM1RzZsbEdOMFFKY1h4ZEhBR09VQkZreXhTaE1EYkw4dDdCRVdOQVAtWHhvUnNnN3J5YmlpVG5OUXBlVjRRNmdfcHE4d2lB?oc=5",
       "pubDate": "Wed, 09 Dec 2026 04:28:00 GMT",
       "description": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties KBTX News 3",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties - KTTC | Rochester, MN",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXJJa2M0OUthYnpiMWh0SHlvMFlXeWRPZm1SY2IzT2xwXzcwUFIxdmxSYlRhUnhSZ2UyanBKVGhFUVdrNHdIM3BPQlppdDZSM1F0RFl6RXdEdk1CRVVqRVlDVi1LbkJvRDV3ekdVNksxSmpBejRHTUtKanJhbXMzZ3lIandFOTU0UFlqWllGclQ1clJ0YmdXbUk1R0xzZFppU1lB?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 04:28:00 GMT",
+      "description": "Wisconsin measles outbreak rises to 1,668 cases across 33 counties KTTC | Rochester, MN",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -93,6 +102,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "What should count as a measles-associated death? Disease-tracking group finalizes definition - Rural Radio Network",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0Z6V01lN0FyVHA4bi1fek1DWGprc0RLVnlmVEx2QUIxNk9RR0ZxYVJpZE54WlNWbDJfOTlFbUtGZFMzTjlucGdSQXdvM0swcTdKbjNDdnJfb2FZc2ZnTmIxOUxWdkRNZFFfaEI4SE41c0FsM2xSMVNzS2FhbVRxNjdnVlFsSEZTeTVYdlVzZFE3NkpHYUttN1hPckdhbm1KWVMzdko5QldPQUN2N05lUFlOOHlaenBxcHRJaUU3M3BUNVVTUXBVUldyelBqRmEyT1NZTlJfZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 02:53:46 GMT",
+      "description": "What should count as a measles-associated death? Disease-tracking group finalizes definition Rural Radio Network",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "State health officials report 1,666 measles cases since August as outbreak expands to 33 counties - VernonReporter",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUZXVXlMLVdlaVV0X3hyd0NaaE50ZkFEcnE5MlN4bmlVSHE3OFZPdkhZaHFnWHV6VDNtX0xoaXF0Q25ya3VGU0lkWjdGTEt5eVlrSkVQQm9ldlFOWmVPUGR4V1FpQ2ROOXZHUDItd0pEUkVPX01OekpZZzRNYjFBQzNzNDBkYVl1RWFKcDJZVGh5eXYzVU1DSms1SklVWmgyemhMLXJXbFdiamF6dlNPRFZmcElybFhXMUJvdjBqczJPQQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 02:36:05 GMT",
@@ -106,6 +124,15 @@
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2Q3OU1TdEpVbE1sLUw2cU0xLW9nZFBINjRDOWpOd0hwZlk5MklJbDdRTlhmQi1VZ1hXblRjeUZBQVV0TXFNYllmY0Qxa1lxQ1pnS2tJcEZTUEtuTVZHd1l2bHpOWmo2aDJQTXJnSGFaUVJ0ZTVlUi1kTmpSaC1CeDlWWnIzTm9QazZsMU1iaTFvenlhazZIZ0x1Snk1SmZkdjdjanBNMHBfWHp3RGtqd0ZnZG9taWhKMG9EcVpER2JQTUloUi1QNTNYQmY0ZG9sRmZ3RFBIcm9DSGdSb3hrcUlXYjh0S3ZCbFVJNDRhX2o4aWJkNUhGOFlBZzJLb21QaTVzekRCZw?oc=5",
       "pubDate": "Wed, 09 Dec 2026 02:10:15 GMT",
       "description": "‘When we protect ourselves, we’re also protecting others’: First measles case in Southern Illinois confirmed WPSD Local 6",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "New measles cases continue to emerge in Seneca County as total reaches 160 - WSTM",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEUyVWxuWWhsWndVOGNXaHVZbHRVekh3OTNoWGpJMjlKSjc5R2E0VnBZMWZFZTZuU2RPLS1WalU5X3JyWXlpcnc5UkpBc2hLOHlKZ2QtUTZiMTNzcm5JZXZueFNCcUJaYXk4ZDVoSm1OVkd2YzZ6ZFFGSGxlSXBfUURXVl9wY3dZT3Azc1pYRTQ5M0Z4YmtjLVpRR1hPWUpqVG4yZXZtV0NCVDQy?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 01:28:56 GMT",
+      "description": "New measles cases continue to emerge in Seneca County as total reaches 160 WSTM",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -345,6 +372,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Allegany County Measles Update: New positive case in Willing NY - the wellsville sun",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkRFbTFHY1hNN3JoRE9sRXBNU25DQmhvUUFGUC0xUnhJdTBYbk11cV9Oc2JxN2pfM3dDVkVJZXYxWXpZZG0xcHAtbEUwX2hNYjc1bnhWU2ZBLVowSkgwUU1DNG9TeExmOC1IRkJFY2trQURsaHUyLUR0aEljT0FGOThUQ3YwOUNnWndxMFNKcGx3YnBuVHFtTGQ0aDdGTDE1YTl5MzhOSzg?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 20:46:24 GMT",
+      "description": "Allegany County Measles Update: New positive case in Willing NY the wellsville sun",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "What should count as a measles-associated death? Disease-tracking group finalizes definition - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ3dselJsZTVwLVJldUNGbmdIUS1DSDM5Q0RLeGRsVUIyd3cwVXYzaER4aUl4a0NkcWJlWW5ndlNCT1lBYVFmak5TelFBNXlQbVZjVnJtQkRXQXB3SldSMjZHdE81R2pSdGJIc042Vmp1azhnc1U0ZEx5Q3g2MWtGYVM0bmIwX2xpSUxBOVpGb1dFLTYtNlBXTldkNUxiWG1wUHZJZlQ2OGM3Ri15VWfSAbMBQVVfeXFMTU16WXF4cW1vTE1WT2Z6Y2d4VWdkSXFaX2tIUUJqSW5aNDFJdUxaNk9NVGJ3Qm14aC1MbzBMZjVmU2g1VFh5bU5aN2F5UTV6U0pGT2VrVGd1TzdwRXA3RkV4enkwa1FCRFREMlZNSTI3Z2RlVUM2bFotQmNWNTVlNjV1b09hT1JwdFlFeTFzTms0MmhiSkRFeG5hU0hrMVNmczRtbEluSlVEY3ZPZUZMWGRfUTA?oc=5",
       "pubDate": "Tue, 08 Dec 2026 20:37:04 GMT",
@@ -357,7 +393,7 @@
       "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VeGRYdE51amNLMnJqQ2VkRTRFTkR2cTJJVFJMVDMyVU9acXJtQzN5aUxheXdocTZ3aWRSWDJSQ0JCRkw0Mm1uS3I3NWpVd0RxSUFMTm9QLW1TUDlOdjdtMFdQZDAwRzFpWGpYMzgxSHNCQlo5?oc=5",
       "pubDate": "Tue, 08 Dec 2026 20:20:00 GMT",
-      "description": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ The Guardian Disease Experts Approve National Criteria for Measles Deaths The New York Times 2 more children die of measles as US confronts a staggering 900 new cases CIDRAP",
+      "description": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’ The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -651,15 +687,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Trump Administration Sends Mixed Messages on Measles Vaccine - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMF9rY2drU0xlNWwxMHc3U1BSRWRaLWRJTmdiS0xsckZDR25xQ1FHby1RYkNmUFZOQWlzNXdHRE85RkVQaVFESVoxckNSdDNQYXBwUENKeTN3LV9tYURDdXpsUFBwdFRiWHloMzNETDVvSE9JLUdaZW00Tkh2LW5vQ044N1hNUWxEWmpwQTVqbGpwOEozcHVWYTJJTzRyby1JNkZTSlktMUZ6Z0c4bjdtWVFURWI?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 10:05:00 GMT",
-      "description": "Trump Administration Sends Mixed Messages on Measles Vaccine Bloomberg Law News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "SIGN UP: Here's how to receive text updates on measles news in Lancaster County - LancasterOnline",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNXzZGaXlXdkVqQTc1NVc2emdRS2hlenExcGpXUUxIUnN2MUdkS3NXSUQ2Mk5tTmVPbW9uZnA5bndyMFdxbDhFZGhHWGI0eVVaVjlUV3ZRTk5IbzB6clh3c0JVR0JLWGVQSXRqZjBSQVhuYmZnb09MMHFsZzR3X3QzVmwtdS1WTUVXdXhtUUFYR0JqZ21ydzRza1hia2M2VDVyYTczOEd6am44TElRRjgySnNraG5XdHVsRGxCZFdpbXBuNlBITXg3ZExtZDN1SVpsNkw0NzVwdU1DemRVXzE4elhlZ2pkdWdZTWhjZDdyRlhhRzkwWGNrS01BWQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
@@ -690,7 +717,7 @@
       "title": "State health officials should make the call on measles deaths, US disease-tracking group says - AP News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2QzQnF0eUVjUTI4ZVZxbmI2OG1iRjVKeXFMQTY5blFVWlhLRXd0MEhHbndUemYyMGRfVzloMDJ2dzhfRE0zXzR0aEN3aHVHUHNZc01qLWQwT2RNS3d2SUJDbkpiR0NOamphdi1RMExWLXEyWFJUc2h1UXpLb2gzVEtSS1BqcUlvZVROSlJmc2RmQ1YzRXc?oc=5",
       "pubDate": "Tue, 08 Dec 2026 03:03:00 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News",
+      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News Disease Experts Approve National Criteria for Measles Deaths The New York Times 2 more children die of measles as US confronts a staggering 900 new cases CIDRAP",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -795,6 +822,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWZnWjVwU3ZKQ19SWkFOWTVrb2FIMUhadkN5bHBIc0JxUWV1c09mTDBiVElxRFE1WEhITHRVZWNqZlFxM2Rxb2FoWGFZeTk2Q0lKT1Q2dDYxdkREVGR3Tmk3d3Vzd0lWWER0M2FSSGxDVWNmRW41WHdEajBycklPSjhRMUl5dEhEc0tTc1RTTVVtdy1lODhMdEgyZm12SXJoeFNBYXI1RF9xX3hPQnZfWtIBtgFBVV95cUxQWWpCTk1xMHhwU2JrQVVmNGlod1R6cmVIdTd0ZzlMVUIyT2hGUmE4RXF1UllUS1FfQ0RxYlppUEk0MTVidmdQQ2J2LVZJMG9mUTJ2YlR5dEM0Z0xiQkxYTTdSVGE4Q2R6VjZ3dDQzSFBQT0RMblBfZVd0bXhkNVlzWG41LS1fdWRPY290STN3MWpDNzhWa3NpcUVSMGNfeWVXRGpNNElyTC1tZTJnX0c5Q3hhUGdYdw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 17:21:16 GMT",
+      "description": "Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades ABC News - Breaking News, Latest News and Videos",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "RFK Jr.'s rhetoric and the expanding measles outbreak - CBS News",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2E2NnEtM20yb003T0FfLTBUTUJjTG42Y0Q3eXJqTDdNTi1OUzZXX182TVd4UFpYMFFoUENMc0JLOEJIZ2QyZmdENW8tUzJ3MDIzXzFRWjBVS0lhZXBlX09fM19BU3dvZXhZdnJ6bk5fMnVxSG9ZZjJ2ODc2NEJzeVdHNFVvX3ZZdlE?oc=5",
       "pubDate": "Sun, 06 Dec 2026 15:25:27 GMT",
@@ -835,24 +871,6 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTFFS3FlRVEtd0kyQy0yRHRrVHJQdVA1Nm1hT0ZfeDRPMV80TVBLMnJjLUxlT2NyN1NoZy04VDBEVVlqcDlReTNNak9jV2pMR05KMk84dldkaG8tRjBsSzliejhsWDdSM2ZQbG82MWVVWWMtWi1ObFlIWWM4OGYxc1hB?oc=5",
       "pubDate": "Thu, 03 Dec 2026 18:36:31 GMT",
       "description": "Measles Vaccination: What Adults Need to Know CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Some adults born before 1989 may have less protection against measles amid outbreaks - WBAL-TV",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cDA4c1Nza0JDR05EdFdzcHpWbkJYNmVNSVFTeE9HbE9aZHJ6X09tUFFia096RzNqSGdURVVKcHlzRWxYNjYyRlNfdHFHNndyak1ySjJWYWNjejhfVUd5MkduVWNZamY1Mi1IYlpIWmxzYzlhUHlfOA?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:33:00 GMT",
-      "description": "Some adults born before 1989 may have less protection against measles amid outbreaks WBAL-TV",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "How many Americans have died of measles? CDC and states disagree on the toll - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 22:56:26 GMT",
-      "description": "How many Americans have died of measles? CDC and states disagree on the toll NBC News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
