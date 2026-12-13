@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-13T05:17:45.025Z",
-  "itemCount": 84,
+  "updatedAt": "2026-12-13T06:26:26.989Z",
+  "itemCount": 92,
   "items": [
+    {
+      "title": "17 measles deaths reported in the U.S. in 2026 - king5.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVBVbVhOb1RLX0xNT1Y2Z0RmRG9qNkMwU2s3UkRIUXpyaVFLNHhHUDNWSGM5QWdKOHc0UTI4ckQ0RnE0Q3JIdDhaREpiUHhNZTVaekFDa3Jxb3JQVGZuX21CVjlYNXFFZzVmZW8xX3lZejc1UEExMjk1TnNNLXNiT0psZllvM19vZE1PSlVfRGpDSENTRHFvRlFvOEZDN09lWGU1VzY5a0g4TFJnUWZDY2pWOTdWTV9yWHhqYlBTMWc0Njg?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 06:18:00 GMT",
+      "description": "17 measles deaths reported in the U.S. in 2026 king5.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Erie County reports 2 new measles cases, identifies exposure sites - WGRZ",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX0NySGhhMFRNRHZ1em45SWU5cVlJUFN4NktFYnpxQkVfRVFuYVZsQ2N4UkhENmEwVlJYdk5aR2JrMGh2Sk1yMGRYc3p5dzRjRWFsbkFYSEJHQTJBdDRVVXdtUFFNUE41Qm4za3FKS1gzYlc5TXRTT2JPdlFFRUNMbTJXcDg2XzdoeWlESDZvcjB3RDh4Nlhzc0hhRnRFS1RUdUJFNWJYQ2k5ZmtuUngwVlN5NTdwQ3dXa1FoZ0FUR0ltVlhtZ3ZJRUcxeWpWQk1qTDc3dVdZelJ2Qm8?oc=5",
@@ -48,19 +57,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise - Memphis Democrat",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHVqQ0J1ODVPcTFpZFBJaEFxX2dSOHlLdFNGWjBrUmpHNjVodm5LcmhFWE4yNVgwZHBsc2NVczFMZlRlamZRaEtyQTlPeXBuM0hBU0xsUVVLWnFXdnJGbTBjZUZ5S040UjVMcFlpMmQ3ZmJKUE1RZlp0NFRjYmlMcHdscHRyMmsxQk8tMm5jb2RqVFVkQ01kcGpDamQ4a1dfeDdhMmJ5LUdvNDE1M3NnRnVJNnY?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 00:21:29 GMT",
-      "description": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise Memphis Democrat",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Another measles case reported at Mercy Springfield, health officials say - WTVG",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGdKcVprV0xXRVZZZklfLUlJRk5GS3R5ZlZ6RHduamEyMkNhMzd0aHNUVXN4VEl0WGRPMFpYNFBBS0dyaDltbl8tdXQyVjFjcnBoZnRISHZFUGEyMW9UcTVrb2IzVml5MkhlQlF3Tm9zT3JGV1BUc2x5WHR4bGFUUlhsdTYwN2MzcXA5YU9wZVN3OHUySU80SXNTaDhEYVZMaENNM0hPb3RpTFFi?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 00:11:00 GMT",
-      "description": "Another measles case reported at Mercy Springfield, health officials say WTVG",
+      "title": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise - NEMOnews Media Group",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWFTOVFnRGZRa09MVnFVa04wVUFtNlJEX3ZTdjVtVDloUXowUnFHOVp5U1VpVnlZZ0l5WFFiQXJqVHg1enNaSllUWHVGZW5pMlBZaXZkWDhmak9jazRUNHBxUC1YT1JTclhuWlVicngySHJ5SzdJS2FjaTdhNUlWdURTcHU1UHRtYXlJcEhnUkpuSWtrTVh3SjFTN3hVdTJna2E2TG5MaEdBbk0?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 00:21:10 GMT",
+      "description": "Measles Cases Confirmed In Neighboring Counties As Missouri Cases Rise NEMOnews Media Group",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -79,6 +79,15 @@
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeXRjVFI0LUN3VlpobXgwZDhiR3c4MXItR1duNFpJTy1FVUJfLTZfZkZwTHMzSW5IRDg1a1dFVWJZZzR0eUJKS01yZkIycFlmSlBSYnh3VUh4bzJkYU5PMkVTVlN5eGVLNm9LeldoN0RKNjR2eGZ1VmJmbS1EQmplRnFWUzlsSy1FUUVYY0w0dWxHY1h3U1VITUJBQnUtOUNQc01mbVVNQk4xbzY1SnQ4RjdFY2FhVm5VclFLVGZ4OE9udFZ5bDVCT1BoNXZicEhXZnhiVExCb0pqLTF6c2dFaQ?oc=5",
       "pubDate": "Sat, 12 Dec 2026 23:27:00 GMT",
       "description": "Erie County announces MMR vaccine clinic, confirms 2 new measles cases WGRZ",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Erie County confirms two more cases of measles amid statewide outbreak - Buffalo News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3JOZ0llalc2QW9XWkNNREhUajA2Q0ZLbFBZRGQyal83US1NNm1lX0hjNDNodk1RNEg4S0d0MGFmYTRPNndDM2VxaUhXTHY1ZjRFaTdJaG42cG1vRnVjaElrTFpkOERRYzBGZUxpLWNla2k2RU0zZDFSamh1bkNnczNyeTNSNXpBV19HbU80bWZaa2JRaVdCUVoyblhUM1lkT0cxb19VU2s?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 23:10:00 GMT",
+      "description": "Erie County confirms two more cases of measles amid statewide outbreak Buffalo News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -147,6 +156,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "5 claims about measles, debunked - Snopes.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtYTFJM0ZZNEs4TFdaZ29HR2Y0QXh2ekpKZS1pdk9yRkdubVRKMllBa2I0c29wbk9sMHoydFQ0d1FYdVBadENBTXBHZm1janJ1Q0YwODlMbmxBRWNQUE9KNzM0TXV4VXJUeGNNb1NsZk1tVGNxT0E?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 19:01:29 GMT",
+      "description": "5 claims about measles, debunked Snopes.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Another measles case reported at Mercy Springfield, health officials say - KY3",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjBiVF9GRldZbFVJTXFQSWhYcTZLUTQ4OGZaajBYV2pUMkQ5UEZ5TW5BN2JzMndJNm5lWW5Vbk8tLWhWbFQ0R2NSQkxSTmdkM1ZGV0FyNGo3dXVMRGR3YWM0S3FEaEcwbHhUb05XdHBaRG03a0dwaDhyS01zMHZrdnB6NkhtRF9ZMFJzR3dMc2JXSFZCNF9iTNIBrAFBVV95cUxOekdSVTM0YlpPMDdaZ1lTNjJFYVNadHJkbUxucGZzX3c1Z19sRWk4SjRDQnlJSGQ4UWNZWmNYS1lMSi1yajJpZGJJYUI5SUVmRmFnYmd5WVY4MWM5QWJSSWlVTndTNjFOdFRldFZ5dUVmaWdFaU5hREdaWkpxZDIyVi0zckRfMXJvN0V6VDd3NXl5TU5kWE9xNDdlQVpESmY1VHZqV2M5ZE95b1Jr?oc=5",
       "pubDate": "Sat, 12 Dec 2026 18:25:00 GMT",
@@ -183,10 +201,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles exposures reported in Warrenton; Virginia cases continue to climb - Rappahannock News",
+      "title": "Measles exposures reported in Warrenton; Virginia cases cont... - Rappahannock News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUdkelQwbTdRT1NnUEU4alIycDR1VDduWUR5ZWVBUVZMdHlzY2FLQ1JBbmUzTmNqSnh5dS1lOHd0eVphMVQ2WGtDVm52UnpTRFRITzRiTldlajJqeXNmTndhXzZyVXRjdDEzNzh3UDcybzZzTzVoUHduVU1LOVA4WmZ3NzBDb1hNQlM4SmhQT21xNU9yeVJ4MllLcjFQZTRtSlEyXzZoZFhTV2JPcWlFMFdYSQ?oc=5",
       "pubDate": "Sat, 12 Dec 2026 17:32:42 GMT",
-      "description": "Measles exposures reported in Warrenton; Virginia cases continue to climb Rappahannock News",
+      "description": "Measles exposures reported in Warrenton; Virginia cases cont... Rappahannock News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -399,6 +417,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Wisconsin measles outbreak leads nation - WEAU",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3JZT01XUGtCVUpMN3N5d2dOWjRjalZfUC14TG9KR1dWSWtUU3o1THZfT3FiRGc2Nm5sR3p0aGNJU1lxRmlwQWt6VC1mbkc2bjYyeldWZ2RCb2JyQTlKamlUak8xSGIyMzhWUjVGcVJsT0FicXkzRHhkUFkwb1VfejlValc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 23:16:00 GMT",
+      "description": "Wisconsin measles outbreak leads nation WEAU",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "With burst of new cases, Wisconsin now has largest measles count in U.S. - Milwaukee Journal Sentinel",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFBjU1pPR20tdjJmcTBodE5HNEFBYWI1ZkFoLTVUTjBfbTNLbDFLaklGUEtBMzljdWQ2c1Rxdkx0Uk5TaVFSbWg1SFhnUVFzcUc5QXVvWEFfaGlLTnVrSTJwV1pJTHFrQ1BqcTJhVTVBZnltRVp0RjA1U3VZZjlDaHJ3V25nLUt4eGRLaXFtMzlvNC1tTFNjRnVZeC1FVmg1UFZFbVd2U2p4anVwQlR3WVRvdEkzZzFNWUpGR0Vib19taS1PV3RnR0Q2OHA?oc=5",
       "pubDate": "Fri, 11 Dec 2026 22:46:00 GMT",
@@ -435,6 +462,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Planes, trains and measles: US parents weigh early shots for holiday travel - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeTRqTTJwWmM0Y3E0UXJZNkN4NjRlZGZVTGhGTE0wUGptcFJPN3M1cTZ0Wlp4RVVBaGRoMGZvT1E4VklHdmhnZnQ5aml6REdteExuRlpEV1ZvV3piRUUyVG9Dc21lS3A2WTQ0anIzc0Z2bGxMNmdOa0k3YmVDckJnbHUtTzRUU1ZMY2k2cGRpUlZNc2c4R0QzQ1Qxc1ZoMXNpRUk5ZjVVdlVZN3VhYXAweEtTSlpZTXN6Ync?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 22:01:40 GMT",
+      "description": "Planes, trains and measles: US parents weigh early shots for holiday travel Reuters",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "CDC updates measles death count to 17, matches state reporting - The Hill",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemxBSS1VT0wzRG44VGtZUEwxM2Fzemk2UC1FRWc4QlhnZmR2enhZNENiempBSjRlblVjU1NUUzVzU0hPekJVNXlCMDZqc0R2NU5qNGZ1d1VPeGRfdU9uSmlacmdNUHpOUkc0MDliSDhWRmx5YXZ6ZWE0a2xSd3JyajV2Y0bSAYoBQVVfeXFMTm9hQU5WRTgtY2UwTlFIbFVMTnN4TmxKUkdMM1BCQUxUSklvd3pEN3N4QXNZRmk1TTdHTk9uVmg0QVVDNE5wUVVtYllaT0o2aVJsS1JCYUVTbUxRelJ4Y2h4RzVaam5XZmM5eDNZa093OUNsakdwWW9USG0xU0ppdC1rV0tJVUU0RXZR?oc=5",
       "pubDate": "Fri, 11 Dec 2026 21:58:00 GMT",
@@ -453,10 +489,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3RCZ2JLQnNHYThFUFN2NGFBQjh1aGc0QmhyNEVxWW9Jc3oyaFlsc1RlYmd3U1NTYUpqMkdVWWFzSTZZZEY1Wmd0aThLU3RNQWdXbUoxV1NiV3dvZ1d6dTFDY1F1Rkd4NXh0SGEtZXltMlpocE9saVJFWGVHSzY0SUl5U29MRzJEY0tTRXlUY1RrN19QcTVUZ215ZGx1YXFUdXNydjZPVnJ2UDk0S2cwaHRRVjFwb21Id0NtamZZWWNkX0px?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 21:44:59 GMT",
+      "description": "CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated CIDRAP",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Indiana surpasses 400 confirmed measles cases. Health officials urge residents take precautions - WFYI",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODQ4ZGdjang4dGFvUVUxeWI0eDE0eW82OThNRnZPTFg0d3V5Yl9oYzk5RkhrUFh3UGxjZE9tUUVBa2w3bllsNllJNVliWEo3RFpHWXhuSzNLQThuNVpydmI0eTZHYnpZV3Z4WVFIUlNRZ2ZQb05ERF9iSVJSZG1xYmVFZDAyVkpHbmJnYUZrNVYxaFJfVTRUQm5VaFdidl9jNjNTeXNQWEFIUTc3bF9DRjhTanJmYURvbDZYZE5qRmhtaGll?oc=5",
       "pubDate": "Fri, 11 Dec 2026 21:16:00 GMT",
       "description": "Indiana surpasses 400 confirmed measles cases. Health officials urge residents take precautions WFYI",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Earlier vaccines recommended for some babies amid measles comeback, travel season - Medical University of South Carolina (MUSC)",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjlDTzNJMHBWcVRWT0hSdmhNd3dOdTFLMUxTaF9FbmVOWE92eEEzcUdQZklrMmdCQjVaekVnZndEMXdtdUJwWld3cjdReTBfUDJnUE1Tay00VzVfMlY3bkVneEh3anVZLXZaOGxKRDh6ajNwMXhpTFB2dVZuYk42eUFSQnpUT2hNYzhoUVhRc3BIamJaaEJWbFpMY1ZnYk5takgwT1BwWUh6cW5FMzZSWm5JQ21TT09jd0Z2X2twZnQ4ZGRLSW5ITw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 21:03:29 GMT",
+      "description": "Earlier vaccines recommended for some babies amid measles comeback, travel season Medical University of South Carolina (MUSC)",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -480,6 +534,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Opinion | What if measles vaccines didn’t require a shot? - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWW5zQThtS2tuSmQ4RjY5c0RvZjdjQUFWLVZIX1V4SXZRTTN4ejIwQTc3ejdvOTAtU0FNTXdFWm5wMVZtU1FpN3p1bnJUWmRiakVZY3FxN1BZWDBCc2tKZ2hucEg2b3p4Z2FfemdsMm9CT25qTVY1UUhPRTU1dUtuWjM4R25xcGVDOHd6eWFZOW1lY1J5OHhGYkFkWQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 20:36:57 GMT",
+      "description": "Opinion | What if measles vaccines didn’t require a shot? The Washington Post",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "U.S. measles cases approach 8,000 in worst year since 1991 - Axios",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKU1lBUXI5RkF4amNyRlVXZlNZRHVpOTJCVUhNb1JTX2tBWTE5cmVrRWhqMFFoY1RPSTBTWjd6cFBwbGcyd0dGeldfeEIwOWstRUtlMTEzdVhWTEU0am94QlF0WVY0RTZwMjJhVmhKUUc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 20:08:41 GMT",
@@ -492,7 +555,7 @@
       "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 19:49:32 GMT",
-      "description": "CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica CDC updates measles death toll, tacitly acknowledges that Pennsylvania's first measles deaths were not fabricated CIDRAP After months of conflict, CDC changes US measles death total CNN",
+      "description": "CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -529,6 +592,15 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUl9SNkNDNWZBT1Y5NVh0OGtLaTZuNHFyWkRxYXNFdks5SmtzOXp2Z1RFdnd2dW1EYWxhVmhYRWFyNzZVSmNMTlpPY0NFRzNBcTNYbC05YmdFQW5NUTBMZWVZSnNQNWZwNGc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 19:05:49 GMT",
       "description": "As measles outbreaks grow in the U.S., maps and charts show a record number of cases in 2026 CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "After months of conflict, CDC changes US measles death total - CNN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNXhSdWxlcm1KWFdYMjdadGtpOGt5QWlFcnVIVkpLTXliVHplY2RiQ3NXc1VkekFjRnVlQ3gtY0IxQzJEWmFtYS1ncFlBMVI4QlRlenlVYl9oOFVXWC1WemZJX3FBM0U2TDVaeEJ3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 18:49:41 GMT",
+      "description": "After months of conflict, CDC changes US measles death total CNN",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -732,15 +804,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2QzQnF0eUVjUTI4ZVZxbmI2OG1iRjVKeXFMQTY5blFVWlhLRXd0MEhHbndUemYyMGRfVzloMDJ2dzhfRE0zXzR0aEN3aHVHUHNZc01qLWQwT2RNS3d2SUJDbkpiR0NOamphdi1RMExWLXEyWFJUc2h1UXpLb2gzVEtSS1BqcUlvZVROSlJmc2RmQ1YzRXc?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 03:03:00 GMT",
-      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "2 more children die of measles as US confronts a staggering 900 new cases - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFZsZmZCOGI3MmYteXExUUdiN0l0MnAtbnlmTFduaVJKalNtdGV2RDVYTmxyLTBvSGlNcGxmaWRFdnI5SExzSGNRQ0d0Z3UzNENDbG5yQ2owZGI2TXdmazFnMFJWNVJhZjdSMllPRXJCTWdHbjZZdTg0WW9KcWp0UTk4ZzQwYTgzeWp0ZlNlaEs2MUdYMHZiZnMyRjVHX1Fod2c?oc=5",
       "pubDate": "Mon, 07 Dec 2026 20:56:18 GMT",
@@ -754,6 +817,15 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oa3pCTHhIT3gxa21ZLVNPcmFWQW4zUXpaenlfVklMVDJpRVVyOVNMMW5lMUdoNGV2elc5XzZudmtPTmtKaE9kVWVxVWdGc3lEaUtfVTVTLWlrdG1SYy1IdWJtRWRFVkN4SmJ2VEFudw?oc=5",
       "pubDate": "Mon, 07 Dec 2026 13:00:15 GMT",
       "description": "What counts as a measles death? State officials’ update urges CDC to accept their total CNN",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles update: CDC issues health alert amid ongoing outbreaks and holiday travel; US nears 7,000 cases - Fierce Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGRFaHNqTWtBdkc2NjRDNUV2cnU5S2tteDZHamFJWjNsYkd3UHVoUjh0LWZOcmJhRzZId0ZkSS1pdkNncUp0bENaQjZyRG9PRGR5VW54RmxzeENOMmowWDNZOExSSTFxcEU1YXBzYURCMG1GTy1GenExMVlyVHNXUkltX0Y4WW44cVBRRVRPcHBLaTY0c1NIekc3YXp5Mm5kb1BRNTlRY0Eyc0VRaThrdQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "description": "Measles update: CDC issues health alert amid ongoing outbreaks and holiday travel; US nears 7,000 cases Fierce Healthcare",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
