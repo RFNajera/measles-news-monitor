@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:24:35.967Z",
+  "updatedAt": "2026-12-13T03:21:34.613Z",
   "itemCount": 87,
   "items": [
     {
@@ -75,15 +75,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wyoming Department of Health confirms case of measles in Sheridan County - County 17",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjd6Tk5DT1p3X3BnZWx2c1pTNFpibUM1U2t2VkVkaGIwQVI0N1IyYU9KelBIRVdHc3YwMFR6cUJ0SnlYWEJMbVo4TElvSmJxVHZQM0lOMWJseWtSYjV5SFN1WVpHM2k5TkYwOEEwTVVvdi1LT2dfV205a2oxM193VzhSTGdKd2dnVG40bnhPUEYzTjlHV0lFQ0N3aFBPOEJEUEZNeGlLOEE?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 22:36:50 GMT",
-      "description": "Wyoming Department of Health confirms case of measles in Sheridan County County 17",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Two new measles cases confirmed in Erie County - WIVB News 4",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTJGMzNXZHhmUnpBTVBKdnVyeERyYUVvWTRzeUVzTS1FMFdkQm9qLW9KSGRLdG0wVHZ4R2NPNmZlZGNLdFdUOUlCVjdGX1ZFMjFXZE1EcE1pQkM1Zm5uVEgwS2pVNHJyZjNmQURtUkZHeE5XcURMWTBnM0laSG5nZjhaRkRPUzVjV3NwbkFGN1ZVLTBTLXZOQWFMMDLSAaIBQVVfeXFMTVdiRVM2Q19TSURuRDNtT0o0azBWamNPRVFYRGJfWENwTjlEUUNWT0pkZTU5aFpSR3FueXNsODJGU0E1dHlncV9iblU5Z2J0dE1mdHNqNUlteDBLV3pvcFg4U0pwVzdlX09SazhlZjhWb0dQZDUyYVBsb3BPUmo5ZnJobjUteGc0UVRObGszUXFsZnR5eVgwT2pBTjRWbmhVT3Zn?oc=5",
       "pubDate": "Sat, 12 Dec 2026 22:31:34 GMT",
@@ -106,6 +97,15 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wa0VvajRWTnRkRUc4N1pWV28wVmhmd3V4TDM5RjYzTHlnc09LZVZvMWRZVmNEMHJFYWFoYTQ5aGNLN2V0ZlMta1Q1NGQ0OGlTbzZuUUh3?oc=5",
       "pubDate": "Sat, 12 Dec 2026 22:24:19 GMT",
       "description": "Lisa Jarvis: The measles outbreak is getting a new plan — just not from the CDC TribLIVE.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles Case Confirmed In Sheridan County - Sheridan Media",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGRuVEtuVXA3WXFycWJFRGhyYXR1eS1EOWtLS1ZBNlJjZjZ4aVpON0N5eFdfT3lwSkVtaVd2dXU3MW1Ddnp5S3JLay1TaWpISlpyZmtMckRkekFOQlJtaGs4WjZOVmxWejVubDhXWEJram9CcHhITW9QeURvVkxscjBUcjdoQ1U?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 22:12:43 GMT",
+      "description": "Measles Case Confirmed In Sheridan County Sheridan Media",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -142,6 +142,15 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjBiVF9GRldZbFVJTXFQSWhYcTZLUTQ4OGZaajBYV2pUMkQ5UEZ5TW5BN2JzMndJNm5lWW5Vbk8tLWhWbFQ0R2NSQkxSTmdkM1ZGV0FyNGo3dXVMRGR3YWM0S3FEaEcwbHhUb05XdHBaRG03a0dwaDhyS01zMHZrdnB6NkhtRF9ZMFJzR3dMc2JXSFZCNF9iTNIBrAFBVV95cUxOekdSVTM0YlpPMDdaZ1lTNjJFYVNadHJkbUxucGZzX3c1Z19sRWk4SjRDQnlJSGQ4UWNZWmNYS1lMSi1yajJpZGJJYUI5SUVmRmFnYmd5WVY4MWM5QWJSSWlVTndTNjFOdFRldFZ5dUVmaWdFaU5hREdaWkpxZDIyVi0zckRfMXJvN0V6VDd3NXl5TU5kWE9xNDdlQVpESmY1VHZqV2M5ZE95b1Jr?oc=5",
       "pubDate": "Sat, 12 Dec 2026 18:25:00 GMT",
       "description": "Another measles case reported at Mercy Springfield, health officials say KY3",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXR2OU9oOVVCbzFQTHdDY1Fma2g4aXoxcWhUMVg1VW9TeS1IZ0xYdlIweVBrUXhMZEpBTVdmY1ZpRWVZVGdXRmpzX0Z2OXAxRG4yQzJNZ2tpNTlPVkNtRVQyZE9pMGVmZzJnQzBTZ184MDRRcXZEdXIzaFpPSi15UFNSMmFnemJGR1hjZFNn0gGTAUFVX3lxTE1nWEU3ams1YWJRY3BwbmlxUFRLdTBKZzg4bzF3SmhmalpJdzl6VjNnMzE3ZnZZX2xCckpJaVp2M1ZzWEQ1ZWN6V09taWhRNTUwNWZabmNMRWhOLTltTGNOSjlWdmhmR01JaUh4eTh0dXZvSllPdl9WcV9TTkVKVWU3Tk8wMGNfOE0zVHVGYTIwT21mUQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 18:21:00 GMT",
+      "description": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -354,24 +363,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Food Lion, Panera Bread, King's Table Church potential measles exposure sites in Virginia - WUSA9",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTGNjVGdSbWtWSS1QNFFZM2ViZl9JdDVUYzlpVjhFdkwzTDl1NkY4RWlhLWlpTmMzT0hha3V0ZkpnazJ2UGc5WHBWNDBUaWJUZjN6RERlcU9FX2x2NEtycW53bE9rbVJpLTFSeGFXMk9vaDVRSHgxbnU0UHBhMjBCR2RrNmhQdkJZRDVsZFphX1lZMWllbmVFM3plOUNqNDNhU1VjUVVVb1AwZWxYcjhFbjhHd2JVNWhRQ0VLeUhSX1BvOHNuVnNWY3hSVVEwZUsxaTA1Zl9DU05VLWJKZG00U0c0eklMSUNlVDVHOWlzd2o3d2xJYTdYazk2WkYzNUtsR0c5anJkam5JbFNVSldHR1dUT1JsRkk?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 03:36:00 GMT",
-      "description": "Food Lion, Panera Bread, King's Table Church potential measles exposure sites in Virginia WUSA9",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin now has most reported measles cases in the country - kare11.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekt4T2piTFA4amlaazJyVU5hcklaQkRia2dWRWpoem9vd1gyQjlCMjM3bjRxMFF4a3hyT0NIem1FX3dXWjlNdS1NX2tZOWZlX3gtOEpBYXNLM0Z3Nnp1alV4cW83WFpsbm1VWFR6Z04xcTdmSU5VNzBPSlhIWE16alNJNlRxVFJyU09Vd09tU3YwUUJKU2VCYk42RTBrOVpyazJXUll0MEdDeHRxRHhMU2pTRUZXb0VzS3c?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 01:50:01 GMT",
-      "description": "Wisconsin now has most reported measles cases in the country kare11.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Second measles case under investigation in Northern Virginia - FOX 5 DC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkFrVGJid19PTmRqdEJreGRPZ0xMeUp5NVhCdHllUjNSNEo5U05qZjRRZlpkNXZjUkFSMkZmRUZZTFZuR3c3WFVCZEZERkxtbzF1SFFpTERGeF9uZ01BVEk1RnJqVmZvUERqaExXLTNhTE00YU5jTFEzRXBLTzNCZlZHOER4ay1PQzA0Q09R0gGTAUFVX3lxTE43dWVoZkVNaGN1Q2RleXVVZFBZeEpZYWoxamhJTG9HZ0k1d09CVmFRUVJSbVU2R2EyZV9MVkNuSXJORUU2OTdIdkdZV2NJaG9LMkh3dXB4SE1wZEx4UDRRemd5Q0JEVVc0OXM1TjJSSU01TTdCMl9zc2h4eDNGcm9EX2pjTTB6ZklLMDY1UUVSb3IzZw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 01:05:44 GMT",
@@ -516,19 +507,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Opinion | What if measles vaccines didn’t require a shot? - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWW5zQThtS2tuSmQ4RjY5c0RvZjdjQUFWLVZIX1V4SXZRTTN4ejIwQTc3ejdvOTAtU0FNTXdFWm5wMVZtU1FpN3p1bnJUWmRiakVZY3FxN1BZWDBCc2tKZ2hucEg2b3p4Z2FfemdsMm9CT25qTVY1UUhPRTU1dUtuWjM4R25xcGVDOHd6eWFZOW1lY1J5OHhGYkFkWQ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 20:36:57 GMT",
-      "description": "Opinion | What if measles vaccines didn’t require a shot? The Washington Post",
+      "title": "U.S. measles cases approach 8,000 in worst year since 1991 - Axios",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKU1lBUXI5RkF4amNyRlVXZlNZRHVpOTJCVUhNb1JTX2tBWTE5cmVrRWhqMFFoY1RPSTBTWjd6cFBwbGcyd0dGeldfeEIwOWstRUtlMTEzdVhWTEU0am94QlF0WVY0RTZwMjJhVmhKUUc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 20:08:41 GMT",
+      "description": "U.S. measles cases approach 8,000 in worst year since 1991 Axios",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "U.S. measles cases approach 8,000 in worst year since 1991 - Axios",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKU1lBUXI5RkF4amNyRlVXZlNZRHVpOTJCVUhNb1JTX2tBWTE5cmVrRWhqMFFoY1RPSTBTWjd6cFBwbGcyd0dGeldfeEIwOWstRUtlMTEzdVhWTEU0am94QlF0WVY0RTZwMjJhVmhKUUc?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 20:08:41 GMT",
-      "description": "U.S. measles cases approach 8,000 in worst year since 1991 Axios",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 19:49:32 GMT",
+      "description": "CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -573,7 +564,7 @@
       "title": "After months of conflict, CDC changes US measles death total - CNN",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNXhSdWxlcm1KWFdYMjdadGtpOGt5QWlFcnVIVkpLTXliVHplY2RiQ3NXc1VkekFjRnVlQ3gtY0IxQzJEWmFtYS1ncFlBMVI4QlRlenlVYl9oOFVXWC1WemZJX3FBM0U2TDVaeEJ3?oc=5",
       "pubDate": "Fri, 11 Dec 2026 18:49:41 GMT",
-      "description": "After months of conflict, CDC changes US measles death total CNN CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths The Hill",
+      "description": "After months of conflict, CDC changes US measles death total CNN",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -601,6 +592,15 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeUV2U1hUa09fbzlDRzcyUFpEaGlaSElkNmhBQXI1c0wwQzBqT0FkWi1kTV9MYWNVRndxelVkdWFONVY4WmZaNnZKU1RudVNCZktnQ3hoZEdNWTRJQmdjbEo3a29ubFMtMFB3?oc=5",
       "pubDate": "Fri, 11 Dec 2026 17:23:00 GMT",
       "description": "What Counts As a Measles Death? WIRED",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Michigan adds 30 new measles cases in 4 weeks, nearing 35-year record - Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaEI4aDhkRzV5WUtBTkc3WU5rbWg4Q3FmT2Jhc2xfTUQ1T0hBVVJ0a284aU45MzFOQVkzek9NREtuSmc2anpGQkcwY3ExY3EtWmJzV2NpMXJEUmVMWUlvTWlOb2lXSEVzNVE5cVhwd1kxdnNfMy15X2lHb1RWRDlQaWoyeTdrTjgxLWxhUEFNMVNhckdNOG5rODN0ejNWa29DWV8yV21qN3FoVHFNRDM3ajdhZjM4VWxjc2FxQm5jUWlaVTBGSWVFbXJB?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:07:00 GMT",
+      "description": "Michigan adds 30 new measles cases in 4 weeks, nearing 35-year record Detroit Free Press",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
