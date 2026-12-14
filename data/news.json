@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T07:28:48.022Z",
-  "itemCount": 87,
+  "updatedAt": "2026-12-14T08:26:10.214Z",
+  "itemCount": 95,
   "items": [
     {
-      "title": "Teen dies in state's first measles death in decades - FOX 8 News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV29sZDBJdlFrdjc4N2hERnRpRGtiSTRHaDNfdzF2UUNlYVVlUERaZjFiSVZUTkQzT1RPbDRPbW5XWU1ZR054c3BBQ21pN3ZsZUM1Z0c3MXhIU2c5VC1tTTZvdlFHUkZraFhuS0JrYldveFRlb0RLNnFZS0VoOG50ME1sVzUxd0hyT0RZ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 05:13:32 GMT",
-      "description": "Teen dies in state's first measles death in decades FOX 8 News",
+      "title": "Health alert Ohio Measles Death - WHIO TV",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3dRdUs4RzBWbjQtY2pCNi1OZkR0MkJGMGR5ZUNEQ1ZTZ0RFVHYwREtJdmF1Q2NRZm5mbUR4N1p4ZVlFWk9JUHVjWkpJNjJWbVVPaWZtMkZWQm9ycm9OLU96dDIwVUhEc0hzYnlIQmR3bWdyb09xWFNnMHRtZWk1cnV4cUxhbjN1U1Z5VUtGUTVMbGRsTllGRUZEOA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:01:10 GMT",
+      "description": "Health alert Ohio Measles Death WHIO TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -16,6 +16,15 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGxHcEk2dVlmdVpkMDVod3d0WGRyMVNjaVhxeFQtZkd1V0xRTUM4UlJ2VlRzcDR1bVZSTjFsSHI4R001ZTBVLVJ2V0VRM3o4UFo0LXlSUWUxYVdaWE1xRThEUmloajZacXpWMGR4V2FKTGUzMlBLb2JFcG9XSU9vX3lteG1UdkZqdUV0TEo2b1U0eE5DLTQ2TVRwUUZCSFB3WFBaWG5DMnpvd1gzWHd3?oc=5",
       "pubDate": "Mon, 14 Dec 2026 04:31:00 GMT",
       "description": "Ohio reports measles-associated death of Wayne County teenager hometownstations.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Northeast Ohio teen dies of measles-related causes, marking first in decades - 10TV",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHFISU5lelRyMEFKMnY0MzRLeHFaTFN0dlNIc28wY2p1dWd0STlURmc4Zm5qb3Bxc21kUTBVR3RZdXhDdFF1SFVUQmRPaXY1N2E4allRVlRTTVJ1bUdvVkYta01aNlFpX0x0M3V0ZHllampLX0tzQk5URS1oeXdveVNHeVFWVlRhVG9DRDhfVWlDX2tMdG5VaXl4VFh5YXRkVzU0QVcxRW5fTlFDcFpKN0NZdWFldF9uel9OLThXT05XUDVWeWtMRzV2RlZWX0FwWUlDMXdXY0VoUWY3YTgza0xmbUFvMkJyVzBz?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 04:09:00 GMT",
+      "description": "Northeast Ohio teen dies of measles-related causes, marking first in decades 10TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -66,6 +75,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Ohio reports first measles-associated death in decades - Cleveland 19 News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVdaaDBMNEJrdC01ZVQ1UHIwZ29DdjJPMXFsVGRId05ldlRneEg5Q1NMNVJxeG5UTXlhdVR6bTFCbVZicDZlWk1RMjdZUXE4eXN5RDJwV0ZWbG53cHFydllDVHpLLVdUZVBIZDJaa1EyM2VxMk84SnVueTZUNWtwQ3Y1LWo1czZwRnR0VURyLXBkTWxhZmc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:40:09 GMT",
+      "description": "Ohio reports first measles-associated death in decades Cleveland 19 News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "ALERT: State health officials warn of measles exposures in Warrenton - Prince William Times",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSmhITFFBbE9RdjNWZVB6cG1PWTQ4UDhCbkZxcnREZlBxeXlCMEdvU1FOYk41cTkwWS1YdUg5NEZtSVp6WGRodG01X2xPeE92dFdDQm45Z18zVHhoZ3lqZGgwS3h0ZlljRDFmWldBX255SXBlRUs0bkNQa1lkYXB4a2xTLXJ6Ymp0V1V0VzdoOFZIZkR1Q2djVzVwVkd5VXJmNy1neGczYkpJSFNEY19XQUlGNHFCdnFiUjZaVmFDQWp6clNCNVgtWnZBVXpxSjIzWlBoYkRGUTMxeGxBRWtxdDhLQjJoSzZVc2lGc0pCRkc?oc=5",
       "pubDate": "Mon, 14 Dec 2026 01:30:00 GMT",
@@ -103,7 +121,7 @@
     },
     {
       "title": "Holiday travel includes a new nightmare for parents: measles - Tucson Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaW8wZE5kd0pIUlM3bko0a0NGeFd4ekVuT29hSThSaURYRk5zbDNjcVRvSzkyZ0otbHRVdFFVd2RxdGd6VFVMM3FMcUhXOHFxcmZPMFhLNmJSQnlvc3BfMk5kYWVzWmN5MTZERFplWmc3MkRjUXhEMXB1TVVOOHhhVjUwbk1iN1lXNTF4QVZiNzB2YkVnaUdQRGdXQ0NXUkF4WFNCVU9kNURqcUFZSmZFMlJBcVoxZlhlcjl0MzB0bWlnaUVD?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtTFlRdzVWV2poZnpEWDR6SVhQVGtmOHVLbUNjQXBpdmN4ekU4ZzVCNFBQakdpWlZfRkNpbEV5aV9IbnlBbWplMXF4MXo1Z0xxX0NjSFNYVGJjYU9UM25RMW13ZEM5OS0tTFYxZm5NbzVTZ3A4VllmRDhDVFg?oc=5",
       "pubDate": "Sun, 13 Dec 2026 23:50:00 GMT",
       "description": "Holiday travel includes a new nightmare for parents: measles Tucson Sentinel",
       "source": "news.google.com",
@@ -168,25 +186,16 @@
       "title": "Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced - WKYC",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeDdoRXljMTdFQkJvcHF4UUNnV3poS0FvZ3llR1JVR29sdDlSeEw1T3BPajZwWVlZT3RqMzEwZVAwNEZwOWg3RGFGRmtrSHZlcHphWEhDV1VQcVBNLXF5dHVVMHRTT2F1d3c5cnl1MUhmeVVQRWNDOFJ3VGRKQW85c0cxa3Q4RmxjZkw1NDZlVkp2cGlvRERZX3Vfb09JbVdreng4VzIySU1JcXRMQ0lCamhRQ0xFa0czbnpPTTU1eUNkYmpPV3ViaHFuZ3JYQlg4b2VyVjFxVTBpMGFBNW9meXRzWkdQX1VxQ0Q5eks2ZlhQRDAtMFVtWkFFSUYzdjNpR0Z4XzdnUVJ2dw?oc=5",
       "pubDate": "Sun, 13 Dec 2026 22:42:00 GMT",
-      "description": "Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio teenager dies of measles, marking first state virus death in decades WLWT Ohio reports first measles-related death in decades NBC4 WCMH-TV",
+      "description": "Wayne County teen dies in Ohio’s first measles-associated death in decades, health officials announced WKYC Ohio teenager dies of measles, marking first state virus death in decades WLWT Northeast Ohio teen dies of measles complications for first time in decades 10tv.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Ohio reports first measles-associated death in decades - Cleveland 19 News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVdaaDBMNEJrdC01ZVQ1UHIwZ29DdjJPMXFsVGRId05ldlRneEg5Q1NMNVJxeG5UTXlhdVR6bTFCbVZicDZlWk1RMjdZUXE4eXN5RDJwV0ZWbG53cHFydllDVHpLLVdUZVBIZDJaa1EyM2VxMk84SnVueTZUNWtwQ3Y1LWo1czZwRnR0VURyLXBkTWxhZmc?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 22:40:09 GMT",
-      "description": "Ohio reports first measles-associated death in decades Cleveland 19 News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Northeast Ohio teen dies of measles complications for first time in decades - 10tv.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3ZMa0RQanpYQWtxSGo4UmxUVjlBZl9zUTdrM0pteXExbU1GU1Y3SVg4NGFiUGhZSGxsRE1lNkJiWF84aEpLQy1kRG5heno4dkVtNmdpb2JJZlNoTTg0SUU3UEQ0V3ZZNHcyVEc4ZFBHU2ZaMlpGWVZNQzI2M0xjeGxlaHYxQUlxUEZNX19MaXY4dk93ajFrc0MzdXBoWGhFUGlxeHMzX3A5QmZ5R0VVSzhYWk9JVVNMbXY3bERUS2VGRUZQNHJ5YmFka3JOSWlVWk9zS3M3Nm1mdGNu?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 22:16:00 GMT",
-      "description": "Northeast Ohio teen dies of measles complications for first time in decades 10tv.com",
+      "title": "Ohio reports first measles-related death in decades - NBC4 WCMH-TV",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDEwTFRIUjZ6UE1OT1lBbzhZcnF4ZllvWW9HemNnWlh5Y3RZdmlOaWRrN3FnVHJ0cGc1SkYwS2E3SzJlOTNFSkxrbUNXWmdGbksxdjllTktiUVlOa2R1YWsycVRBNjI3eVVnZTE4QTFHbHM5UUtVQXRkRFl0dWo0VnFjUExtWml6dWxXaUVEUzRoRFBoSzhxSzA0WWpOS3d30gGmAUFVX3lxTE5SZkFxUFFldU5aVnUtY0laY0lDemRpRFk5c1k5SXdjbS1QSU1oVk1Fb1RlalhXMFAyQlUzRmVickZSV0dNTTVZOFcxRGRGV3NaNDVmRWpyLW9SakRRblMyNUZSc2wzazJJQjE3S09nSjBRclZaVjZCcWh3bXpjSWRTZzZ0UlBVd2RaZDZ5d0l1QWZEazFRR1lGRjZuQm5wcjBoLUlZQkE?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 22:32:43 GMT",
+      "description": "Ohio reports first measles-related death in decades NBC4 WCMH-TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -255,6 +264,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Early measles shot recommended for infants traveling in US - KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNlMXFVS1Uzcm1hZjdSelBTbmY1eE13amJlYzEwQi1wN25VenZ6RXQ1WXpsdi1abmRsVDdOWjNMczIyejk0OEZXNkFzTUVucDZuS0FWMHVSakRnQWt5bG1VSlE2VzFIX3BqOWtrNGxXaVpsQk93RWotZWt2aUc0WVJHOVF5SllWSWRYWkZNaXRNa3BPZkhuVUtNU3oxbUnSAaQBQVVfeXFMUFo5RndvTUgxY29vblpJbVowWkQxSTN4WFNkb0dOZDNKaXd6M2pFMmVIa3p6azF0UnE3TEp1aG1iUFVOb2VFWXJFcXlwemE1SEhJZ1JSak8xTmVvcUxUdjNwSkRzdU5BTTNibmNzUEd5SHpOWWlJQ3kwdHBDaXJzTjQtbThISGoycE16VTVRanRaVFNKanEyUE5tZ2U2OUs0dmY5QS0?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 16:42:53 GMT",
+      "description": "Early measles shot recommended for infants traveling in US KXAN Austin",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "CDC says 8,000 cases of measles have been reported in the U.S. in 2026 - CBS News",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1g5dEwxanN4NVQxWFpiMjU0SG9QMGNrYTNvUHRIM0I5VEpWTE1DMm12XzFuaWFDd25UOXJyY1pxekVCTnYtcXN4eVpsSXNPTDE0VW8wTVNpZUtPYVFwVXZWajBLeVZoSURXdlFoZHRSRU4zVDY1T2wwMTRxM19IcXdWWkNjLUdKUzJkZDB4WWtWYUZqSnpMUkU5NnZlSTQ?oc=5",
       "pubDate": "Sun, 13 Dec 2026 16:26:00 GMT",
@@ -295,6 +313,15 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEpGV3J4UWtNTmxlOWNNcTBJOU9BTUlTanl6RVdKMnlVLXBPOVVrclZrVkh2TWcwNmVfUzhsZWt1TTRNT3pIU3VaN2Npal8wUVZ6SEVfYUpoSWl6d0RCU00yVzN3VENtQ2pWZkRMTzcxT1JheHBneVZpN3lpNVJ4T0VoZkZkOXIwYVRmVEN0M3BTUWxSdkoxMmNmXzJlZ3NuQ21xT2lwMWVzcnc?oc=5",
       "pubDate": "Sun, 13 Dec 2026 13:56:39 GMT",
       "description": "Measles exposures reported in Warrenton, as Virginia cases continue to climb WTOP News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 13:02:00 GMT",
+      "description": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response The Guardian",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -480,10 +507,37 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Wisconsin now state with most measles cases - WEAU",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaHBJRi1rX3d3MnNBN0NETDRsS0NlaHlLV0U5cnN0eGExTFNCWHZtcHdnRnhVdlpiUUluUGdiY1FwY3VZclA4VWhWVjBlZ29zVlJneWxLaHc2Q0p5WUxhR1BhNTAtanlVaDNxbnVOa1F1WjBlUVdGbTQtZC1WeVZzY1F30gGWAUFVX3lxTE9Ic2NQamVEMjgtUGFJUGltLWZGOF90bVVJWjR2Q05xWmZ0RTd2YlFmNmlIWlVSWkc0MWc4a19mNzU3aVpucTVpcHlGd09qTkJKSkhJbVBoRW1FcWxBV0paUlo4X1pRQjhtV0hYVVo5N3ZQN2VLT1hBX0pnZXZBcHVMX0ttNUROTFcyVzg2VXBfd2NrTWJhQQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 23:19:00 GMT",
+      "description": "Wisconsin now state with most measles cases WEAU",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin measles outbreak leads nation - WEAU",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3JZT01XUGtCVUpMN3N5d2dOWjRjalZfUC14TG9KR1dWSWtUU3o1THZfT3FiRGc2Nm5sR3p0aGNJU1lxRmlwQWt6VC1mbkc2bjYyeldWZ2RCb2JyQTlKamlUak8xSGIyMzhWUjVGcVJsT0FicXkzRHhkUFkwb1VfejlValc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 23:16:00 GMT",
+      "description": "Wisconsin measles outbreak leads nation WEAU",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "With burst of new cases, Wisconsin now has largest measles count in U.S. - Milwaukee Journal Sentinel",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFBjU1pPR20tdjJmcTBodE5HNEFBYWI1ZkFoLTVUTjBfbTNLbDFLaklGUEtBMzljdWQ2c1Rxdkx0Uk5TaVFSbWg1SFhnUVFzcUc5QXVvWEFfaGlLTnVrSTJwV1pJTHFrQ1BqcTJhVTVBZnltRVp0RjA1U3VZZjlDaHJ3V25nLUt4eGRLaXFtMzlvNC1tTFNjRnVZeC1FVmg1UFZFbVd2U2p4anVwQlR3WVRvdEkzZzFNWUpGR0Vib19taS1PV3RnR0Q2OHA?oc=5",
       "pubDate": "Fri, 11 Dec 2026 22:46:00 GMT",
       "description": "With burst of new cases, Wisconsin now has largest measles count in U.S. Milwaukee Journal Sentinel",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "The Strathmore possible measles exposure site, according to officials - WUSA9",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdvYm11VEpfREw2Tlc2YnhDUmVGVlZCV2VxRkZHVnRXc2xBTmdiM2J6dklmTlpNel9GWFdibXUyLVVCcjR2dFkwSXQ3NEJHX0lZMG80cWRzY1FvOHVnR0FVcVB3QVVEWW1MN0t4RDZKN2Z1OFBmUElKeGVma0ZsWDQ0TU56WWFqbE1yWm5SZllfVjVZQlVzeTc0MUY4ai00SFg2R2p5eUpqQm1fdXRFOEVBN0RObGc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 22:26:00 GMT",
+      "description": "The Strathmore possible measles exposure site, according to officials WUSA9",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -546,7 +600,7 @@
       "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 19:49:32 GMT",
-      "description": "CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica After months of conflict, CDC changes US measles death total CNN ‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response The Guardian",
+      "description": "CDC finally reports all measles deaths after RFK Jr. deleted some from data Ars Technica After months of conflict, CDC changes US measles death total CNN Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -619,6 +673,15 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYjRya3BDUXZxZ2RDQTJGM084U3BHMjdweDlsc05ZVjV2QzNWMXVFczZIVDU4ZWgzMkN1NWhCZWFoNmtKcUdKRVdZTTRNWjk3RXZsOEFpVjR4amZEb2pqelo2b2IxeEJFTVBrU2drNWo4OTQ1VEpib1Q5a2p5UFZfMGExTWN6Z9IBiwFBVV95cUxOR1hYVG0ybXg1amdnM2xxSmhCQTB2dTlEZEF0dVIzVG51QUdHWFpIR2U3bXV1OExpWXN3R3FGNE9idTVYa0RGbDZkamxnMGZWeENpYTVmNHAtV2VJamhkdDlabTBLU2VBUlVCTW9iRVp2Tl9ZN0o0OTJrYmUya0lIR05IZGpVZXhSVHVz?oc=5",
       "pubDate": "Fri, 11 Dec 2026 17:51:00 GMT",
       "description": "Outside health groups step in as federal measles response draws scrutiny The Hill",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "What Counts As a Measles Death? - WIRED",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeUV2U1hUa09fbzlDRzcyUFpEaGlaSElkNmhBQXI1c0wwQzBqT0FkWi1kTV9MYWNVRndxelVkdWFONVY4WmZaNnZKU1RudVNCZktnQ3hoZEdNWTRJQmdjbEo3a29ubFMtMFB3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 17:23:00 GMT",
+      "description": "What Counts As a Measles Death? WIRED",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -772,6 +835,15 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qeEkzVmpwX25UY2FRQ1Y5QkVrZGpHZUpJS2V1LXY2cl93bXdaUmdvZW8xX1lINmh4LTFMTWtxUFRaLWE4WVl6cA?oc=5",
       "pubDate": "Tue, 08 Dec 2026 04:39:33 GMT",
       "description": "CSTE Adopts New Case Definition for Measles-Associated Deaths Council of State and Territorial Epidemiologists",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "State health officials should make the call on measles deaths, US disease-tracking group says - AP News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT2QzQnF0eUVjUTI4ZVZxbmI2OG1iRjVKeXFMQTY5blFVWlhLRXd0MEhHbndUemYyMGRfVzloMDJ2dzhfRE0zXzR0aEN3aHVHUHNZc01qLWQwT2RNS3d2SUJDbkpiR0NOamphdi1RMExWLXEyWFJUc2h1UXpLb2gzVEtSS1BqcUlvZVROSlJmc2RmQ1YzRXc?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 03:03:00 GMT",
+      "description": "State health officials should make the call on measles deaths, US disease-tracking group says AP News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
