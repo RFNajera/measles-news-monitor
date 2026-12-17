@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-17T11:12:54.322Z",
-  "itemCount": 90,
+  "updatedAt": "2026-12-17T12:17:20.895Z",
+  "itemCount": 96,
   "items": [
+    {
+      "title": "Measles cases confirmed in Greater Cincinnati, health officials continue to urge vaccinations - WLWT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDZBWXZGYUVwXzJ6ckdicUNqYVNXaUVKSVlHNjVlX3lRMmdlcFFBM1lBRnlDUlZrekFZaWxLNUsxa2U4M01RWHE0WGY0ZW5wMS1RcGFxOG5xU0l3UWtzNUZuUjRtcGJxRjh5OHRuUF9KZFpWdGhRSzBWZ2lnRFdaQktMb2V0T09FWFUwOEtQMEs3eDFPbF9oMWJtY0M0Zw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 11:28:02 GMT",
+      "description": "Measles cases confirmed in Greater Cincinnati, health officials continue to urge vaccinations WLWT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Interview: Epidemiologist urges precautions as Indiana measles outbreak continues - WFYI",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2dwMFVrUGtLMGZvOUpHWGd3RWQzV3ViT003NV9UOXE1Z2ZnS3REYWlxSG5zV1RRZkNLWFdPMC0ydjhqWkc3UUpqSXRFNG90b0NXVjhOOGp5YnphNVZEMGNpaWFaOGZmQlptYmFMSVpoQzdBWWlWRzU3MldTVmlrOWxSREllTm1KTW5RUjZvRjUtc1VWWldKVW84cUlpaDBfeUkydG8xVUhVa05NaHZzM3J6dG15Nk1Ta0Vr?oc=5",
@@ -30,10 +39,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "In the Know: Snow arrives, Wisconsin's measles outbreak and more Northeast Wisconsin news - NBC26",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1J3aHhHN1QwWHAxNkV6aGp3eVVEcUFUS2tkdlNBcGVmS3BnR01UbEc5c09hNHlGYjRQUEdjYUcyX2FBUG1lN2lXNTY4VjZpaW9EWXRDREkwUVFWOVdoSkEzVEZQTFNHNGpWUE9rM2ZrNEFqWnVaUkZGVjN4S0RlSXcxTGNsQXJ2UUx1XzZWYkhCWXJoRWFRdE4zXzg5Ry1SRVIwYkhzNFJweEt3WERCNzdwMWJURHk0LWlpTjk1LWlpZw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:41:24 GMT",
+      "description": "In the Know: Snow arrives, Wisconsin's measles outbreak and more Northeast Wisconsin news NBC26",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "With measles spreading, do you need a booster shot? - Medical Xpress",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUZTE0NzJkM2VqZk85T2pEQXVCcXJNSzVBZ1FhWXcydDZDUGNNakduT3FmSHkzOXJNa0x4V2pUUkxDM3FRd2c0TXdETWFJTU9yYzRpZW5uTmYzakdvNWR1eV9xaDkwOVozemlxOFpEWTFBZw?oc=5",
       "pubDate": "Thu, 17 Dec 2026 10:20:01 GMT",
       "description": "With measles spreading, do you need a booster shot? Medical Xpress",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "US measles death toll rises to 20 after two more fatalities in Pennsylvania - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXJhbmVVem95TEM4VWVuV2hQb0hsM3RxdFV4dnNVQ0YyZUFHRnc1WUQ3b3hRWWxWa2U0bkNiaVhXVHJnS2VSY0h0T2lpYlBtZEU3WlJpVnZXRTBGbzV4RFdYdllfQ0dRT3JMTEx5NFA1clY1SWJtcEp2MUZCb3BlVlRZZDJ5STdPdlNJaFNBVndjZ3RHQm1sS0JoU2UzQ3Rla01yRTZn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:10:00 GMT",
+      "description": "US measles death toll rises to 20 after two more fatalities in Pennsylvania The Independent",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -59,7 +86,7 @@
     {
       "title": "Public health hot topic: Measles elimination status change in the US - The Journal of the San Juan Islands",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnM4bmhHbWJvc0NUWmxRU3BEQVQxeGtVd3o5ZVhaNng1NHRXTl9Lc2ZTbkNXdENZOTJiNENDWWh4VlhnYjZpaUM3RnhqYlpiOWtpUGxQY1AzZVRNcnJ6Q2kxT1ZZX1N5S0djSjdlMUxYQTl5Z3JNb1FBLWY3em5sQjJFTzF4eWpwck5CQzVzT0RyclJkUGVub3diS1hyeG5yc1JJVGNlOEZsMXdqQzFB?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 09:33:08 GMT",
+      "pubDate": "Thu, 17 Dec 2026 09:33:53 GMT",
       "description": "Public health hot topic: Measles elimination status change in the US The Journal of the San Juan Islands",
       "source": "news.google.com",
       "sourceType": "news",
@@ -102,6 +129,24 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Lisa Jarvis: The measles outbreak is getting a new plan — just not from the CDC - Jacksonville Journal-Courier",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT3pLcmYyOHJLVGdhSGZLbzdlNHMwbHNwTzhNcDJvazlvRDBONmYtaFVfd3dENDduNE1iSjUwZkpPWURfazlMZXpUcG9DZlFZaUwwS3d1LWdOZHowcjFKRXJIMl85dEpTdWNiS1FEbmxuVkE2b3RmN0RJYS1ZeHFDcHNEa1J4S0lTbURnQWRWMDg4WTFyRTBtS3gyeWp0N3c1QTBwekhzbDNPTEo0S2ZVVQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 07:45:46 GMT",
+      "description": "Lisa Jarvis: The measles outbreak is getting a new plan — just not from the CDC Jacksonville Journal-Courier",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Infectious disease update: What’s going around - Seattle's Child",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUtVLWZ0YmhDakN4Y1BVa2xRQXBOT0JUX2JIbThhTGt1VHVZaWpiZ3RGaVkyQ0FianNxV2l3NDU4OXhlc2hrelB6c01XNXFEejJNa01OeW1NSndyTjd5TTZiZ2dTWXNJTktvUEFaTGFSNDVlcWIteEtCOHNWOGFpOHAxTUI5SHNHVjZzUG1kQQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 07:30:00 GMT",
+      "description": "Infectious disease update: What’s going around Seattle's Child",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles, flu, COVID-19 and RSV: Illnesses to watch this winter in south central Kentucky - WBKO",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDAxeGZaV0ZBX0dtSmpSTXozRUcyWUt4VDlDY1duM3ZFTFAyeW1pUkZmNkRVSXR3U1owVG1QRkpwbnRtcEo0MlAyRGdJbnBlWWJmVVVMVjR6ZTNKZ0xodjBKQ1ZfdUtmMGt0bmQzQVM4VVE5ZElaTUYwNXlSQjByMXg4SlFBVVA1X3BOdnFmcm9panJBeU5jRFhYX3RxY0hybndIQzRqdzZ6cEp5?oc=5",
       "pubDate": "Thu, 17 Dec 2026 06:12:00 GMT",
@@ -129,10 +174,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Two more measles associated deaths bring Pennsylvania total to 11 - fox56.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHFEWUtvUEtibHlOTl9vZVg0dG9xdmF6LUpRN09nN04xU05BQXhGUjFaeFVqX0w5ck14RVhjdGNZdjY2bl9xLTcxZ0lXaWRId0NQcWxYS3hJUzFxUlNobzJVUHYxZ3JpTTNGVjdYV0RwYmVBWjlxMlRiRDBUZTE5TlVOZmtCUmRKYmE0azVvMGZFODE0a1RFY2tn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:45:40 GMT",
+      "description": "Two more measles associated deaths bring Pennsylvania total to 11 fox56.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Wisconsin has the worst measles outbreak in the US - WTMJ",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHI4bGZFTWVMTmc1Q0NyWFQyVWhWa21rb0ttUG82bGR3NUxlZUZOZUsxaWRvbWsxSEdDMC15aHZDUU13TWVIY3l2T19ZcWRyRjF2T0RGM3VvNE5pZF9HVjVubDhYaW1WYWtyVmxPblphMFZLNHVFVDctM3NWa0l5eVhLbU5VMnpWYm80dQ?oc=5",
       "pubDate": "Thu, 17 Dec 2026 01:20:42 GMT",
       "description": "Wisconsin has the worst measles outbreak in the US WTMJ",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Pennsylvania’s measles-related death toll rises to 11 as outbreak spreads - WTVB",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVThqbU85anlHb0x2RVFMdWxwNlpVUDFDaFlwTkNrQm1rTTR1UnhlUmRvRHJBMnpTSXFrd1BPN0RDYVJwNjN1clJPS1lpRFBXcHBNa0F4RUZ3YnNxRnRkd29OMjdZVlVkUXFTZ2tVSndiMUNoZ0dkMDdhbjVycmdRSVlyN2pJeUtyMkNxcWRjR0ItbGNrWE03cHF5UkZ4dUxmY1JNQml3?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:18:52 GMT",
+      "description": "Pennsylvania’s measles-related death toll rises to 11 as outbreak spreads WTVB",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -273,6 +336,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Pennsylvania measles deaths rise to 11 as outbreak spreads - Honolulu Star-Advertiser",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanR6Y2ZzZWxQMTlDNXpFcWFRTXFoRktJczJJdWQ0VWIwRzVWMkVaLWJNeU1BQ3NyOGV2VF91ZXRSSkp0bVFJcE56Zk9Semh6bjBZNmI5TnFIbEpUQUVDd2lEcWs5ZkdybHJMS3hIZnhQeWkxQ2EyOWpJZ1NhcWg3X3UyYlZtSHBkSkVhUmhnSkpSZThfejdFbS1Ua1pEZHFXZER0bFo2T3lMdHVlRS1OZ0lTNHIwQQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 21:39:58 GMT",
+      "description": "Pennsylvania measles deaths rise to 11 as outbreak spreads Honolulu Star-Advertiser",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Half of adult solid-organ transplant recipients have no detectable measles antibodies, small study suggests - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWhxei1lN25aOXdVdl9DcnNEMUFQNHlxd1ZhZDJZd0xOZENHZ240b0k0UTM2NzlKcFJXdXJqX0RzQ3JuMUNMb1ZHeFFYQ1hCZXRYVFRrelEtNERZcXNoUkpJWVBLdlYtV0VsNEhXaERwT3FxQ2pwNnZ0WFh2ZVFvWUhpYUVOZmZGeUphdnMzV2w0dVFQdkFka0V4c1RxM2hUekFJWE1hbEpTcGRUZVI2TXlaOFR4UmcxMExzaXJnMTA?oc=5",
       "pubDate": "Wed, 16 Dec 2026 21:38:00 GMT",
@@ -282,10 +354,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles case confirmed in Williamson County - WSIU",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGdOVHdXQk5HeUhXWHFtenlhSVUxVG4zeDRybVZYVXV6S0taelB4SDNmYVAzNDcxUlc3alJqRlR4cDU2dGRjQkN2ZjN5aVRLc2JIalFvUTJEalhwdDAya2M5NDhkdW9kNjZJcGRtTVllU2JtdENvWFVTS3hwbHZmZjg1cGVhQTF3SWc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 21:36:59 GMT",
-      "description": "Measles case confirmed in Williamson County WSIU",
+      "title": "Contact tracing for 300+, quarantines continue after Miami Valley Hospital measles exposure - Dayton Daily News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWpJYVpzWnBjS0lJekFPelpzbTdkck52YUhDaldjc1pUcUJmSmlmdlJIVW5CRGtLQm4wUUxaUGJ6UE1DVkZhYmM5UzdWaG02UjQ5QjNlQWZnUC15WE93RVZZVTNMbmNHcXYyTkRDUnpvM0hzVzFUZ1JzWG1VYjZOZ1o1YTA0MnNpTUc4ZFNtdzJGNElS?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 21:35:42 GMT",
+      "description": "Contact tracing for 300+, quarantines continue after Miami Valley Hospital measles exposure Dayton Daily News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -318,15 +390,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Pa. DOH reports 2 new measles-associated deaths, total up to 11 statewide - FOX43",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObUtuMjQyYXVKWjhGWDZZbThnV1NyajdIUXFqNWp3Zmp5VThPX0FMOTVaQmZ6eUw2Xzd4ZG84SURLT2tRVjBaaUt0WHBuSDhaTG1wUDBxbU5OSEJycHRiU3QyN3dONHhGQWppWXpDTVItSThRYlEyb2xtMWV2MUw1ai1KbF9qb09RMGdIbUNFY2FlcWxUZFJiU2FXajlkR2JqMy1vOGdEQ3ZzbGp1dnRjbjh0dkloWjBrNFdKUXZzc1VzZXFMWEs0a3Y2QnByNFJBMWFtZ3hwQ0kzanExWnlhSjdJU1NGSXF5M0E?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 21:21:00 GMT",
-      "description": "Pa. DOH reports 2 new measles-associated deaths, total up to 11 statewide FOX43",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Confirmed measles cases in Kentucky rise - WKYT",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBna2o0TzZMTmJ1SWZfWkd3RElGanpld3NHWW8zeW0xUzNyX01QdlJwdEloN3F0LWpKNjhPSExGbmdFbTFIRXBCTFRnT1FMWXNnVXRmV0wzZDd4bEhoUGZoSjFDYzFuUjRGcFhoMHRNa0ZPWk50akhrYnVn?oc=5",
       "pubDate": "Wed, 16 Dec 2026 21:17:00 GMT",
@@ -349,6 +412,15 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakZleGhtRGJJNWJYTTlxRTdtVVR5Zno5LWxKWWlnX0M3ZldfMWdPME1BbnZUY2FLRkx5NVB3VzhQcUZRMkhJUFZFMWhPb0RnU1QzcHJyU0RtUzBOaVlOUUVEM1ZKSVd0RWhYdjdwSkVJekQzLWQtYXF3WDhzVVN0d3RDZjhCU0lzRk9sbXdqbUVXdEFq?oc=5",
       "pubDate": "Wed, 16 Dec 2026 20:53:00 GMT",
       "description": "Pennsylvania measles-related deaths reach 11 people as state nears 2,000 cases CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Third measles exposure alert issued for La Crosse emergency department - news8000.com",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcHMzcGNmenRmcVgtdFZGYjhUUWZvalZORUVxcUhHeEs4dm9OVnhPVWlNY3lrdHBxYnEyblpGcy1oXzYwYzJIY09TR0QzbGhsSU9MbWtLU0FRVmZpTGFod2Z0SW5tODlrVDRqdEhEa29PcVJXX2dRWXRSazVCTGRsX0Etc0ZucXAwNXR5b3R3N0ZhWG5DYm5YRGlUaUx0UGZGdFpCdFFFc2pVSVVfMXkwMFo4NzBvS3BPX2lTMjFUX2Q2Nm5nTHVlNWVsSFJtY1RKMVc2ZkxVRjBHX2RrblJyeWtXSkszMThMZFZmYXR5dUtaZjZf?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 20:49:00 GMT",
+      "description": "Third measles exposure alert issued for La Crosse emergency department news8000.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -417,28 +489,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Pa. measles death total jumps to 11 - Pittsburgh Post-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY09oTURTNFNWZjNKTFY2SllBdjJya0lpWlZXRXN2UlBLb05FdHhZcUZ3NFBQM1QtUmJFd3BWU2hWeFQzTExBYnAzcGFzbWdneUxUOFJLVXpROHluV1BSYVFfSlBRRWZvRDdmdk4xZVFGTEZZVmMtTGlYU0hEZGl4RFFmZE45QkQtNENFVUwtdnk0bmUtSEpZUFRxYkhfQ21HaGc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 20:10:00 GMT",
-      "description": "Pa. measles death total jumps to 11 Pittsburgh Post-Gazette",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Pennsylvania measles-related deaths climb to 11 as cases near 2,000 - NBC10 Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkgxTE5abWVKY3QxMzZZMkNDODF3SFNHV254clNtMGVpMzJfSWNudWFISDhkbDk4N056NG9oV2pVUW52RU5UZktTS3EtWVRlTW9wOWpmeDNPNmlQTFNoYkRfV0dQNWJpVkEyUmNlaEFtbWdjYXBlajhmdXlnTXA4MzloU0pneHN3WUhkZW1RYmhNR0RGMjhpSWZVVjItT2oteDZpdVZB0gGuAUFVX3lxTFB5WG1aLTc3YWdaZzNUcWRmeFozdFBTWXhhS2xoRTQ4ZlhwMGVZbVpzdENQTF9OQ01OUkJzcWpfMExFNi1xUG95MjlwbzNhaWl5YnZ5QkFWMWlSb2tobGh2c0lDUE1IVVZmX3lOUFhGUVU4aUxnWkpEUjVhUjYwWkctelFlU3BjRUJXblhSbExPendvTmU0Q3A2dUVxUEZnRGluNnVxU3FOV05TZmxoUQ?oc=5",
       "pubDate": "Wed, 16 Dec 2026 20:01:07 GMT",
       "description": "Pennsylvania measles-related deaths climb to 11 as cases near 2,000 NBC10 Philadelphia",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "2 more measles-related deaths reported in Pa., bringing 2026 total to 11 - PennLive.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUt0S2lPS1BpSnZ5WDZ6R2dnaTVZNlVObXZ6bFVyUVlJX1B1SjBBdUNQSjMxMjNrNDM4cXBkRGhwNUhDaU1nNW5QT0tlZzJDbzZJZ2ZmMG9SWWRJR2NDMlhlemZpRWJfRWxGRlFFd1h6QVVCMnp0X3R4aXIxdGFaQmRaT3BrN25OSko2RG5GNHI4MjJTTW95NlhKb0hUSkVaS2llMWc5eG1KOE5JQTA5SEIxdk1DQQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 19:58:00 GMT",
-      "description": "2 more measles-related deaths reported in Pa., bringing 2026 total to 11 PennLive.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -516,15 +570,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "What cancer patients should know about measles - Fred Hutchinson Cancer Center",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PdWE0a01RNG84Z0NBdTFMZm8zWjZ1LXJlVmhMV2NodVV2YXRxXzFOVFZVUmZHc0pNRDVRMDRjcWlqaEtvZmllSUZtMnB3dHR5V0FqUTFvX3hKeEhJSkxBRlRtOUZvVVg1UEVmMVZUSUZQLVFwNUxEQWNhY1l0QQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 18:01:45 GMT",
-      "description": "What cancer patients should know about measles Fred Hutchinson Cancer Center",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles Guidance for Blood Cancer, HCT, CAR T: What Nurses Should Know - Oncology Nursing News",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWDN2RUdCRU5PR2R0SFNhajhJM1pKUDl4Q0V6LTZwSldDX1ZVSk9DNGdudWx1dFM2cEtVb2NYZktLdUFQN00xdW9HcjJuSlNTc05BU3BxY19hV0lyOFVGSXIwYWRKMHJoZTlibWxJZ0tnT1FwWHU2Y2ZGWm1LS3ZyNmNGdWx0Yzc4c3VfekUzTXdZY3IxdTVkUEJicHRQcWRXa0VmWFlR?oc=5",
       "pubDate": "Wed, 16 Dec 2026 16:59:08 GMT",
@@ -592,6 +637,15 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0RFYkdJTkNKc0FFaXV4Zk8wTDFoampfbjFHQ1NCamdIMVN2VzlvSTVRLTk1aGxEQ0d3X00zMG1mblNsQVU3bk55R29NQVY2UkpUU0paMmtnSnhVMGlHX0tGWjR6RnVPMjlnSkJ6WG96bzNLUGpFTG4zRk1qSE5fN0ZMcTJvVjJlZW1ONkdpWWJwSWpnNzVoWld3bWpJemJWQy1UVDFvanUtYXJ5NVEwT1A0Wnh4dDdB?oc=5",
       "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
       "description": "CDC’s early-stage plan to re-eliminate measles Politico",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles in Wisconsin: Cases increase to 2,625; know the symptoms - FOX6 News Milwaukee",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXhXanNXbFFZMnBIdGhodlBqR001NzJGWmIzUmxwdDIzRXY2TXRyeU5UT3lpcy1HZzBVZTVJajY1bUdMei1vOERRNFZtQ1lkRjJ2a0g3QmZUZVktM2F6U1lXZXl1RmtYNnZuMEU3SFUwVEVKUWY3enR3OWNnWDFRdTBlZFU0elV3RF9kdThB0gGTAUFVX3lxTE12SzdkNGZEd0xObUU4dTFIQ3NNa0s4UC1oaV9vRThyanBrbzRMTVQ4OFVvQ0VPVlhZS2dsQmJvSDlBWkU1Y1lZV0hlakYtUUFzR3J4T2MyOUpCcHkzZE5rdU9yR1hlUEJybEhlbWpmSnMwbFpuWkwtX1lvNE1yNXdZTy1tRTFlUy1XenM4ZnJKOWl0OA?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 13:00:41 GMT",
+      "description": "Measles in Wisconsin: Cases increase to 2,625; know the symptoms FOX6 News Milwaukee",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -687,15 +741,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "How the COVID-19 Pandemic ‘Put Vaccines on Trial’ Before Measles Resurgence - PBS",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUG5MVHFHVGxRdFF4Ql9ncEp4ZkgxeHVpM1NkYnJqaGlJeFJpVjA4aVpGWVFLS3I2VV84S0NuTndKVnV3OXVvZWc0UEExeG5SMWpKZXB1N21qaHA1NDFNTEdHLTVPNnJaZXppa2QzUGU4Q0ozR21nc3dtaW5iaV9MUkY5dFJpQXVsY3FvVF9aYV9GN3I3WjlLS1VMUQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 16:33:51 GMT",
-      "description": "How the COVID-19 Pandemic ‘Put Vaccines on Trial’ Before Measles Resurgence PBS",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Protect Yourself and Our Community Against Measles - Polk County Iowa (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjBIT0VkNmdnSmVyWl94YlhkZGJGc2YtMFhSand3ckZxT19WOVdHQ0RiN0U1UmwycER6ek9fY3YtUGdJMV9mRGNYOUVEZmt2ZnNZVk5uUVlQV0VZem5HYmFITDdOR1N4OVU3R2s1NGFoR0Q2emdjbHRyN19QVVZfcnZWUTBDLTZNWW5uY0Q2N2dtZHU0WGxkWkZyZk9rUkd1blV5YjltNlJmTnBXemtwVEhlbGtnYXFPQ1N6V2NjQWJfUQ?oc=5",
       "pubDate": "Tue, 15 Dec 2026 14:50:25 GMT",
@@ -709,6 +754,15 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGJrR2FGWkE2aWN2aEpYajhWWDlPNTZoclVYaWhpZEp3R1BqcVROTjVFVXl6aDZvcUNLUmIxYUp3eXRGaHBiRFRUUHZsSDVZNWkzWWcxOXFxQWZKaktxNmpIWkxMajZCb0pfMkNjZnJCSFRTZDhpV2F0MTdUaUZHdXhRbzdScDZMbGpjQXhTZEhXV1hNT0dBdER2VTdVLWhkX1RIc1pVRld2dUgxMVFRYzlZbWRFcjhsMm1NN0ZWUVJtSDdoeWhFNUhR?oc=5",
       "pubDate": "Mon, 14 Dec 2026 22:54:29 GMT",
       "description": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy PBS",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes one of largest in U.S. - WBAY",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmZKN1BJRy1iLW9QR0hhUGpLTzlpTlNHVW5kLWpZRGowMHJ0WTN0Z0YtUEhtT3g2OXdhX0dPVDFIRTNaRFJkRlpFRUU3cGxzR01WQktfZmU5MjJfYkdSc0NDcUVDNjJCazJtN2FjQTNVUW9TbVBSdXNTcTJjQnNrTE1KamRKb0RUeGdsdmU0eHR6a3ktZ0ZTTlNoSDBsTDJ0VkNUWnVB0gG6AUFVX3lxTE9Ocm13ZzhQZlhKSGFNcG56eVBPcjl3NjBBbWgtdl95aUVqUXF1ZjRkRXBfQWZhSUJUVlVMMS1ybFlnTVRZNWdyM0Q0UEZKRTM0NzN0MVZRYktBbW5OSDIzNW83NDFUQ2FfQ2dhdmo2Nm9ldTMtaEtvZE43RlV6TjRDaXJHSDdVV2dFSDZsejRfUXNBMkVOUXUzbE85UzVnRkFCU0pPdTJZNnp6WFNBSnV3eVRJcTduc2xMUQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 22:12:00 GMT",
+      "description": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes one of largest in U.S. WBAY",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
