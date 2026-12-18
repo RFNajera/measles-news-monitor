@@ -1,12 +1,102 @@
 {
-  "updatedAt": "2026-12-18T20:13:33.759Z",
-  "itemCount": 91,
+  "updatedAt": "2026-12-18T21:12:07.095Z",
+  "itemCount": 95,
   "items": [
     {
-      "title": "U.S. Measles Cases Are Surging - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2NpcjhDMFVFd29NTG9TWXBLWGRUZWVFUUt1RWpwemszbzVhcHRxVUhTQ3BCY2xHSXV0X2dKNTV2cHJ5SDJsSnYwa2l6Vk9NSFlNXzdwWHlXVFVCQnVDSUpibVhoeE96R2RZRTNaRF9ydmJpeWlpQnpoU25YRlVnOHdKYUU?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 19:37:20 GMT",
-      "description": "U.S. Measles Cases Are Surging The New York Times",
+      "title": "Measles case reported in Lenawee County - Toledo Blade",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG5hREtxR2Jqang0TGNYVm9Rb2d5X1hEVzNndWRmcExLMkcycHRCSENyUjh0LVEtdWhRNTYyQjI5V3d6cG5wQ3ZTSm1vaGZlYnZrMHlmR0ZnYnlEM2Z1TTZmN3hOTDFxUHluM3h5WXlWbnRaRzJzSVFDWnhNMFhyelloYUlmbTFvUzdYbWc4VGxVbjVfQmpRb2RfZVgxVDVfR2owdFBHQTVoVFc0?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 21:06:54 GMT",
+      "description": "Measles case reported in Lenawee County Toledo Blade",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 21:02:34 GMT",
+      "description": "Nearly a quarter of this year’s reported measles deaths were announced this week The Washington Post",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOak1KZDRzTTNOYkVXanFzSUxmSkYzLUNlUGpzdm1jRS1KWDlfb1QtSVc5Nmd2YUFFY2VXRHk0VVBYZUNWYlpZMEp2S2NmeXRYZDMxNlV4UlVSVzEtUUlGSThmZEUzcUZ5WERKWUNvTVlYNEVLbDJQaGZuVlRCUUpCSllUeGUwbWdUb3I3TEVCRzVIR210dHBtc1Y3STEwMjhfeERTRU9SdW0?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:59:25 GMT",
+      "description": "Pennsylvania measles cases rise to 1,978 as outbreak surges Reuters",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "U.S. measles deaths rise to 22 in worst outbreak in decades - Honolulu Star-Advertiser",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnVWUkNJbDQ3eExPS3dvZHVOTXhFaVFCZWFtdDIwbUlLODZ5Q293TWlieFg4N29TV1BVdFlkR0tJTG5fTU9ucUNiMlR5WDVndjU1Ulk1QjVKYXlWUmg0TU1sdFpyeHpJNDZEVlktcEhWTllVeVR1M2ZYUjhDT0pfSUZSXzRnQlV2eW1IUGZoTThqWWdXN0NNT2FMQlRZVnVXaHFWNW5HOTZ5UE9jNEJsVThPR0huQQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:59:21 GMT",
+      "description": "U.S. measles deaths rise to 22 in worst outbreak in decades Honolulu Star-Advertiser",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Pennsylvania measles cases rise to 1,978 as outbreak surges - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTRVd3VHUGE0bUEyVGVUMEFWd1VpM29fU1Zna3JGQkdfbGRaVmtPNDE5Tm9XdUhMaFdvV25tMWlyUVF2OEppYm5fZmRDSUFKVUNQTmlPMElYN04yVkhfR3BrdXdBdHhtNmpvdUVvcnRpdTkwQWdzOTdseTUwVWNGTHBFTU1kNTNkWlNRYk96eVM?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:59:02 GMT",
+      "description": "Pennsylvania measles cases rise to 1,978 as outbreak surges Yahoo",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "U.S. at more than 9,000 measles cases - American Hospital Association",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aZ1ZYd191OF9XWEVYV0RTRk9CQlZLRUJkR0xRNEVlWmVLUDhWNkVzY0U4WTluV1RlTzZBUGRCQ3FzV0owZm4xRHpLR0JPM0J6ZjlpcFdmUW9hWG12aWR1X2VLUjFRamxvang5M2tuaHNRYndEbnBkVDNYOA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:45:41 GMT",
+      "description": "U.S. at more than 9,000 measles cases American Hospital Association",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN09FTEMzYlllc3pxR2J0NFNUb2FTbnIyZlUwMmhsTEFwOWhwcWUwVE9tNjBmYzlJdHlwWU5YMjhqV2pEVWFOT0VUeGEwN0hLVTB0b1NJZUxTbTQ0MEdnemZtZktJYTE3OTFiMGdnS0d0bHowTzJ0WUNJd01ndENmNWZIaVRqSEJReXhHUi1GOWNPaVFOYWc?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:40:33 GMT",
+      "description": "As measles cases close in on 10,000, CDC begins work to regain control of the virus NBC News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin reports 100 new cases of measles Friday - WBAY",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeVA5ZE9kQ1RWZ1BxclpQSkhWcTJnTjZYZ3l4eTl1R2U1WGhEcUtwd0I2cjBwczA5YWd4RDFpWjlGNmJWQzgxQWJINXV2Qk5IVFF3WG9NZHlZRzluNUJYa2JuanJOMnFYaHZic3lfSm9XbktQMFY1Yl9mU2tsY0hQamRIN0o1dw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:23:00 GMT",
+      "description": "Wisconsin reports 100 new cases of measles Friday WBAY",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "IDOH NEWS RELEASE: INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL MEASLES DEATHS - WIMS AM 1420",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOFJuV0laYkk0SExBV2xUelFOaVFZT2FSamdpckc2N0x1bVBaemhkb2JXbzZ0T29UVWdOZUZXMl9ET21NNlRiTGFLaUFQX0p0ay1Eay1Pb0xOejlCRFNRSmpWbHlvS0p0bkI4TVA1MUhDcTlWeThlUEwtaTZLTUY3LVY3Q0J6cjJ4WDR0R04zRTFOSWgwakljcl9fVkttQk5maG15VzUybW05cEl3ZWRkVmFtT1g?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:16:52 GMT",
+      "description": "IDOH NEWS RELEASE: INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL MEASLES DEATHS WIMS AM 1420",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wyoming measles cases climb to 48 as Weston County outbreak grows - KOTA Territory News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdE5zbVpTN190QWFCX1YxYjcwU2NZTjlvbVJFV0Y0VXVDZTN5VDAyMzVjNW1LUnY3Wmo3X29aZ3dkME9STUE4ejhNYWxLV3NrQjJfTUVOQW1FNlBqVHQzU3RzdGEyVlFZTERyeUhjRENfY0JsZlBFSFBmc2RSYnYtcHZWZGVncmJqaUxMdUZSZ1hFN3BERTJ2Q1dn0gGuAUFVX3lxTE1ocXhUOFREYk8zT0psMXE0MERqUEFaNWJ3QjBhTzBkdmI4aVF4TlNIc0xkQUxQX2tXNWVPY0xXZHN3cld4ZTB5Z3Bvd0JsRkZWenR4eTU1VEc1Yll0UVhJZ2FJSVE5eU9iX1VUSEpabWNYVmFacHJ1eHNCSEUwS3VSSDkzOFF4cWo3bzFSN1BrcktSUG9yUmVvakpyTjBTbmcwYkFLaWtvbTd4Yk13QQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:15:00 GMT",
+      "description": "Wyoming measles cases climb to 48 as Weston County outbreak grows KOTA Territory News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin measles outbreak hits 71 hospitalizations, more than 2,700 cases - WKOW",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb2VFbmZZX2tuM3BVX3llYzdZZG5jUENFTlBOdnhPSUlqemFFSnlubnF5M2hLTFJSeTh5VV95WjlHTE1ZRnV2VzlqSGFVZzJvSnpKZUdaVnJhMTVXV2dDbzVFVVdmVTBzcGFocWNqQVdiZGptMWpPUENjMU94NGxMSDdYRXFfSGNZM0RZZDVuMnJZTXMtV2Z0VklzdDFjNUxHX0p4Nm1qWm9DbFpsUVBTUWNJNTlSNnNRM2lDWEJEVkRxeTV3dTJTMU9RTjFnUGloaVFIZ2xDNTk5MjVJZjlORHI2NVFUUHRlWDdN?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:59:00 GMT",
+      "description": "Wisconsin measles outbreak hits 71 hospitalizations, more than 2,700 cases WKOW",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -25,15 +115,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWF9OekZGUWdRc2pvOGN1alhaaDJkenhTREhyMV91bHVxNk1HYUNJS3NuV1NhNDA4N1VEWElSMGlpTkMwRjRxbW5CdjFYaFNRTTMyY2ZpeFB6NTZFRUx0dENicDhfYWZTQ05MWEh1dTItWlVaTEFKa29KcWZkMUllZmEwQmRnMm1RaFBFcDlRS3k4SWF3dktZUjNWR01uT2VDZ1Y4SW9EOXFSMW1Va1hXbVVreUtqY1F0RFVkSjJvcFl4Mzh4bGZjaUp5b1k?oc=5",
       "pubDate": "Fri, 18 Dec 2026 19:28:00 GMT",
       "description": "3 in 5 Wisconsin K-12 schools have measles vaccine rates below 95% Milwaukee Journal Sentinel",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 19:15:17 GMT",
-      "description": "Nearly a quarter of this year’s reported measles deaths were announced this week The Washington Post",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -88,15 +169,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUtla0ttbW4ySDA0UDR6a2dPVTk3NERrZmtlNGFyVG0zcnNXS1JPTWd3ZndCUi1jR3Y4Sl9MVWJZV3d3S3ZNMk9TRGdfeGw3RTlsVVpDSVYtTWZmb0twcmxtR2lLT0REc29LdFhncTBVeEl2OWx2UnVfUmw0T2x2T3lxbU1RQk01SnlCVlZNZ0oydnVYVlE?oc=5",
       "pubDate": "Fri, 18 Dec 2026 18:12:00 GMT",
       "description": "Number of measles cases in Wisconsin climbs 10% in one week fox10tv.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Number of measles cases in Wisconsin climbs 10% in one week - WTVA",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXh5cEtRNTU0ZExkTFEtdHBvWW1kRUJXQVViSFo0cjFSRHMwcjJHM2NnQUlmOGFFcXNIT0xrWF9JSncyTFhScHY0dmtfY1dScktKRnJjNjNOdDRBLVdYcTZ0Rl9FdDFtdERBdDhvN1pxUHBPQmFfemlfcER4Q0UyQjdXbWw2NXk4bTd5TXg2Nnp0QQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 18:12:00 GMT",
-      "description": "Number of measles cases in Wisconsin climbs 10% in one week WTVA",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -210,6 +282,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "U.S. Measles Cases Are Surging - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2NpcjhDMFVFd29NTG9TWXBLWGRUZWVFUUt1RWpwemszbzVhcHRxVUhTQ3BCY2xHSXV0X2dKNTV2cHJ5SDJsSnYwa2l6Vk9NSFlNXzdwWHlXVFVCQnVDSUpibVhoeE96R2RZRTNaRF9ydmJpeWlpQnpoU25YRlVnOHdKYUU?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:24:29 GMT",
+      "description": "U.S. Measles Cases Are Surging The New York Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "2 more measles deaths in Indiana - FOX19 | Cincinnati",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15SnpqZEMtQ3YzRjRTajExejNGNzZscVN1TXJTSEZFRzJDUmpoOE8wcmQxeUtEc1UxZFQyMWFVUUt2RGJHVGtMZ0hpVjJhRF9WRzhQeHVUWDdDYm9tZHN4OGtZdzZlSm85MnFDRWVNMnk?oc=5",
       "pubDate": "Fri, 18 Dec 2026 16:23:00 GMT",
@@ -237,19 +318,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them. - The New York Times",
+      "title": "Opinion | Lessons from the Heart of the Measles Outbreak - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjExTldpNzVWS216b0c2TXhnNV8yN1kyNGxOS3FhNl9rV3k2NzdURlRqMDRDMnNXaVdQM19VNzFWUjZSRkw5ZVRNdEpFbTE0ZWJmZFdEWGF5Uld0amVlUklINDBvSjdTNVBfVmcxZWt2VVFiMERlZ3FYWlJ6TTk1a1dxLXgwZ2pwZVJv?oc=5",
       "pubDate": "Fri, 18 Dec 2026 16:00:06 GMT",
-      "description": "Opinion | We Talked to Families at the Heart of the Biggest Measles Outbreak. Listen to Them. The New York Times",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Richland County confirms its first case of measles - Mansfield News Journal",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEo2YlgtUW1NRldtUEhLd3dzcDJzeWd3NTJqSEpHdldSbmotT3I3UXF2SWFXcXBWVGhPRWthX0JUd1J0NktpQ1pna24wZFhFanozeHBGdnktc0dKcmVienlteFc0bTEtc3JDWVFObkVTZThSRUl6cE9PRGxzeVZuUFk1S040UjNYY0YzUEpETWptX04zczZvbjNGaG9MZVlCemo5bVdvX0o0LXI1VGlNTGQ4eVJ1MWlRdHc5NF91anRhZk52Z1g2TGlSbUZ2eU5HbW84?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 15:56:00 GMT",
-      "description": "Richland County confirms its first case of measles Mansfield News Journal",
+      "description": "Opinion | Lessons from the Heart of the Measles Outbreak The New York Times",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -286,6 +358,15 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORjJvdnNiWjM4eXdwNEVRRHB0MEM3b1ZjUWVPWGVnMjdWd1plTkNQRmNUYlBPeHQtaGJoX05Ydk9XN2ZoX2NhVzU4MHBOMVFKN1BLUEVFV1pIWlZuY3p5WllZVkpNbjdpRGZDTWlrUm5lTDc4elJ5endoOFRxNUpHQ2VR?oc=5",
       "pubDate": "Fri, 18 Dec 2026 15:15:39 GMT",
       "description": "Ohio measles cases top 500, 3 deaths Outbreak News Today",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "First measles case reported in Richland County. - Mansfield News Journal",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0loaGt6ZDRHUmxSWHJ4WFU1bF9SR25xaS0wdjc4ZkI3NDdQdW9VQ0xsemI5MjM5RTdLMXpfNzdfWm1DS3RYUjNCV21qRG11amFQSjdkaGxkM0RRVkRnUmMtWTM2Nk9uMlR2ZU9hcU9QOEZQbFBoQ09CZEdYb3FNTnluTXRMaXlpVlZsWVZJcGRHcWQySG5IZkZMbHloWFZ3Mnd4Y2Q5eTBTMDB6TVhubHVuVWVkMU0?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 15:12:00 GMT",
+      "description": "First measles case reported in Richland County. Mansfield News Journal",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -426,15 +507,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Laurels & lances: Doctors & measles - TribLIVE.com",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UV1JJWHRwR2x6ZGFfZHFOM2xhYndobXNfa09acWhlOWtSYjlMUlVPMzNaeHEzbzhleUNmb2dnM3V1a090eExhNTBBN2tXUW5iaG5OR2QwaV9lZ2J6NTNXcEdZWG50S0NSVlE2eA?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:03:46 GMT",
-      "description": "Laurels & lances: Doctors & measles TribLIVE.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Ohio measles case count climbs to 560; No local cases reported - Dayton Daily News",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRlM5RndYVEhyTC1FY24zcE5ucW1MY3RtUWROUzkyVFNQT2ZJdlZyVTk2SWhfeTc1Tk1FQkJ0WGFZQ21VU0tuRG41dEVYS2RJMTJqbVpzU2UtS1ZQYko2Mk50TDJhdW50a3VNR2tjZlFkd0x1YnJreVdlYVVfR0dqQWtNTzd3UjUxbGJfLUVDTDFmSzVJQWFJQTlWajYteHpLb0FuZ3dsdFJDUmNWQW9FWVJrdlJpY1k1T0RGeS1QYWFhbGp0WnRPVGRISkE0V2Z1dzR6S1hBd2E1d0FEY0pRN0NlTQ?oc=5",
       "pubDate": "Fri, 18 Dec 2026 10:00:56 GMT",
@@ -444,10 +516,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Huddled for warmth with fever and IVs: How measles raged through a family of 9 - NBC News",
+      "title": "Huddled for warmth, fever and IV fluids: How measles raged through a family of 9 - NBC News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFRra2tCS0dMMVRsYjBSSWFURDA0Vkp4c21TRllKbmlMZWJzU280SW9TdzE3ZGh6dE5qdWxEU05hR0ZHNFZLQmFCcGtqbWp3UzB4UWVtbjRkUVptaUtaa05fU2U2b3NUN2dFcHhGWHVJaXpNSUtMS3ZIMmFjVEhDUUk2RTdYamg4aXBiSjV0X0Zpb2RZZS1lN1NJTWk4Qlg0ZXdnTnBuZjBucGpaekE?oc=5",
       "pubDate": "Fri, 18 Dec 2026 10:00:40 GMT",
-      "description": "Huddled for warmth with fever and IVs: How measles raged through a family of 9 NBC News",
+      "description": "Huddled for warmth, fever and IV fluids: How measles raged through a family of 9 NBC News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -516,6 +588,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Wisconsin Department of Health Services warns of immune amnesia from measles amid outbreak - WLUK",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPVVZPdzVxa3lUcmtGamJGSU10MkZTM2ZkZThVaG9UdnpGczF5VzBYSzVIVE1iZjA5RHZnR2Zyb3c4d0F2QTNTMHFqX1A1RnhrSnJxckx4V1A2VzBkWEZQT2JoR1NiazhQMGY5NXNubkx6cmVaYVFYcHBFSWROM0MtYldlc1FOQ1FkZThaaldQSEFONzRGQmlvcGFJUWhtSlpnWS1weTBLR2JzRWd2Z01fVUpOZnBHbWEwczl6am5pczRUUnNZVGVHZUNiV2lkTU5wMGlzRDJHUjZmNm40aXF5VXg1NjVHMURrQUQ2aUh4ZVlPS0JQeXdadEJFalJaVkh2c3ZYUHJOUU5vaEd1QmhSV195bHE1UTJLdnFjdEpGZmktUF9ueFE2Z1pISFNMTTNIQ2Q3MDN1dmhTVnRwU1cxUXRxazh5bHVudWtRNU1Qbw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 03:23:23 GMT",
+      "description": "Wisconsin Department of Health Services warns of immune amnesia from measles amid outbreak WLUK",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Winneconne measles letter draws questions about vaccines, Winnebago Co. responds - WLUK",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXp3Tk9xdlZFd1I5NFk3LUxnTEZkR0dtT1BhVDBJdHdPQl8tN1FMMk04Q2RfY2V2R0V2dVdaNjl2UW1mM0hxbk9NS1NleGRTZ0NvcGNtd3hvN2pFamduUWlST2hzb3doaGlXZlFrbWV1R19UdlI1ejhVX2ZvRk1RT2R0T1pYSmlMdzQ2cVFHb2E2UjVqYnhaRFQ0ZjZ6ZmhQVUFLVmZOVklEWVdEcXBGQk9Uaw?oc=5",
       "pubDate": "Fri, 18 Dec 2026 02:39:22 GMT",
@@ -543,15 +624,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin measles cases likely undercounted as health departments work to contain spread - WMTV 15 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUFjblMwd2xBSGd3b2hPUndDVy1CaWtiQTNGcUNfT1ZkekNxbGZMVzZuQngzUzlKMjRZQnh2ZDRoZEZ2eXBmb1lrQml3bUc4Y2JrY3haVGR2R0hDeDlkZUdTWWE2YjZrZEZfRE0xR2tmMjFibFZrUTYzaDM5ckhMbHZrQ2ZxUDdNUmk1YnAzaEJPYnhhZi1lN1VRYjVUWTBELV9SWFNEYk11MU1pY3JjbzVhN0lCd3JacGxKZ2FR0gHSAUFVX3lxTE85QUJieUVUUXF3bFZfX3RrUXNMT0k5andtZG9kUUhSanI5b0U2aTczYkFVZmkzazZ4QWx3akxoS3BMMW1hMmt0b0ZwcmJmb1NRUGJ6VzBNVG9mUnhjNjlDbHR6MHJ6RjJIc2JCVlNQejBxeVJ4dVYyMEI2ekFzVjZNMXRsdmVmZllzSWRKdkpOU0FyQkdRaHo5X1lQeWZWbmpqRjVhYmhLLU5HV0dxRGxuaml3Zl84MlRPSTJacW5DUjJ6TVBkSVZNYjluV0hVWHdYdw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 01:05:00 GMT",
-      "description": "Wisconsin measles cases likely undercounted as health departments work to contain spread WMTV 15 NEWS",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Indiana reports 2 more measles deaths, including an infant - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
       "pubDate": "Fri, 18 Dec 2026 00:56:13 GMT",
@@ -570,46 +642,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin health officials say measles cases likely being undercounted - WISN",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlFDUlRrNWxNV1RLbkRXTmg5VTNwcmdrRWFBemZXajhrbUVRV2J6RDNuNkdsUmhmNVB0OFplbEkyWnU4LWJEQTVNamhIQk1nYjZvQXp0NlpTQlNrUzBPdDdqbU50cm5lQWpXb2dQakMzOHZNMjNoX1k0aE5Pd3RIZDBETTZqamZwRHlsbGJRTDVVdUs0dm9NSEh6aF94cU8zdm1EdUZaMG1jQUI2?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 00:12:07 GMT",
-      "description": "Wisconsin health officials say measles cases likely being undercounted WISN",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "2 more Hoosiers die from measles, state health officials report - WTHR",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRjdreVVTOWNWVWJjZC1UeG14dC14bnFLM3FHYWhmdWdiS1pMNjZkVXZLZ01XeVV6azMxdDFkN2dncmNRaVE1eGJXZ0EwRU1vRDY4RVZxZkcxbjRNRWhZSjhobm1BcXVXUUxfX1FIa3RwYm1XY2lqcVYxM2pobUVDbGZQNDVYZTFwWXNKd0dZSkN2eHhocUtlNEhsZGdpdFJIUVUyTmt5dHV0Q2wySjNnMEMwdGNIdEdRb3NIWkotVnl0M0VOWFJKazVFUW1jbTBUS0wyeURUOWxNb3hLU0t6d2tOMWdZQ1BEbzZyT01rRE5WOEU?oc=5",
       "pubDate": "Fri, 18 Dec 2026 00:08:00 GMT",
       "description": "2 more Hoosiers die from measles, state health officials report WTHR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "2 more die of measles in Indiana amid 2026 outbreak - IndyStar",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOXJOWXBQZU5WNUJUUTBLMTl2cEYyLUdoOHBTaVFHeEdNVm1tQTBxa080TjR1Tl9JLVZSZnNSM0NEaFQ3cFcyQ2F2TElNUmxRWm5TQ3Z1OHFSS3QyUXpYWkh4MVp3T1VwTHp1cm5qalhsckVSMzczOGhlY19YX1F5d2dONjBIcjBvRFpSdTYyajdwV2taSkNKMVU1cUxDcTNzU0VQUlJ5U1FIUHBWNXFWdTJuVWswUnNsVFJhZkdfZEpCSlVoQmc?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 00:06:00 GMT",
-      "description": "2 more die of measles in Indiana amid 2026 outbreak IndyStar",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin ranks 49th in public health funding as measles cases lead the nation - WEAU",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXNtUFp4ZFh5NjM5UTA3VnhTYlVqNUxReHdjT2pxVlBYa3BXMEk4TFdsTDVEUlhQa3prT1AyQ3VpN3YwRl8tYTVWRjhVMk1IQU1fbTVsRmlXWnVRM19OaWh6bjQ4S2U0bEdfT3I2ZGNTYVlyb1NjQ2I0N2hLLVhhY01LekxwZkRfczhyd09JLTJZX1FLcnUtLTBkMlcybGtqYjZF0gG3AUFVX3lxTFBjdUZUck1kb3ZVcHFoQzRBTnRSMEtUVEo0T1dlWjVSaGNYVUFmYzc4M2dZLXQ2eHkxeDVOazEwNXFrYTI5MXJMUG03SXd6OXZEeG1ocl84NjNRLUtQcl9jaE5OSlRVZl9oZngydzdLSW11bW5TeTVjS3kzN1d2M2JmdnozcVBVNDdfVjNWcE9jV0RmSU81U2sycWtNbU9rNWNuamRSeXltNG9hTXJPdlQwR0lIVHFHcw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 23:57:00 GMT",
-      "description": "Wisconsin ranks 49th in public health funding as measles cases lead the nation WEAU",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Indiana health officials have confirmed 2 more measles related deaths - Fox 59",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEpudkxvdUZhWlJ2SHhsS3JxVXVBTWRfS1hOeXVUYnBQUmVyV0wwWGtyMGpFejZyWS1CaFd3LW9yWjhYcjNWQ0l0V2E0RTh0bzBycnZTYmF5d3dWUmc2VGlldjBYbnpXeGtRX2w4RnJiNGE0QWtHQTlMc1hSVVpOSE9raklMel9weU1tbWNOc1lVeUlNdnRzVdIBngFBVV95cUxPeUtPXzVYQ3lHM0FHMTZYcEtmcjRRV3g4eE01VmxfTndOLUFfcjJpYUI2a3BsYlduMUd0N0tBOE5YVXFFc2lCN0g5Q1I4M3VXaEFYYlNOUW9RRlRBb0tfLXNUZVFOMkthNHN3dU1sZW1kTlVVT21zZEZEOFhWX3F1ajM0dDJMS1dMOFl3eGhsNVdYWjM0RGdIN3Iwd3lMUQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 23:45:40 GMT",
-      "description": "Indiana health officials have confirmed 2 more measles related deaths Fox 59",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -624,6 +660,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Are Michigan schools ready for measles? | Brady - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUJpalhmUE5BWXpHeS1yd0VwS0dJeHZVMHRnc24zLTNmUzM5TmNDRjdGV2ViNzFlZTVLVDhUVVA2bkpuUmhYcnQzUVVVWFNnUlVfMkR0TkkzQkFBZ05scUN6SGROUk5OSXFOYXljaUcySUJiN21kdjRSMEtiSVB5R2N6TkJuUkpuRTlyYUZUa3VTZ3BTZ2Rld1h4ejBJRFcxMFVCWUJYdWlFOFM1OXpPVHFKSUp3dw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 23:20:00 GMT",
+      "description": "Are Michigan schools ready for measles? | Brady The Detroit News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "St. Mary's County seeing measles outbreak of at least 42 confirmed cases - NBC4 Washington",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVYxQnNISGViM0w0ejdMY3FFUmFjRTYtclNwbHFoZU4xZHVLeEZieUFSM1hERzhYeUVOMllZd3Z4S1c2VWI3cGZ2aWsxTE9ONHh4Z19iSmloSWdISHREbXU2TVV2MUlrZzhDU1dyTzRsdTMtOXd5dzdVcTFHODUyVkw0aFl2ZDJsZWl1ZVU3YzJraUVvMGJsSEtIazd0NE9WclJqWlJ2TDNoRDBDOXRiSGc1US1NT1o1T0l5V9IBxAFBVV95cUxQRzMzbVdyTExPOERnMmZ0bXBNeXFNUkpva0J6RWE3Z2VNRkRObXlGYm5kc0lCWEtOeERSRlNWVFpzWm5nYmp3UlBtRWxqMHpxNXM4RVdjRnA1ZGJySDJrbjhQc2d6Q2ZoMmdkZGtRVmlUMUdqQVM3c0tGUHlYUTdFWE1jVTNlRmhaaXdYZzdTZ3NubHhVeFJvM2ZsN241QXMtWi0yXzhRbUpFMk9JSVJJZnpxdmI1bXBQUmJ0RGhxaFQzQXl4?oc=5",
       "pubDate": "Thu, 17 Dec 2026 23:12:49 GMT",
@@ -633,28 +678,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Gaining access to the heart of Wisconsin’s measles outbreak - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3Z1eUZSM0EwUHpFR2NhaVJXTzhldGdsQjVVQ0lCVTBIZjJHcl9oOWxTcFNfTGhXQXFIVGNPdHBfcTNfVVVrbHB3azB6cl9oRzhJWVlQTjQtRTloWFhuRk5XRFFBSzl0LWNEcTdHcFdrX3NoY1MwM20yQW5YQkN5M3E1eFRDNnk2NFMweHdyMV83UFhjdW1kdUNwdGg?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 23:00:00 GMT",
-      "description": "Gaining access to the heart of Wisconsin’s measles outbreak NBC News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURDc3pUNEZDbU9MdVZrQmlPMVdUSUx2QTlJTTFwM3dSZlhxNXg5VWE4b3lkSDRJLS1LLXpxV0Flcm1NQ1dkYWwzblBjZGlTbnRaNFNFaEdxLTJ4UDNWWlZiZkJQNWt2c0JfQjE0TjZmdW1RZ0o2RlNNQzR5WDIwbEw1c01NY29QV0ZFaFUwS1VoRF8zVHhJb3lvdw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 21:11:00 GMT",
-      "description": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides The Guardian",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "The Measles Predicament More Parents Are Facing - The Atlantic",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXFLaEpObC1wTE5mR0hWNFFSWF9PU0JyNFE0YVptOW9YVjFMV1h3VE1MazRxaGk5b1ViM3lyQzllMDFKUllqSlJsblZSd0I0NzdSMzdmR3QxdU0zak1MVXc5QjVvSmdKQ0RvdEdFNU96SDBGeFNSM0h2Q19XV0JRWmhlWW42bmpJbjFWa1dOR3Q1dw?oc=5",
       "pubDate": "Thu, 17 Dec 2026 19:08:51 GMT",
       "description": "The Measles Predicament More Parents Are Facing The Atlantic",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Ohio resolution could roll back rule preventing unvaccinated kids from attending school amid outbreaks - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA5TGMxNmhZMk16ZDRYYVJnNG1aN2xkTjZvOHdhWjQ5Wk5rcldHbEtfZWgwbEhrT2xObkt0Z3BnU05fay1KNTJjSVlsNjRZb1Z4VUI2RVFfQWwxR1ktcEhBeVNaMVR3MzZFS2h0aWZucEswY2x4bmN6MTVHX1llc3Y1OXVlVFhGazBfSXZpQ0xvT1BQREhwTlVERGVIS2pMR095R3h2SnPSAa4BQVVfeXFMUE44SHJlcmZTaFZ1WUlrXzhWV01sZUtpTGpHNXEwM1FUNFpGdHZwU0FhQlVaMEZ2UzNid18zbW1TdkZaUUNKTmVUTTJ6dDZKdVNaVlg5c3FFTWFpbTlIV2hGWXJqSkY2bjB1aWMybkpuX0pjLU5YZHRHMU11WmZBZk5DWHlLSnpMaTFQNHRLMXRVOExpSGRQaW5nSnVIdnpmTC1zb2p3bm1JS1k4RjhB?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 18:45:18 GMT",
+      "description": "Ohio resolution could roll back rule preventing unvaccinated kids from attending school amid outbreaks ABC News - Breaking News, Latest News and Videos",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -691,15 +727,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTJVRGFLbUQ5UWs3aEFmUk1KSmtNQTcwWThoVlpieEFua1V2X3k5YlBuaUloV285YTNIMFMyQXR6YjNQazB0eHl3aUNpZ21za0hrRUVFcF9YOE5UamlnQWJyb3NZQWJETmpSQmtpM093UHNGcEM5cVoyREZtcnlkTg?oc=5",
       "pubDate": "Thu, 17 Dec 2026 16:44:00 GMT",
       "description": "Pennsylvania records two more measles deaths as outbreak worsens The Guardian",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "As measles cases rise, Westerville lab sees increased demand for antibody testing - WSYX",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQOWpoREh4bUxmMGRnSVo1aUF5SGQ2eDFhMkd1MG02M3JDdncwaW9IU3M1dGN1RDEtU0w0UWJhNmpnSXNmU3FKSEE3ZlU4Tmd2TnloMXl1OTljVmJtUkRmZkJVZ1J0Vl8wRzZhYUMzTnVSYlA2bHQyUk1DX3VSa1dXRG5QZm53ZTBJUWRFUzFmaFlKb0NrZmFkYVBCVElYQnJzaUFCTWhGcm1UbDVoWUR2bWdyOUJDWHJ2T20wVllJNHRoNWIxbG44QUdndXZZWG5oTllFX21kUmtPS3U2bGVkcHRnWlFISk14MnlEb1BMUkF6QlY1cnlxY1JFRUlKbjhqa2YxaEUwbzJmVm5kdGFJbTF2XzBDekF2N0MtNUZINTJxTFF6V0E?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:39:03 GMT",
-      "description": "As measles cases rise, Westerville lab sees increased demand for antibody testing WSYX",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -763,6 +790,15 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFRadVRPNngzQVhaTnd1MVBfWEpSTlZZUzBiS2FYQUdlNWtMVTNIVVdDVTZoQkc4X1ZhQlNteFVuT2FGX1VISTNFNzJFX1lHeUZUbzktVktyeFBQblJTVU85TEswS0l1VUZ5TUliUDduQWNJRkoySFBNTzVHazFJandHRVZMSHRMVk5HMDczTGJJZzdrT2k2eEJPV3hSTWlVWHdXZGFVZ1ZVRjZ5NnExYVhkaGdaV01USXZaMXJ3?oc=5",
       "pubDate": "Wed, 16 Dec 2026 15:12:10 GMT",
       "description": "Federal Policy Moves Risk Furthering Measles Outbreak and Harming Children’s Health Georgetown University",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "CDC’s early-stage plan to re-eliminate measles - Politico",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0RFYkdJTkNKc0FFaXV4Zk8wTDFoampfbjFHQ1NCamdIMVN2VzlvSTVRLTk1aGxEQ0d3X00zMG1mblNsQVU3bk55R29NQVY2UkpUU0paMmtnSnhVMGlHX0tGWjR6RnVPMjlnSkJ6WG96bzNLUGpFTG4zRk1qSE5fN0ZMcTJvVjJlZW1ONkdpWWJwSWpnNzVoWld3bWpJemJWQy1UVDFvanUtYXJ5NVEwT1A0Wnh4dDdB?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
+      "description": "CDC’s early-stage plan to re-eliminate measles Politico",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
