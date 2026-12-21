@@ -1,12 +1,75 @@
 {
-  "updatedAt": "2026-12-21T22:13:55.252Z",
-  "itemCount": 86,
+  "updatedAt": "2026-12-21T23:13:14.670Z",
+  "itemCount": 89,
   "items": [
     {
-      "title": "Letter to the Editor: A mother’s experience with a measles outbreak - St. Albans Messenger",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaTNFSGgyZ254UkdRVklQc1FNUnE1eWc3c1F2QWVEWU9yWHhFZFRSUjhmbU5yaUFaQlN1TGxaRmx6U2hGR1pVcll4b2RCMXB5SkpuSGYzbmtYNjZYeU56ZkNCNk9PNTlrbGlMMDhZYmdlYUtPTVR0NnFKNk9ydVF1M1ZzUmVsWDVmemNuZklna3g5NlJaQjdaQUZrNWt1VVBiTGFOZHBXbEdPeVF5U1E?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 22:00:00 GMT",
-      "description": "Letter to the Editor: A mother’s experience with a measles outbreak St. Albans Messenger",
+      "title": "Utah’s measles outbreak is officially over, but the nationwide spread continues - Utah Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzc3TjhRWUJ0RnBYM0U3aXhXaVJrTFh3ZEZRR3hYUHJxRjhNUzVKNFVlOGoxRUFVS21ucGVJSmdPVjcyWUJNZ1dCdW9TYlluWG9wbmFxaFJaS0M5RXF0WnFLcmZxWDlUa29WWV81bHlQUk82aFZ2QU81cWlCUG5wRk1PNTNnTHZ4a2czNnlRbDRJMHlv?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "description": "Utah’s measles outbreak is officially over, but the nationwide spread continues Utah Public Radio",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "First measles case reported in Newaygo County - Big Rapids Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qdVUtaG1yVDdRVldGUm4wRXo5TTdCVl9kUzlITTBwVkIzVVpsZ1ZDX3NCY28tN1NWV3ZXY1ZmS0ZkQXBGTG1HcmhrTnhOSmY5TjFGUWd6dzVuSTVvYmJNeA?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:42:28 GMT",
+      "description": "First measles case reported in Newaygo County Big Rapids Daily News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Aspirus restricts visitors in birthing centers amid measles concerns - Point/Plover Metro Wire",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUZSMkpUWV9BcENNZlpOdlJLR2pDSWZYMmtJWXQtMU1CQjk2REZ6LVpvOHBqVVBicmh0UUVrRzZnM19STEstaU1jZUZlOHhQbUNDTml5UEp4aWxCbGlGQW5nU29COUlaQVdFdTdvdlF5T3RUcG1NS0QwcjdJM0FxbVZRY2dyeHhSOURHWC1UbEVXQVdyS0RjNQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:41:15 GMT",
+      "description": "Aspirus restricts visitors in birthing centers amid measles concerns Point/Plover Metro Wire",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles case in Newaygo County, making about 80 cases across Michigan - WZZM13.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0VrbFpqVzQ4d1pqWFNwZUh0eGdoanhMRU5IVnFKU0JhV0dzTDh3YWc4TzA0NHkwc2JZOGNDQjljellhYmlJMlVTNEZ5Q1BiNkhQYW4zeTVzc0Zic0JRS1NhaVFrZ3BmVUo1YWNOUklBTGYtX0FIZ04xLXN6NnVQaGhiQ0p5TGd5ZHcwdXpGWWdicXoycFRVSms4T1BEVDJjN1ZXRXk0YmQ1ZzVNVk11c2tJV0gyTHVGTjhMel8wVDNHaml6ZlZiOGZSbWdtQ1RDRmUzOWVjQmhLMjI2RlQ3Q21B?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:33:00 GMT",
+      "description": "Measles case in Newaygo County, making about 80 cases across Michigan WZZM13.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles potentially spread in Richmond store, school - Western Wayne News",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93SDlDaHgxN0E5al9DMHlDMkVobEUybmZ6RXZFRzJhSGNqVmhESEVnNWhIT3NVcHhFNDJKN19TbGNaZ2JyaFV5RWlkdFNyYW52aEh6UUtyLXVSU3ZJWGpLMzg4YzAyemRNSWtz?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:31:59 GMT",
+      "description": "Measles potentially spread in Richmond store, school Western Wayne News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Doctors issue new warning about measles outbreak during holiday season - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:18:00 GMT",
+      "description": "Doctors issue new warning about measles outbreak during holiday season CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin leads US in measles cases - Channel 3000",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczVjTmtSaS05eXAxMmpkSFVHaXlIT0pGakhsQjY0eENOX3VLN3pnN0pZclBTX1NOa3h4OWtqSEVtNE8tbWRCYnBILXE2MkZDMzByZU9ETUZpTzdaRWZMaUJCMWg0aEp5NTdScDZFcFVCZ2JCUEFUSGVxemhmSXY2Z05aWm1KWGpCU0I1NFZHaHh6NVlEb1FrVHFiREptTVRSUTNoUUh1dFJmTmFmN0tSRW4yb0RVaVAt?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:11:00 GMT",
+      "description": "Wisconsin leads US in measles cases Channel 3000",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "PA adds 23 cases in latest measles update - Reading Eagle",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM21GamhRbHZmUXh1bjNyR1ZDYVdzSzVyMThZQzcxdDg3U3dVaWF1amdacjRHTy1kMUtiaXJkdWxZRU16MFZOM3JRX2tpUldjTVJyUWJQaFE0UUdmMEwyYkR5N0pMNDFCSlNmS3RRdUE0Q3pFQUt2Mm5ZcWhSZUI0aGx4SFZvU0RwVEE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 22:00:18 GMT",
+      "description": "PA adds 23 cases in latest measles update Reading Eagle",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -201,28 +264,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Wisconsin has 2,725 measles cases, the most in the U.S.; Minnesota has 330, a 4-decade high - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGExVWNTbXZfbEpSWWVzLTllWUVSOWJYal8tUWl6OXg3dkgxcU9YZks2VXcxcWsyVzhSVFl5X0d5aWhhVjBldDVzZFhGM3NldUZlS19qV2J0RnVWa2NTZXd2MnZyNUJ0ellKT2V1Tm1YOWVxaXNUZXAyMGRlR3g5RHNzSXJMaDd2S1dFdDhmR0gzOEgwcGhMdmFUUEVLWHc5RnlGUFE4VUJpdnNIOGtzNTZMeGZrS2NLNHZkRG84QmJIR0o5UFE?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 18:25:00 GMT",
-      "description": "Wisconsin has 2,725 measles cases, the most in the U.S.; Minnesota has 330, a 4-decade high CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Watch America’s Measles Outbreak Was Preventable - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSk1kbUl5SlVUSlFJR3FfdGc4Vm5SOFl6RVJiWUotQVpJNzJyb1Npa0wyNDJwOWRvU2VqVVIxNHpQQndXNy1Db3pjZGhxbnRsT1paZXk0SzlfWEQ2MFA1RU5oc19ROXZkLUdUXzlkWjcyN3ZnLTY3Q2lnY1RFaWJ2VDdiLVpBVTRtTExxZEhUQ2NGcEdLZVhuRWRRdjktZHpOZGc?oc=5",
       "pubDate": "Mon, 21 Dec 2026 18:22:09 GMT",
       "description": "Watch America’s Measles Outbreak Was Preventable Bloomberg.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin has highest measles activity in the US; Barron County reporting 38 cases - apg-wi.com",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZWU4T2Z4UkhHeWQxS1dFYWZpemdjcXNfUG43bF9xc0l6cmxFcXhOYlVJNkk2SkFiekJnd1BZRXVhRjZPOGNlWURReU1oZjFzdW9yVWpyZVdXb2NTZGpOMVVNZWRXYmhsWS0tWEY3RVJqTm1sZkpNWDR2WW45RnV5MS1CQzFZa2d1QzBGT2VXTDdIekVidnlQX3R4dzctMzRUcC1aYzY5U2dzOHltWUkyWGFUTTd5UUJmMWFXVzNQUXdDWEh0U1ZFdm5KMTVZUUtwVE1IWVp3cDg1NmpqSXhSWG1kVjB1LU1sdU5udGtrbDIxQ0V0X1BiYlA1cTZPa19YSy1pV1NHZTVabDRY?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:51:00 GMT",
-      "description": "Wisconsin has highest measles activity in the US; Barron County reporting 38 cases apg-wi.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -264,6 +309,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "US road back to eliminating measles expected to take years - Chemical & Engineering News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHpfcTMwaE5pMzZ2NVVLM19YRldHNFNodlBRS2s1cy13Q0xoLXRSZ2JvSXFJbURNdEpSNnl3LWZ3QU1PbjZ2VEpHblNqWGphVVNTTl9idmtpSU1mald2Uk5GbjZUcXVBaDVmaTE4VkVoWXhxMng4RXZIc1c4RjRFWW5aWS1MNm1yV1RFUUt3SmE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:27:20 GMT",
+      "description": "US road back to eliminating measles expected to take years Chemical & Engineering News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Ossoff pushes for CDC to rebuild staffing as measles cases rise - WRDW",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZllWbjNITGlHWUxob0tGTjRYNEZtRURlbXE4YzRwRkdsRDhWbjVnWFJvRzdzQ2IxYVgzOUlYZW10bVBXNTBXYjM3M2VhZzJqQmhNb2VSa2h3bTlubTQ5MENQNy0xaktDZXhRWWNvZGlBOVE0aGRfZmF2eWt6QkhuUzl1allfaTVwZVR0VkZjQdIBowFBVV95cUxOS2NpaXFLY1lxMHdfNkZ2YTBsbzNsd2taakdMX3hYUlhqMGxRTVJISmVaZ2xYM2M5RENQaHdISW5PaFo1bHFkTXF6bE9acGRxRXNpbkcxcm1nYV82eE5FSVJuekZSSVc3OVp6cDRPRGxXcXlFRThybzN1WU5saXVJM1FTNzFRTzItNVdyMlFnMjlxZy1POFU2alV0SFBRTFNRNXdv?oc=5",
       "pubDate": "Mon, 21 Dec 2026 16:27:00 GMT",
@@ -273,28 +327,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "US road back to eliminating measles expected to take years - Chemical & Engineering News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHpfcTMwaE5pMzZ2NVVLM19YRldHNFNodlBRS2s1cy13Q0xoLXRSZ2JvSXFJbURNdEpSNnl3LWZ3QU1PbjZ2VEpHblNqWGphVVNTTl9idmtpSU1mald2Uk5GbjZUcXVBaDVmaTE4VkVoWXhxMng4RXZIc1c4RjRFWW5aWS1MNm1yV1RFUUt3SmE?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:20:56 GMT",
-      "description": "US road back to eliminating measles expected to take years Chemical & Engineering News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Antrim County reports first measles case as Michigan total reaches 79 - WPBN",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQem1tdjRPNWNycXNfcXhVdWktdU1uX3dGWnVzRkNXUDc0RHFwS1pubm52RHVEZ2pZQXFseEQ2M0JTUTkybzFLenVhTnBnYllnenNTWTl2WDFRTjM1d3FxVFdPZkZEeUJ3UTAzSFZWcEw3cXJIMzFSNEZ2M1VjXzZyUTNqXzN2SHc0eDNsRjl5SmdyVGVoQVpoTjNBZ1d4dkpRRjdIVjJfdw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:18:43 GMT",
+      "pubDate": "Mon, 21 Dec 2026 16:23:18 GMT",
       "description": "Antrim County reports first measles case as Michigan total reaches 79 WPBN",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Michigan measles cases surge to multi-decade high amid southwest outbreaks - WTVB",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFo5RFQ5NHVtUHBpbEhtWFNaZnVKcVhtQmY2VVlmZmU4cUJwUUpVMDBSN0lNRmtWNXItMzNtLXdUVEw1dkppLTFhbVpDQ1o2YkFGc2c4alpxZ2o4N212Mk1JWEdMdzZzMWFhM1ZnOGw2cDI0NmZUcnAwU3ZHVEtLR3NQdUNybDVjU1VGNnQ4V0JSUXNiN0FwSG0zUG9KZjJIbVVzakdKNjA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 15:56:28 GMT",
-      "description": "Michigan measles cases surge to multi-decade high amid southwest outbreaks WTVB",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -399,10 +435,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "With the measles back, a listener asks: Am I still immune? - www.kera.org",
+      "title": "With the measles back, a listener asks: Am I still immune? - KERA News Breakthroughs",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQVNvWUpxQ2lHczNSUUZmVVVRRUhiWlBfb3g5WmNGSXJaeWJXalhGLWdidk5TNjZNMHc4aEsybWZLdUxGZXpGa29uVGtqQ0wzbi0wM1U4QjM4MURIXzVUTGZLRzBkeXgycXkyT1JhdnpSZUtabGFwcHZNRFNMZ1NsQ2M5WndDZHVNeFVsQkJNY08zbkV3c000VnM3U0lCTzNyMmFieEZnbC1ENGprdXNKU1ZNTk12akcxdHVHUmIwekRpYlk?oc=5",
       "pubDate": "Mon, 21 Dec 2026 11:45:41 GMT",
-      "description": "With the measles back, a listener asks: Am I still immune? www.kera.org",
+      "description": "With the measles back, a listener asks: Am I still immune? KERA News Breakthroughs",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -428,7 +464,7 @@
     {
       "title": "Some adults may need more measles protection as the virus spreads - Axios",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYVU1aSGp1NFkzb0FtYjRaekduTDl4VUhLT0g5eURIYjhHYmM1Smo2aFVFRDNCZWYyQVVuQVpyZG5SWVB3bHZxLWdrclV3LXdlOFJLYTJDUFVkWkFlSllDQmw5ancwbXZZUzdaVnVVbl9UMUdHLUE?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 10:07:01 GMT",
+      "pubDate": "Mon, 21 Dec 2026 10:08:01 GMT",
       "description": "Some adults may need more measles protection as the virus spreads Axios",
       "source": "news.google.com",
       "sourceType": "news",
@@ -543,10 +579,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Measles case in King County infant, possible exposures in Madrona and SoDo neighborhoods of Seattle - Public Health Insider",
+      "title": "Measles case in King County infant, possible exposures in Madrona and SoDo neighborhoods of Seattle - public health insider",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzY4b1BnTVkxbHFrX1VyRkFLeDRubWJBbkFNbURremQxdF9ZWWxMUGRuaE9Pc1kwNFV4Qk9ZUURCRE5rYlB0SU1LbGFwVUluc0VCclFxMmZFZmo4RHNnLUV1Q2IxWWFFaDZMdVlIWXM2ZFVYWFcwTGk1VWtOaWxDTWIxNFE2WXVOV2lvaUF0NFhwNGJEV1NPdHE4bVdlSTAzT01QLUxZRG1IZGN6UUpvR1JBZ284Z1JkUTIxamVKWXBLb1JlRVh0bkNudWw3QjVCRVRCcG9uVkFCd9IB3wFBVV95cUxObDJpVExqcjFGM09vNWlUWDYyZmZNd0NaR3hzbVlSOEc2M2ZCVHRyMUdYQkVndVBzZE9xN05wUzdXWldaVktCZGNYNldHa1pUZ0JuVUhabkZoU0lYTTJ2WEhqTy1UYWFKdjRtOWJFM3B3Y19zSEZoU1Q3bVNUR1ZUdmQ2Q1RmcndVbVBNai1XQS1pREIxckVMaXBRdl9vS25Vd3Qtb1ZkSFNPMFpKNGIyWVhreVNsYnBxcnk2OHRRcVdJZWVPWDZjczh6enh3cDlWWS1vSEtiWHcxdVNOb3A4?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:48:47 GMT",
-      "description": "Measles case in King County infant, possible exposures in Madrona and SoDo neighborhoods of Seattle Public Health Insider",
+      "description": "Measles case in King County infant, possible exposures in Madrona and SoDo neighborhoods of Seattle public health insider",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -610,15 +646,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1BCN0FYc092YUVfLTJuQW5vU29aSVU4ZVhYMThYUXo1QTlqZ21tUDFVcE8xQjVBLXk4V0ZUOWs4cmhtXzVWckxwX3I5TzVDcEtNenA5NXNlN0hvWWk1UDhUbGpSZ3plU2FYZWl0SEFrYjdwRmdManNucGZJenQ5U1hJMEpfSEQxN1NpLXpqX1EwbGNCSkE?oc=5",
       "pubDate": "Fri, 18 Dec 2026 19:11:00 GMT",
       "description": "Climbing measles cases cause concern for Minnesota doctors, schools CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "2 more people die from measles in Indiana, including infant - WLKY",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdG9yLWt2RHJ1dTlDbk1VbWFwUGl5bllkVld1VGJHTVBITnRreU9iZkFtcVloeXdqUHpHZkFwQTdKMWZZbmp0RkxFOHRZcl8tTEpEem1GajExTDBKWTB6TTNNcnZvSDJyRk9zTkRiWEU2bC0zenlLX2g5WE5qTElxVEVRZmNncExmUUthaHRn?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 17:50:00 GMT",
-      "description": "2 more people die from measles in Indiana, including infant WLKY",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
