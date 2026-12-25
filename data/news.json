@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T12:19:00.449Z",
-  "itemCount": 84,
+  "updatedAt": "2026-12-25T13:14:04.991Z",
+  "itemCount": 86,
   "items": [
     {
       "title": "Opinion | The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks - The New York Times",
@@ -16,6 +16,15 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMWRfcnNPLW5BQll3NG5WWUIzRkhqSDRqYmhfclRWSjIxZEEzTExqQlpvN2RCOF9qM2NuZnB1TVg2WGx0cG9tTzR2WkFKQnZLUnVsWEdTWjRQTjZLMzFSWGk5UVpyU3dDeDItYVVKbnlBcDRkYXc3Y3NqejB1S0JHdUgwel84Tm85VnBIVUZCb2cyQkZKV2s0YmJhS2JtWDZhSVJfSUJLTVlXYjlOS1lHR3JR?oc=5",
       "pubDate": "Fri, 25 Dec 2026 10:01:46 GMT",
       "description": "As 2026 nears its end, still no measles cases in most local counties Scranton Times-Tribune",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYndHZFNJbDY0V01BUXdXVHZST2YySlZON0VONzR4Y0E2cnNpd3JpdlRjeXJ1a0ZoMWVnR1ZwTGxrRWVPQWNpSVBYd1FBYnRjdmJnZF9QLVE5NWNZUTVRYkVHNW11LTI1RVBDdUFRVTZWVDFaYkJTNzByeDZmQzdRRE1aczlnT3psWWVJZEUteXlHREVoc3R4WjlmWQ?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 09:13:20 GMT",
+      "description": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants Yahoo",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -336,15 +345,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "MI Measles Cases Hit 35-Year High, As Health Officials Confirm Another Outbreak - Patch",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNDM4Y2lRY1E4SlpXU1ROMXdKNGpiVmZNeTR5N2pmMkZuTG1lWkM0cmZ4c21ZZkYxUVc3VkFlZEFIN29oOXhURjBRa1l2VXlfSG5VQUhzLXFxNExUbWdQUjhJUVVabEUyR2pMV0otRWpGN3hQVEFMQ2NFbHNhWXBlNmNxS1dtTjFCUTBhQTdobTk1S3FHTVJsb2hMM2VXdHlJWncwMUxvYVByY3dFR0dPOG530gHHAUFVX3lxTE9vS3E3d01JSDVoV2txZmt5QXlReDJYSTFRdXhkbGJFbnhmOFNRYXhaS3FsMkl3ZWM4cFVDTF9BUWM5dDVZTU5FRDJyX0pJUVdmb3dDQmYxclRXazFsRnYydENYUzhTNVRtdU4wZ292T0Y2VVZUb3JnbjQ5YzZXVjVDZ0l4VWlMWFpKcWhqZzlIMmhVakdsQzhhS2hRMHVQVEtfV2lKazJqVmNod0MxNUlWOWMwcGFDaEZiUTlnSEZ4SlFuZV91SVE?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:09:44 GMT",
-      "description": "MI Measles Cases Hit 35-Year High, As Health Officials Confirm Another Outbreak Patch",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "New measles outbreak brings Michigan cases to 50 in just 2 weeks - CBS News",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FMnF3MWVUQkQ4dTdQN3VqZEU5RUdjXzgtOC1WSkd1aDR3YlFfMVFwcTdDT3p0b3F0TEplZXZPeG5yTlo1WEZxUzNJYmtxVTJwNURoZDhXM0VrNjNiblVYcWVvMTNHVTdiTWhvbllvQUdhYlV0OTA2NTRhN0Q?oc=5",
       "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT",
@@ -390,19 +390,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Potential measles exposure reported at Nemours Children’s Hospital in Delaware - FOX 29 Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFMzMnQyNDdLeDAwNnJFWDF6UGJ4WnFkUUhHR0J6LTYyRjJrdlZnaV9JM0tpUjJNOUgwdFBhcllmR05wRVhPekZvLUtyMzVGRUxreWdpWktKZlhEa280TkVhRGRybDlUNkI3MnZILXpJNVpWTzhzeHRkMFZSZGQ2SXJVM0liWTliTEhSU3dDc2hLZXptU213a3VRLTR4bzTSAaQBQVVfeXFMTmdSaXFhOThKT1ZSV0pyS2UyNW1xX1ZvVl9UbnctdDFrMTl6LW9lSHgzTmtObzFYaWlMZ1RCTUFYZ3VTazFXejlzODQ0VzMtVEdpVW5Icm9BcXMyRm5mWTdPV0U2S0tyOEVMRkxnTjd4T3hHWHZGVU9FTF9qc3EweUU2NWJHZEdHendhdF9yUGEyWlVUbHV4dFgzaUgxXzlpQUxMVkc?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 13:26:59 GMT",
-      "description": "Potential measles exposure reported at Nemours Children’s Hospital in Delaware FOX 29 Philadelphia",
+      "title": "Nemours reports possible measles exposure on Monday - Spotlight Delaware",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU9jbkpTVUZfRGlxc1B2aDdTWnFFNV9ZeUZqQWhxTmg5dlIweFk3aXAyWjZEeE4tMDRtcWtPVXM1MXExUWE1SXB3SnRnMmd1bU5ZZDZoMVo2bzR0enIxNkNHdE5aRDBaU1BoaFZUMEE0anFWdkhHU0J5ak8xbkhJUExyclphbHdiWW1nSWpQaHpaMnNiczl6Yw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 03:27:29 GMT",
+      "description": "Nemours reports possible measles exposure on Monday Spotlight Delaware",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Nemours reports possible measles exposure on Monday - Spotlight Delaware",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU9jbkpTVUZfRGlxc1B2aDdTWnFFNV9ZeUZqQWhxTmg5dlIweFk3aXAyWjZEeE4tMDRtcWtPVXM1MXExUWE1SXB3SnRnMmd1bU5ZZDZoMVo2bzR0enIxNkNHdE5aRDBaU1BoaFZUMEE0anFWdkhHU0J5ak8xbkhJUExyclphbHdiWW1nSWpQaHpaMnNiczl6Yw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 03:27:29 GMT",
-      "description": "Nemours reports possible measles exposure on Monday Spotlight Delaware",
+      "title": "Possible measles exposure reported at Del. Nemours Children's Hospital - NBC10 Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTZWRllNaElGZ1FGblVYLTg0RlRwQS1ZazFTbW1zeG1ScTNGY25hUzM5MXpMVno4RV9WdXlkTG5FZjYxb3MzWnJlVmoyN2hVOVZPaml1b0ZPV0E0Nk8yV1c5MWVQcGctaTJQQ3htLXRtYjdna0lLVHZUUWxTY21kLVFRTThnYWc4WmtLYTB0VENNYUNxZ2NpamZnb2VXRFdBOTJ2akt0LXpjcEVEQ1ZhY0wzN2ZkMndFOGhoedIBxAFBVV95cUxNVDVLaVZNLVF5bng5Rlh3aThUOGFjOFhoWmw0clZkMkxxU3diZEM5VUJPbk1lT0RtZnYzVnhnc1pZOXh5RnpwYzZBaHpXYS1VMU5uRFZYazhVWXpIa3IzZjJyQXVSd2pTazIzQVpFX1Q2aFpyWFJ0bzBLcS1iM2Z5SmtxeDhBQm5abERTdVgxbkJMbUwtSEQ3S19iZC04UENJYW53NFhSSUxud0x6TWdSN0U2eW5VQjhweXRMNkMwT3J4eDFs?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 01:36:50 GMT",
+      "description": "Possible measles exposure reported at Del. Nemours Children's Hospital NBC10 Philadelphia",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -511,6 +511,15 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVhNcHFJdVdOV2E5OHdiZmNlRUhvRDVvQ1NyOFJvQmFwdzAzR2JQWmVHaDZMT2prT0RfQ2ttSnY5MXVOQ0xNWDNOMGs2TnpLcFMtWFE1WldVVnpEVjBYMzZiLXdkMWd1dUNpLXptd0ktRWVZYWpHNGJBWDhJdG1fZTU4YkJPNFNaeVd3Ym5FQ2ctcFJSMjJSQ0RyLTdUWTN4RUpCTGtqOWR6dGl3VXpKYUhVaUxPbnk3Q1IwMy1LdzY?oc=5",
       "pubDate": "Wed, 23 Dec 2026 19:59:26 GMT",
       "description": "VDH investigating possible measles exposure at VCU Medical Center in Richmond WTVR.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "VDH confirms measles exposure at VCU Medical Center in Richmond - WWBT",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVJMY2g1SEFOb0NQUlB0SnZXTS1ZdDZhNVVrV041UlAtSDVyR3RWUTdzSGRTQnpZVFh5dno3QVZtTVBPejJvODNDam44cmFXVFY4MnBIaTZTNmR1M3daeV9EU29VT3pUVUNxNGx4T0VSaFFVbE01V1lESms3ZWhLSVRCaWRJZ0hucjlTY24wWV9Nd201TURqUTZ30gGuAUFVX3lxTE5YcFNrbEZ0Y0owNWtUWklnaUZXdl9tYmptX2FEU25LRXR1WFZLVGRkeVgyYzQxX2puQzY4MWY4T0pFRVNuTU5yVnY3dWhhZFBPUGVuRjF6NTcxWVY0cWNQcGdHWlpUS29PTS0tNmdydGJiT2szcGRRTkNJODdnVUhtRV9jTUZ4QVBxaUo4RTJpLTlsT3puVVFlQzVhcjNkSHR0Y0Q2OXhIM3VaTC1Vdw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:52:00 GMT",
+      "description": "VDH confirms measles exposure at VCU Medical Center in Richmond WWBT",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -633,6 +642,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "CDC announces plan to regain U.S. measles elimination status - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UWDhQSnR1MWpmdTNvWlRrTTBsODVVMDQwbkt6SGI5NC1nMzRXZnAtcEZUeU4xNnJ5SUN6YjlGTThoMU5UR1BfY3E4NUNtZldQbkxwUlc1cEhDS3ZqRm52NEk0OHJ6RjJfdHpNSGJVUHVxZU0?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 18:32:00 GMT",
+      "description": "CDC announces plan to regain U.S. measles elimination status CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Iowa reports new potential measles exposure locations - KCRG",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEJCSzZEWkwzcm5fc1IxanI2aGEwN2xmLWpYQ1hyNkZPMllUSXFMYk10QjZlOVNkd3BrVHlVeG5CRTA5dDZIbEZ1WnBZUDFVU3RncFV1dnFLbkd6MkFORG5EOHhRck93VkFMTXZLdmVkVVlBYzJVMkRjc3BYaDF0M2dRbjRPdmk5bkZ5QUJ3b9IBowFBVV95cUxNRnVrdkZEa3hsMEdjOE5nZ0lXVGZ2VzNLLTdvLTl4N2ktSlJoNnliUkFHaHV4RE9WUlN4Vk1hYXk4aXdqN05UeEZETWVQM0hZS2lEbzViOFVlc1lycWxiVEk0c1JpYWFTTnBZMU1lZE5ZQ0s0dVRVQVBkWmtpYXVabGVqSmlHcm9KNWtVZXZSRTF5dFoxNkxPZ1hoLVYzZmQyREl3?oc=5",
       "pubDate": "Tue, 22 Dec 2026 18:27:00 GMT",
@@ -690,7 +708,7 @@
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 16:09:59 GMT",
-      "description": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times CDC announces plan to regain U.S. measles elimination status CBS News Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill",
+      "description": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times The U.S. lost measles elimination status. The CDC pitched a plan to get it back. Axios Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
