@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-25T23:13:00.830Z",
-  "itemCount": 85,
+  "updatedAt": "2026-12-26T02:17:52.754Z",
+  "itemCount": 83,
   "items": [
+    {
+      "title": "CDC outlines new plan to combat measles - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUdqcTQ1SVZhM3ZlSGR6U05pOTIyenZ6ZkdrUUVFZk4xMHdUZHJiNzhSXzlKNlRUNjM4b3ZUTVEtazZqREFBVmNWVHFMOVdZRjBCaHAyajluQjQ2UnpDc3otS0VsaGF1azJPWkxhcFdqai1PeFNlazVTX0dUby1Nb2VSVnZqRUx4?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 00:33:00 GMT",
+      "description": "CDC outlines new plan to combat measles Yahoo",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles cases on the rise in southern Indiana - WTHR",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUUwdW9LZldnSE53Y1FQSGxlTjdDam9kbEZLTDZlQ0Z4WjRUS0FMY1RHYUtEY1pCS2FOUkJhbFllZmd5U3oyUWhlM0tBbjE5bGtkSTFkWVRVUlBYTGtOck82bVdxdzU4YkZWYWVncDZtOWE4c1dlSTVMVl9HM21aRHNwSU1KT3owLVZidlJvUU9XZmRLdnlNVjA3dWdGd01EZnBWX2dadGNaOVU3T2U1TzNNY3B6ZnNCOEZUWndaazdtZw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 23:18:00 GMT",
+      "description": "Measles cases on the rise in southern Indiana WTHR",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Minnesota measles cases climb past 400 as outbreak continues - 5 EYEWITNESS NEWS",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkg4Mm8wSXAwUWlKV2lIYnI5cTRWMnJoa0RLSS10U0V4bTNOMEh5LWlHaVhKREZpRGNFTlEzcFIxZjdvZXUya2hVRzE0UzBRWnl6ZlFpYXhUeFQ3a0wxSnpnLS13NzR5LTQzbTZHeWFFMTFlU3pLbWZFbWRMMmRrYV9LNnVWc3RzZ3FkUVMyckJfMkYxZUxTWUJMVFN4QQ?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 17:45:45 GMT",
+      "pubDate": "Fri, 25 Dec 2026 16:44:20 GMT",
       "description": "Minnesota measles cases climb past 400 as outbreak continues 5 EYEWITNESS NEWS",
       "source": "news.google.com",
       "sourceType": "news",
@@ -34,6 +52,15 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODdzMkJacjFvbWxINVMtZ0o5YmVCVGFjcXBrX0t4aEFoMlpPZDU3UVV1OTdIRmt3NjFsZnRqTUd0WXhPbzR1bEU1MTlLanJxazR6MWh1RzZ3Q3g3azR0TVRHcnVzSEZiQlkwWF9QRnZWbE5PdWFISGZ5dkhDcVlJcU1ySkVHaURITmNFcmliNGNWWndsNkJkVEhqM2I?oc=5",
       "pubDate": "Fri, 25 Dec 2026 15:29:25 GMT",
       "description": "Maine has seen 6 measles cases this year Bangor Daily News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin reports 171 new measles cases since Friday, nearly 2,900 this year - WDIO News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVGthamVVY3d3X2JPekZ2OUJfX3NvaE96elAtbE5RQXVVeVV5Um5ub3ZZZG1kSFB3d0lFajRVLVFSOGViMDJsZzlKQUNBMTJhdkJ1NFdwVTJ1OHp4dlk2RVlQRTc2djFMa2FXYlZKUjd6SXR0ZlRkX0lGaFBkelRSdncyQloxbEFrWGwybkkzbDNCSTdxcDJvelp3OGVyMFJ0dWtWb2t5N04xQVJG?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 12:00:46 GMT",
+      "description": "Wisconsin reports 171 new measles cases since Friday, nearly 2,900 this year WDIO News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -75,24 +102,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Health officials confirm measles outbreak in Van Buren County - WJRT ABC12",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMURneVZneHhoMFd4M2ExUXUzdjdqUjZ4eDlqQWxhR0p5WndTZ2tWaHRHRG5oa3FVMk9yQUw1X3Q1RmF0ZU9ROVhDdnRDakxNVm9JUlJzOGJscW1HcnNlNHJ3RVZKRW5yaE50bk5FNDlHbmlqTFM4V1BpQk5EZDNVbzdhdzlydlJVb3k2TGluSmMyNUlvTVA5ak5IZ0t6SWlPbzdqMzlzajE3QkYyVzE2VlFGTlhOZnpWUUpMcXpqbFdEejVuTFFiZkJIN1lTWUJfOW1vNElCZEcyeTdENlE?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 03:23:00 GMT",
-      "description": "Health officials confirm measles outbreak in Van Buren County WJRT ABC12",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "King County, WA reports 4th measles case in a week, raising concerns of community spread - FOX 13 Seattle",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsUW1tUlBRYXNZRzFCY1BrYUNYQnpfWE1FbGhnSEZHTFJ6LWpqLUhOenlnX3BXN3hPU25HeUprZ3VKakgyYm53UURDd0pfUmZkS3Rmc2paYW5YS0tNaHd5c3RmRdIBaEFVX3lxTE5nQ0o4N1dyNEotSS1LeXlCbkc3cXFvdFdXb2JCdVFoTTV4ZVM5Q0dBV0ltOVdwNkpFSnZzOTNRREpXX0lETlNndzEyQks0UXlfMEhDRVBkZVFaWFFORGJFeHlldnZfblVK?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 03:13:37 GMT",
-      "description": "King County, WA reports 4th measles case in a week, raising concerns of community spread FOX 13 Seattle",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles exposure reported at buffet in Sturgis - WSBT",
       "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQU3M5WmFEQjZDOWw2MGtRc0FVSTVIWWxBaWhUdHZEWGVkMkt3Q2ViUkJ2VjFHLVJwWlBpSTk4dzhUaGFQR2pPSEwxaER3TjFEQ1VxazJMSXlBM28yaURvWTRKVGcydHBSTDhGVzZ5dEl6NTFOZ1VIX0V3NnAwUXZXUDllRzlMckw2RXRmdFFfR1BhUHc3RG5pQ3NvcHFHd0VRcEs4b1pWUVZhcDk1ZmZ6QktGRVpXUE9mWlBkU2hpLVN3OWNkZ0w1UTViT0IwTVUtU3FMSHBuVGZ5anprZDlwQjFXeUszMnNlLXBDMkdoNjBYTE1STzNaREFPZWpwTDFuZ1dVa25TVG1IaXc0aS1qU2tOMnFXZHpjbGZqNUN4LU9yaktqTmVDTmRLSnhfZklMcTZsWEtSTGY2R18wZ0E?oc=5",
       "pubDate": "Fri, 25 Dec 2026 02:54:59 GMT",
@@ -106,15 +115,6 @@
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5",
       "pubDate": "Fri, 25 Dec 2026 01:11:29 GMT",
       "description": "Fourth child diagnosed with measles in King County in one week KOMO",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Opinion: America lost its measles elimination status on Kennedy’s watch. It didn’t have to be this way - Chattanooga Times Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUnhwTVByUUJLUFlIenBlV1FmZjl1dlpVQlAyTU1BRXpjNVpRcE02bndNSk8yZ2FTS1RSQVprV1VjLXpuZHAxVFMtbnNDNGpBSnNGc1ZVNXVuZGppVW41Y0hSZlI1TU9EUTctSHVQSUN2eWJEdlBuQ3NQM0FBY1djTTduR1FMS2pNc1NKVjdLc1cydTY2WXRnbks1eENpdjBzVFJyU0haOWU5dFV3MVBrOVU0aDRBalhlcXIxc19YVnN1WC1Jc2E0ZnV5WTVNTDQ3UGZhWW94UFBXYVg2NENvWQ?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 01:00:00 GMT",
-      "description": "Opinion: America lost its measles elimination status on Kennedy’s watch. It didn’t have to be this way Chattanooga Times Free Press",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -192,19 +192,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Iowa health officials identify potential measles exposure in Bloomfield - KTVO",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS2lYWERNY3ZKc0doRkoyUklnYXNRdHRDZ3JHQ2NxZXNQMjRYWXp0MXBtX0ZMLTBYNGFzN004YTV5TTd4TG9xa2JZN25MQ0NyLWlGcmhBVTBXNVp5dXR1S2JUc08wQTV2c1hUQVhoek9rSDZfcWZ5VFBIVFV4ZzM1SC1BM3pzRjVkYl9vX0M2M2VqeVR4RWZmVy00ZmFCZV9ScWZXcEJDbGtjTEQ2TmdXNzR6X1lXLXdUUXpFMVMyUGFfbWhyeWZzN29rV1dfT0VCS0xLUm5tc2lZNGhRYTg1X1pRMTJ0TEJk?oc=5",
+      "title": "Minnesota's measles case count tops 400 - MPR News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXUzWjFldHJWT1dvSkFyNkswQzJIbUw5UTIyLTYydjNQTjltSkNsSDdLVFRqWldlZG4xVDBrSmhDSzVBc0pVNHppSFZwYjlyZk92VC04WjhjQkhXWlVOY1NQVmhJMF9IY1Z6b1JYRzNFOFRtTnBQNVRsTVBvdnVCSDZHU1lGUQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 18:56:00 GMT",
-      "description": "Iowa health officials identify potential measles exposure in Bloomfield KTVO",
+      "description": "Minnesota's measles case count tops 400 MPR News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Minnesota's measles case count tops 400 - MPR News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXUzWjFldHJWT1dvSkFyNkswQzJIbUw5UTIyLTYydjNQTjltSkNsSDdLVFRqWldlZG4xVDBrSmhDSzVBc0pVNHppSFZwYjlyZk92VC04WjhjQkhXWlVOY1NQVmhJMF9IY1Z6b1JYRzNFOFRtTnBQNVRsTVBvdnVCSDZHU1lGUQ?oc=5",
+      "title": "Iowa health officials identify potential measles exposure in Bloomfield - KTVO",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS2lYWERNY3ZKc0doRkoyUklnYXNRdHRDZ3JHQ2NxZXNQMjRYWXp0MXBtX0ZMLTBYNGFzN004YTV5TTd4TG9xa2JZN25MQ0NyLWlGcmhBVTBXNVp5dXR1S2JUc08wQTV2c1hUQVhoek9rSDZfcWZ5VFBIVFV4ZzM1SC1BM3pzRjVkYl9vX0M2M2VqeVR4RWZmVy00ZmFCZV9ScWZXcEJDbGtjTEQ2TmdXNzR6X1lXLXdUUXpFMVMyUGFfbWhyeWZzN29rV1dfT0VCS0xLUm5tc2lZNGhRYTg1X1pRMTJ0TEJk?oc=5",
       "pubDate": "Thu, 24 Dec 2026 18:56:00 GMT",
-      "description": "Minnesota's measles case count tops 400 MPR News",
+      "description": "Iowa health officials identify potential measles exposure in Bloomfield KTVO",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -273,15 +273,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "description": "Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Nemours reports possible measles exposure on Monday - Spotlight Delaware",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU9jbkpTVUZfRGlxc1B2aDdTWnFFNV9ZeUZqQWhxTmg5dlIweFk3aXAyWjZEeE4tMDRtcWtPVXM1MXExUWE1SXB3SnRnMmd1bU5ZZDZoMVo2bzR0enIxNkNHdE5aRDBaU1BoaFZUMEE0anFWdkhHU0J5ak8xbkhJUExyclphbHdiWW1nSWpQaHpaMnNiczl6Yw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 03:27:29 GMT",
@@ -340,15 +331,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN0o0V2NxSFJrSEJfTmNGT0Q4X2VFREdTdUx2NnRSM0c2blhsamlaOUd6a2RaVm9OWFdsWUo4eDR2T3IwY3k3bWJTQlpXaW84YXdHZEc2V1hoRk1xTlEtZmducmNZQ3d5TXByQkozTWx1MW1jYzZGaVNfTkthVWhhN2ttZjZlNTRlV1p1UEo1UzNPcVBkMXBxOVNRU1JubF9LczFPVDNjakdzM203NHdhMGc3VGktRG9nN0cwUVVFOTBYS01nYmNFTzQ5ZXEycTA?oc=5",
       "pubDate": "Thu, 24 Dec 2026 01:04:17 GMT",
       "description": "U.S. measles cases hit 35-year high as Metro Health launches vaccination push in San Antonio KSAT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Cape Cod Health Experts Warn of Measles Risk - The Provincetown Independent",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTFkeTRsb3NOS0lDZWV2c0hEY05fRWdmYWExa1JadVlpSXlaZGxmT1RpZnU5LXFabnVKNU9vdF9wWDBMYlhqYUVGVDRDWVFadVhxQXBicXdSLXlPb3BaMXBqc0taSU5JSGpPbW1NdVlhbVpxZ0ZITW1kZGxyek9wVTk4VkdSUFVuUnM4dy1uYVUzYld5MW1ReGotNE5wbHpGZUg4?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:00:33 GMT",
-      "description": "Cape Cod Health Experts Warn of Measles Risk The Provincetown Independent",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -426,6 +408,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Two measles cases reported in Big Horn County. Weston County outbreak grows to 50 - Wyoming Public Media",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRHJkaXU2YU9BSU55TGxFUDZ0RGZyVEVCODd3bFJUVUdycVZyZE1YMHZyQnROS0JYelNteGIyRkJwUm9wZmRBdFh4eWV0LWowYVR1Q1ctVWVDM1JXdGFGNDkwd3UzMjVWaFY5NG1HZjlYeFg4QU95cXBDcWE3Q0xhcnRfS1hndHltWUFrTE5wa2VmMU5JSWFGeUo4N0JrR2szYy1RSzFwTkVPUmdxVndMaVpUa2dCcEhPV1E0QWNoVE0wTUNKbFRleUFOcFZKZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 21:21:00 GMT",
+      "description": "Two measles cases reported in Big Horn County. Weston County outbreak grows to 50 Wyoming Public Media",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles exposure confirmed in Kalamazoo - MLive.com",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdldnLUlxRW1FT21jaV9KZXh4Z1ZKUUx5RjExdnVRUkszSHRGMmZUbmpKOHJWci1LQ0VITDJPVEpVcDJKOVkzRHpCanZydENVMjZrV1ZwWlF2M19hZGRQRmpIM3BzYkFuaWlTbnp1TmtxT0pwM2dZamZqWmgtU21MTzNrUldYbFRNX1lZQnl2bFZCSWM?oc=5",
       "pubDate": "Wed, 23 Dec 2026 20:52:00 GMT",
@@ -439,15 +430,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUNfZ0Z2YkNDYk5VMi1CZVgtbVB4OVBpMWxCOGlDdUpxWW5Ud0hfWHEyc3VMVWtoNVJvbTdXQUkyS1hoSFJNNG1jdEgxY3pMbDB1cl9kUjV4Y2U0OFNPeGMxbFZDSDdVZ3VmbjNIVkJpa0hUek5zZDZIOUwwUW03NUtnMW82S3VaUlEtTWZRWUFtNUVtOU5yV2sxX0lkckVzQUlwMXBPOGlOdnFHdmpMTVRxSkl3UmJScW9uQ2paaU5xRUFfLVZBTGtXYmFxdF9UNnc?oc=5",
       "pubDate": "Wed, 23 Dec 2026 20:37:16 GMT",
       "description": "Van Buren County declares measles outbreak as cases continue to rise WWMT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Michigan declares measles outbreak in Van Buren County as confirmed cases rise to six - FOX 17 West Michigan News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcHd0T3NZb3k5VERkSHNMaGN6enU3TWFUQlN5WUgxUzlJSU9vOGNYVk42M0JqaUtCYkxHVUZOb1BiVWhLdjFOVWQxaE4wNWRaMk1acE5xYV95N2loWm12bkpwMFR6M0h0Zmw4Ukw2UXNVMk5tMXl5ekFQQjd1ajlkLWpjNkx0c25ibi1wQXllUzZUQkhIeEluUTRqZW12RGJ6TDBLT2RQUnA0TTJQY1pxLTF1ZlJJLVdtTTBJZ29qN0lsNnZja0FYeQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 20:32:23 GMT",
-      "description": "Michigan declares measles outbreak in Van Buren County as confirmed cases rise to six FOX 17 West Michigan News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -507,6 +489,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "VDH confirms measles exposure at VCU Medical Center in Richmond - WWBT",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVJMY2g1SEFOb0NQUlB0SnZXTS1ZdDZhNVVrV041UlAtSDVyR3RWUTdzSGRTQnpZVFh5dno3QVZtTVBPejJvODNDam44cmFXVFY4MnBIaTZTNmR1M3daeV9EU29VT3pUVUNxNGx4T0VSaFFVbE01V1lESms3ZWhLSVRCaWRJZ0hucjlTY24wWV9Nd201TURqUTZ30gGuAUFVX3lxTE5YcFNrbEZ0Y0owNWtUWklnaUZXdl9tYmptX2FEU25LRXR1WFZLVGRkeVgyYzQxX2puQzY4MWY4T0pFRVNuTU5yVnY3dWhhZFBPUGVuRjF6NTcxWVY0cWNQcGdHWlpUS29PTS0tNmdydGJiT2szcGRRTkNJODdnVUhtRV9jTUZ4QVBxaUo4RTJpLTlsT3puVVFlQzVhcjNkSHR0Y0Q2OXhIM3VaTC1Vdw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:52:00 GMT",
+      "description": "VDH confirms measles exposure at VCU Medical Center in Richmond WWBT",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles exposure site confirmed at hospital in Kalamazoo as officials urge vaccinations - WWMT",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXBUbDlsM2lSUXNRUnp2NjE5QUotX3V6dEhBR3ptMWIyNG10SDRGalJwOTdSRjM3NTBTTGR2OGNjeVNXbmt4ZGppRVZVWmxNMGVMcmpBbGJzWTBxSzhUZzRtOFBFS1ZrcW0yRGxqV2dNZ3NxX2RiNmxJbm9MU3g4VHR4WHQtMlVWVGl5dzdPV2hUUjl3bFNKWUFTT1F0a0R4cy1qeFlPdms2TnBRYVVXNUp3YTN4ODh0VEl5UTJGUFdFb1haU25JbUNWOXJOV3drOUJvaWpPUEJqa3VyekVGQTMtNV9UY3BHVV91bw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 19:46:33 GMT",
@@ -556,15 +547,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5",
       "pubDate": "Wed, 23 Dec 2026 10:37:39 GMT",
       "description": "Switzerland's Basel quarantines dozens after measles outbreak Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles in Michigan: Breaking down cases in 2026 as CDC outlines elimination plan - ClickOnDetroit | WDIV Local 4",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU19QVEF2dVc5Rng5Q3ZPd2pmRTZBSkQtTGxyNFdpRWl4dUlTRFdIVFpOSmp5X21ZTFpWNjA2bDRZdGtrcHJmOENmTGpuN1A4alE2RWVHbW5ybGZLUjdCT05pd3g4Q2EwTWpBcUxNcDNTelZjTlljQnMzWnlWcTFma01iTmJmX3c5OGs2QVdIZTdHVUZ5SjhqN05qY2RNY2FDNDc4QWdPVWRrOFkzU25QdHAzMkFFbTZYdDAtZjd2dFp6SWFTVk9IYWNJS05LUDA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:00:01 GMT",
-      "description": "Measles in Michigan: Breaking down cases in 2026 as CDC outlines elimination plan ClickOnDetroit | WDIV Local 4",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -717,7 +699,7 @@
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 16:09:59 GMT",
-      "description": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times",
+      "description": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill CDC outlines new plan to combat measles FOX 9 Minneapolis-St. Paul",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
