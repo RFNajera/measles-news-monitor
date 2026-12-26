@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-26T16:14:03.360Z",
-  "itemCount": 79,
+  "updatedAt": "2026-12-26T17:12:10.189Z",
+  "itemCount": 82,
   "items": [
+    {
+      "title": "Mexico measles update: More than 14,000 cases in 2026 - Outbreak News Today",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbkNwWG02Y1lIRW1FM0dKdjAyd1Z1M0JJQjZVbHNvbVVHWHFUZ18yYWc4N2V1a1VlY01hdFI4Y0VwMGZaRno2ZG1mUDhUWmp2d0g0NkhySTctc0hoeVVwOE44anl2WW5vbnpPb2tfUlctczRMdFhwWl8wYnVMRHhXbW1PMk4?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 16:58:41 GMT",
+      "description": "Mexico measles update: More than 14,000 cases in 2026 Outbreak News Today",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Medical Minute: MMR vaccine offers strong protection against measles - News On 6",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDN1RmwtajZiclJ1VS1QenBNdFNCRHRDVkQyazhnQ1B1dTdxOHAyc0pZSnc5QzRMUlJ2Sy13MTVBQldWV2pzYnVxUFEzc1JyRUpBWjVHSkd5SjF6S0J6ejAydzVudVhoMnZfa3hoXzN5bUZXT2U5NWsycnFoLWRpVVIwZVVBY3hCelA1b2tLZXM?oc=5",
@@ -79,15 +88,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUUwdW9LZldnSE53Y1FQSGxlTjdDam9kbEZLTDZlQ0Z4WjRUS0FMY1RHYUtEY1pCS2FOUkJhbFllZmd5U3oyUWhlM0tBbjE5bGtkSTFkWVRVUlBYTGtOck82bVdxdzU4YkZWYWVncDZtOWE4c1dlSTVMVl9HM21aRHNwSU1KT3owLVZidlJvUU9XZmRLdnlNVjA3dWdGd01EZnBWX2dadGNaOVU3T2U1TzNNY3B6ZnNCOEZUWndaazdtZw?oc=5",
       "pubDate": "Fri, 25 Dec 2026 23:18:00 GMT",
       "description": "Measles cases on the rise in southern Indiana WTHR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Minnesota measles cases climb past 400 as outbreak continues - 5 EYEWITNESS NEWS",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkg4Mm8wSXAwUWlKV2lIYnI5cTRWMnJoa0RLSS10U0V4bTNOMEh5LWlHaVhKREZpRGNFTlEzcFIxZjdvZXUya2hVRzE0UzBRWnl6ZlFpYXhUeFQ3a0wxSnpnLS13NzR5LTQzbTZHeWFFMTFlU3pLbWZFbWRMMmRrYV9LNnVWc3RzZ3FkUVMyckJfMkYxZUxTWUJMVFN4QQ?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:44:20 GMT",
-      "description": "Minnesota measles cases climb past 400 as outbreak continues 5 EYEWITNESS NEWS",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -192,10 +192,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Fourth measles case identified in King County child this week - Public Health Insider",
+      "title": "Fourth measles case identified in King County child this week - public health insider",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFJkeU9VRDY3M0tSVWZjQjMtSG8tV3ZPT3pBVFZLWWhtRWVnVzZLbkxCR21hY0hYSjIyS2dNR04wZXNFWmVBLXJFOTNWd01YMXpDM1ZzVXdrZ0x5cUlnellxYWVSTy1uQ3dpU1RCVVdSaFhjMmZKWjl2NlBzSk42QnhBR1dHazdrV1ZnbkszS0FrbDdmRzNQVW5NV2dMZVhfY3lBTmgwNGvSAa4BQVVfeXFMTjZUX2YycVhsS3k3ZDBid0xDRTQ4T0hPWTdfMmNWR1VpQXFFaVYtekU3X2xEcjkyMnozY0xFNzJ2aUE5aFVWdU41dFpZS080R29xOWh1WFZ3OWQxeDZ6QVlnOEctZDdRQVpUVlBxS1R4OU4zWTdidGdGa29pQTdVVHdkSDI4b01ZYXV4MVoyU3JIWGpMUHdMaldva2Zwd2FHc29TZnFOUHNhZXl6bEhB?oc=5",
       "pubDate": "Thu, 24 Dec 2026 20:34:53 GMT",
-      "description": "Fourth measles case identified in King County child this week Public Health Insider",
+      "description": "Fourth measles case identified in King County child this week public health insider",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -205,6 +205,15 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkZBSk45bW84NUQyTDRXME5zQ0hVYVlZZEdWblJRenRya0FaM1BHUUo2Z0NTblUtRF9kdDFXSDh5cm1wdHJBOWhfTnRobFd5M0hjVFozZkM1YXl4Wkhod3B0SnQtXzZJMlV1N09ZbWJTclJsN1VKV3VyMVg4VWViMmxWRlZmZHBTNDlfNUhGOURvRUV2MzBXSGt5MHBnNFJHdkt0TzJBcTFVa2Z1RVFaazJ1cE8xcmd4Y0E?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:19:36 GMT",
       "description": "Why new measles case has King County officials concerned The Seattle Times",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "New measles exposure location identified in southeast Iowa - WHO13.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFV5bGt6UTQxZGRFV1h2Y29qNW1vcElNYWxqOVE0TU9qS0tzRF9Zd2kwNFZ5MUtEb3hpZ3BvOTJVWWFPR0t1SFZoVXpKRXozUTVUbTJ5UkhQUE9xRGprT294RVVnWlpLVTd1a2lCbTAwMHlObVUxa3BKTzE2TzY5VVBVUGVIUXJzd19MczkwcEMxaDg0MTBB0gGcAUFVX3lxTE9QN2M3RGdES19FMFZvNWpiU0NGSXJTUVdxaVAyR2FmMjR5NUFqcUpLbDVqMXVqSzhRRFBLalN3X1hvdkhTNFRLaC01X0xTRDVSZHhEcVFsbWQyZk96ZjVJUTY5VFRndmkyVWR1cURvVUxMTVNpazR3RFJYTDlJenlDSEFaRjNCTDMtVkxhYUdoTGg5b1BUSzd3YkV2Vw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 18:59:41 GMT",
+      "description": "New measles exposure location identified in southeast Iowa WHO13.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -255,15 +264,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "The CDC's measles plan is a start. Now it needs funding and teeth. - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckpjVVNpTTl2dExtWUZTM0lVWGR1bFJzRXliWlppVF9oV3ROYzZLSVhVSkJqYUMySnhDdVZGSnhmeGduelZ2MktMWXVyM0RnSDBiLWplTXNtT1c0Z1YwRmtEZmRmSmo4cVRCS2xjeE1wTWVMUHMwVzlJQnZiMXg2NTFlVHlZdFd2RTNWOUk1Q05UQlBGenhMb0lXOGF4Y2U1LV9qTFV3VQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 14:03:00 GMT",
-      "description": "The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Potential measles exposure reported at Nemours Children’s Hospital in Delaware - FOX 29 Philadelphia",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFMzMnQyNDdLeDAwNnJFWDF6UGJ4WnFkUUhHR0J6LTYyRjJrdlZnaV9JM0tpUjJNOUgwdFBhcllmR05wRVhPekZvLUtyMzVGRUxreWdpWktKZlhEa280TkVhRGRybDlUNkI3MnZILXpJNVpWTzhzeHRkMFZSZGQ2SXJVM0liWTliTEhSU3dDc2hLZXptU213a3VRLTR4bzTSAaQBQVVfeXFMTmdSaXFhOThKT1ZSV0pyS2UyNW1xX1ZvVl9UbnctdDFrMTl6LW9lSHgzTmtObzFYaWlMZ1RCTUFYZ3VTazFXejlzODQ0VzMtVEdpVW5Icm9BcXMyRm5mWTdPV0U2S0tyOEVMRkxnTjd4T3hHWHZGVU9FTF9qc3EweUU2NWJHZEdHendhdF9yUGEyWlVUbHV4dFgzaUgxXzlpQUxMVkc?oc=5",
       "pubDate": "Thu, 24 Dec 2026 13:26:59 GMT",
@@ -285,7 +285,7 @@
       "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan - The Hill",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "description": "Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times CDC estimates it will take three to seven years for US to regain measles elimination status CNN",
+      "description": "Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -309,10 +309,37 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Were you at Nemours Dec. 21? You may need a measles vaccine now - Delawareonline.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTNQcHg4NG56NUgwUkt5a2IzMnRhdkF4UF9GS0h1SThYVXJKTDE0RXN5YjUtbGRLV3NNamk3bUZTRi1FdkYyLVFqRE02d2l1MnE5anlXV2I4V3ZHYzl2YUdwZWFDTE1PRTRLbE9yRUZwVnpsMzZpTjNvMHBuZjFVbFdqeUFWQWo4YThhTjNjTGxXNVdKZUtxRTQzZGhQemlnVlM1QTVlV1plTk9HaER3UzdZMlpYWENvbFBiNW9iVllyOTg1?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 03:01:00 GMT",
+      "description": "Were you at Nemours Dec. 21? You may need a measles vaccine now Delawareonline.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Possible measles exposure at Nemours Children's Hospital - WDEL",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ2VnT0cyQlJsZExXYzVmaDJjT1hUd3BBQXFDaGpwcmxMYTNMaHpiOGlGclZEdjFwSGNOR1Jjanl5VHZDSFBHU2ZRM240bHZkdzZ4a0I0SUxEQ0lhanVRUmtZVXM0Rkd0YjJYckp1WmRBVVdydTZVQXYyLUFpRW1wbjNfTjM0TjU5YVFNVmM0M2tsT3BwdHpKU3BuZV9Pa1FydV81WFZMdk1rQ3hhcHI1WXNwRlU3UlluWGRMck55bHFka1dsOWlQRElONA?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:17:00 GMT",
+      "description": "Possible measles exposure at Nemours Children's Hospital WDEL",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "SW Michigan officials warn of measles exposure site; NW Michigan child dies of flu complications - Michigan Public",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcldzQllPSVpENmQ4UlpNNlVzV2Zid3JxZnBtRG9sMUEwMWdSX3lkSnNpOF92bmllQWkxeDlzX1N6NkNPN3NZSGNHQUxzTUVueTRiMlNRTWZHMnRZcEY4Skx1X2FkTENsbF9kYzE3OTdhWGJmVHVkYkJpVGpFTGhKUERGX1I0U2VMb2JYSFhnb1ZIeXA0NDhEQXg1clNlX0pNNkdpQVM0V3NlMktUY2pKVVdSQ0tJOGRqTml2REQyTF82bkVqdk1NZl9ZNUZYUU1YV2Jka1VlX2lqN2xu?oc=5",
       "pubDate": "Thu, 24 Dec 2026 02:12:00 GMT",
       "description": "SW Michigan officials warn of measles exposure site; NW Michigan child dies of flu complications Michigan Public",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Delaware health officials warn of measles exposure at Nemours Children's Hospital in Wilmington - 6abc Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWHpmcjdHT05La3BIT043MEhyb1J5NlFUYU9CQzZuN3JzWmhJNzBjQjFVMFd4WFJUeUEyTHotcXRJMWN5b1ZPRGc0WUQtR0dJdWZXQXh0bmhydDRESl9Hd0FDNzFYc0FncU1PbW9wSk5vdHpya3BQUlNhXy1YX1NoVjQ3Q0VUaDZhbnNnQUhNMXVJQUNDd21uV0Rma0Y4bGgzQ00tYzNyT0J2VXhHNEpqbEpnTmdPbUZJ0gG-AUFVX3lxTE9kZUFHT1BaU0JNLUpyRkhzTGdieXYyY0JSQ1RiV1ZVTklVQmJROE9XNG1RUGZmakNtZWhjM3hET1drRkJZQTBDVGZDZ3I0QngxWkhPRE01UlNvUDB0SEZiNlFKbHc3akY1MGY3Vm9hQkZPNkNpcEhMbHFPN3BrLThYTGwzVzZXZDU5VmlMVTNxMUI1TEZwVi1UcGEtTWVBU3dxbDAyektKc0NGU0ROX0Fid0diN2ZaMS1YOEc2ZWc?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 01:42:56 GMT",
+      "description": "Delaware health officials warn of measles exposure at Nemours Children's Hospital in Wilmington 6abc Philadelphia",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -678,6 +705,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "CDC estimates it will take three to seven years for US to regain measles elimination status - CNN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBta3NIYmctamFfcVl6cGdLN2FITkpVZzN2cmFDU3NBQ0F4aXNBaGJiUHQ1cnQzTTdSTmxEUnlvQWxrNm9VbFl6aXRMSzJ3TEZrU2RRMW00OVMtTi04ZVkwNGhUNUZkTUlNQlhyc25nNA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 16:00:05 GMT",
+      "description": "CDC estimates it will take three to seven years for US to regain measles elimination status CNN C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Losing Max: A family shares how measles took their son's life, years after his infection - CIDRAP",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHl3WnBoQWVxX3BXYWlEemliWVZsS0ItMGluTnN6aGRndHRWczAxVlRpQ1plZWR6SHJhVXJzVXktYjhwcDlYNzZTd1N1aHl6Wmp0Z3RyNnhTR3RxcnRaM3NzZ0ZsaTU0X1FzTlNTRlJvYnhBNGU0RGt5R1UtOTVpTlM0V2VEQnRETWZqd2Rva09CSFZKQ3lVaFVJM3FFVVJ5ZFFZWUdsRVhIaHhueW9GWUVIWUZ3Zk9yVVE?oc=5",
       "pubDate": "Tue, 22 Dec 2026 15:45:00 GMT",
@@ -691,15 +727,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzM5eEJxeXZmQkZoY0t0R1VyODgtUFcwZWdvQVFNUHM5QnRPTUdTSUQ1TlA1azZVOG9RdkpMRFNhTTdfemNLS3cyRl8xM0UzRjIzR3dwTkRCa2xHR3lFbnRoY0ktcDhQanp2YXFPTXVpVFpZM1VFcktpazRHOEpSZzdCaXp4OFVidHlzbU1LanVuRlV1QVhLU29sREs3S3hBdG9WUEg5THlZTVp6UUNN?oc=5",
       "pubDate": "Tue, 22 Dec 2026 11:00:07 GMT",
       "description": "The Return of Measles Is Changing What It Means to Be a Parent in America Time Magazine",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "description": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
