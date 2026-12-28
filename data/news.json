@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T07:18:41.009Z",
-  "itemCount": 72,
+  "updatedAt": "2026-12-28T08:21:13.857Z",
+  "itemCount": 69,
   "items": [
     {
       "title": "Measles cases outside NYC jump 52 in a week to 501 - Bushwick Daily",
@@ -70,6 +70,15 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFdiVFFSQjBLSUlFQUJxblNMdDlQZHNfVVJ5aU1DZmhYTnk1MkFIbmZuUUYxYmFrLWtZN1UyckowUWdBSmduVGVGRFk2NGQ5NUVSQzNaQnJRZVpHZDYtOWd1aVBBazhCeG1mRGFHWXFidmNQQkNVUkgzN2FrNU5oeDl4Tm1PMlBxVW5feEw2UjJ6WDYzMVBCNXQ0OFlQUDBRT0HSAbYBQVVfeXFMTnBuV1dETk43UXg4Q1pkUVlWbHgwNHFrdkhNUElkemxRREk2WEdLVWlOcDZXajhPdlFEWUJNc0ZiQ3llS2VNeXB4M1JkREpuc1ZhbnVWUUdKTHowSWlkSnkwWVpsZEE5bk95RU54aHVsM2NOMkF3WnV3QnZFZnlaUDR2MTl2Q2t2ekJIWkFOeDlTOERibzFaX25IU2JuRjZPV2JLTDRMSVJpNjM1dnhqWno1VWd3eGc?oc=5",
       "pubDate": "Sun, 27 Dec 2026 18:52:32 GMT",
       "description": "Confirmed case of measles reported in Adams Co. WHIO TV",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles case confirmed in Eaton County - WOODTV.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOU5CMzRXbFJkNlBaM1dGSWNWZ21QSzhQS0w5NEp3amRoVEQxVjRieHNIRlNXcGZyYmlPWUxGQmV1eW5GTVVSalotcEs4eHFJSEVOMUNKWEFGU2RuRzJfN2JTN0dKQVRucE5HVU1lVnRJTjB5OWdxRnV5THFHaVQwMUpR0gGHAUFVX3lxTE92MEtQUzViWVlXRHR0OWdvODljcXk2YnIxMTJUZTBHaGhaMG1vZFBpX01ZbGFHaUJPdEtKS3NtdGZSYXdyV0VTeUQ1QjVvOVUyVk80ZW9IUXFGMUJyc09HM1lTSWlkM3lqSDcyNWVqcHZRVU5hV3BKNnBweF9nWlozU2VCWl9uQQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:06:51 GMT",
+      "description": "Measles case confirmed in Eaton County WOODTV.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -390,28 +399,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "CDC framework to reduce measles lacks details as Wisconsin cases continue to climb - WPR",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN0xPNEhOVmIzamtaUF8wcVJaM3hoN016SlZxUVRHMGtPLU13MkNNWEpsY0wyYWNoYnFpRXhWMkNEYzk5aDBHNnV3Q0JYU1I5WWhDT01ES1o0NzhBLXJkYUJZaVV0UWo1SEhNc080WXdGU1VlaVh6V3p4TndHN29kUi1OUUJLOTVMMElUZ2xmYWlnTzA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:35:39 GMT",
-      "description": "CDC framework to reduce measles lacks details as Wisconsin cases continue to climb WPR",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles detected in Greer as SC health officials urge public to use caution, get vaccinated - Post and Courier",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkctc2ozeDdwRXRvT01sY3VYTXA0ajV2dHRRVU1HMGxMOHZRTDZhOEpKWGo3OXgxZG9qQ1FZdXdibFE3VHZRN2QzTDhySW1aU2JUdHVWaXk5OUZTMDF2UWxtRFpHcFBlNGhNSHFkQms4QXgyaDJkLWs2Z1dCVzFEMGtNdE5vdG9kLWxRcHZCNDhTelA5bWFDcWlmNDhoQVlUTF9wMEkzaEZacWdaMG0xYXBrWEp5eVJHU0NkTDdlSlRxZzY4LW51RGI0cG02d01jTlNxZVR2alI?oc=5",
       "pubDate": "Wed, 23 Dec 2026 21:30:00 GMT",
       "description": "Measles detected in Greer as SC health officials urge public to use caution, get vaccinated Post and Courier",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Two measles cases reported in Big Horn County. Weston County outbreak grows to 50 - Wyoming Public Media",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRHJkaXU2YU9BSU55TGxFUDZ0RGZyVEVCODd3bFJUVUdycVZyZE1YMHZyQnROS0JYelNteGIyRkJwUm9wZmRBdFh4eWV0LWowYVR1Q1ctVWVDM1JXdGFGNDkwd3UzMjVWaFY5NG1HZjlYeFg4QU95cXBDcWE3Q0xhcnRfS1hndHltWUFrTE5wa2VmMU5JSWFGeUo4N0JrR2szYy1RSzFwTkVPUmdxVndMaVpUa2dCcEhPV1E0QWNoVE0wTUNKbFRleUFOcFZKZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:21:00 GMT",
-      "description": "Two measles cases reported in Big Horn County. Weston County outbreak grows to 50 Wyoming Public Media",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -570,15 +561,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 17:08:43 GMT",
-      "description": "CDC releases plan to eliminate measles again — but says it will take years STAT",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "The CDC says it will reverse the spread of measles. Here’s how. - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5",
       "pubDate": "Tue, 22 Dec 2026 16:19:24 GMT",
@@ -637,15 +619,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaXZNNGFBbzNRaHhFbTVDZUFUOEFsTkZVU1pHZzBXZ2s2NklidDhpOElHb0VwMGFSSTBWRnB6YU43SWtMTGp0a0FQQk40ajItcXFHcE5hc0gyeC02bUVHZF92VXJNU2M1emZRUmtod240a3RpSDFKQVI3RTBlRDVnNXFlcVZJR1VXaThGU0hCZVpFanRKOEd2Nm44Y293OGl3Q2pZTWZPQ1FjN0VBM1hRSDFqaXlrU2ct?oc=5",
       "pubDate": "Mon, 21 Dec 2026 15:18:00 GMT",
       "description": "With measles raging, doctors should prepare to diagnose long-term complications, experts say CIDRAP",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles Update - December 2026 - Froedtert & MCW",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhR3BGRHdVWkczVTFCdHlsSS1iT0cyMENCbTA1OGU2UWpBRzlINTdFQS1JcHlKbFo5SUo1eHVOcV9GZzFPR3l5ZlVwVElwNWNVbjg4V1lhaGdHSGVMbmI0WkFiTnJ4THVmcGd1VjRRZw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "description": "Measles Update - December 2026 Froedtert & MCW",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
