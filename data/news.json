@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-29T20:15:07.148Z",
-  "itemCount": 84,
+  "updatedAt": "2026-12-29T21:13:33.013Z",
+  "itemCount": 80,
   "items": [
+    {
+      "title": "Wisconsin measles cases pass 3,000 - Channel 3000",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXZHODlGMURHMkhxYXFhX1kzMi1LZHB0aFMzS1B1NFU5SVFKRXd4ZFA1T3A5RzFrTDIwUXZTdklyWHhNai1jMHZuSWRZZHlCOXhoUV9xOTlZRmJpamNGRk9COEFpN1dncEJ0ZUoycE9PUkhJTG51Z01yR3I0ZGRpWGlSeU5jc2tGR0RybEM5WEdRemVWVkE2NkxOWmNSZkJNYVUyUTZzQ0F6ZjBkejdFRC1rTEItVkhx?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 20:56:00 GMT",
+      "description": "Wisconsin measles cases pass 3,000 Channel 3000",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles outbreak reaches 3,001 cases in Wisconsin, 82 hospitalizations - WKOW",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGJWUTg4azJuQXVzNkZpQTh3R05Sa292WjdIYko4ek8yXzlMNi1vUDBiQjJ0S3l4Nl94OHlCb0ZIZFhkMExEZjFsY3BnWVpTOGk4TURhaWUyR2lJYWxveUhGRDFmYmw3WTROWkRoY0NLWWxMa19ZV21PMjRrR0RFc3V5MkU1Q09jdmR0ZDVQQVlQZGUwTEpsVWw5X0E0Z3BWUnpqRy1NeVBxWnFsSzlwbjlVNWpKb1lZcnpNT3hqZDREZ3U5Qy1NVjVMZkRucmdLR0pCclZvTjlMVXFxRlRKZUcwQ1N5XzZOM2FQenZn?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 20:50:00 GMT",
+      "description": "Measles outbreak reaches 3,001 cases in Wisconsin, 82 hospitalizations WKOW",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Tuscarawas County reports 24 measles cases, most in unvaccinated residents - Your Ohio News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1RKdmtTSU82cVJJZlFIT0tlaTEtZ3F2bzNZUTB0WjBVSU5fNVUxOTdDeU1KMlhFTng2WUxvdzhMMGFILUxCMWNqUGhIdUQyS1JPNzlfd3huanV1Q1VaVUc1R1NLZDdDM0VzekFWWjAxYnpObDNrSEgyRXdHbGw1c1g4WTd1QlVPLTF2WkZxNjBMTExROTZCaWd6SnJ5Zw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 20:29:04 GMT",
+      "description": "Tuscarawas County reports 24 measles cases, most in unvaccinated residents Your Ohio News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "WI DHS: Just over 3,000 measles cases reported in 2026 - WEAU",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcldleExZMWctWVRqS0NsdDdoakVPWW9JOUw3UUdlMkdmS3NvYkhaRlA1SmprdVN1SGZYb1FhMjNnRy0wSXlRTTNjQThGYmxaRjVmdUlqYm80eDd6U1E3b1pVY1dFLTI3MTJJMW9hVzFXV1ZJUjBQd3NxQ0tISzRGNTczYUd2blZSWlHSAZ4BQVVfeXFMT1BiMnIzWTc0TUJWZFUyVmkwc2xjMWtxVWxsV0VzdVdjRC1Cd0JHdllHdF9HUTZSNWhRVGxUOEd2NV9vckROTk5DSUdYQUFmMkNUS1JrSkxNdFdWbEl5RzRiajdWRnBoU1ZRSHRDRjdyWUhSQ1R5X2xsNHdRcXNUSXhCelk5MHg2UWp2RVF3SFp5NW80RWFGRUROVTBsX1E?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 20:24:00 GMT",
+      "description": "WI DHS: Just over 3,000 measles cases reported in 2026 WEAU",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 - exploreClarion",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVc4OVdfU0dOOGhxTVZraG9vWDVDOHp3VHEtdzNrVjdHTGpvNTdVM0FFTzFYTThieURsX0ZNMjI0UUl3bnJnOUlaaUREZTZqdk0ydVYtRnE2M1U0bkFVWUlGUUVzVEhUc05DbGlMYWtkdzV0WTNVMkhCYk9LVTNFRkxzOW8zYkltRGRCaXRpY09NQl9CbW02X2VaU3dwYmVlUE1TX041cWoycHpNdGRnTi1BZVRuTnF1aVlHS3dnNlVObU9uUlE?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 19:52:30 GMT",
+      "description": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 exploreClarion",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "State Health Department Reports 600+ Measles Cases in Indiana - WIBC 93.1 FM",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3NkazZEcWNxcHV6dFUxcFQweHp1Sy0zUTJobUlvWDdfelVKZm41ZERFZE9ZWWZXbmhxdmZIeWhtN2Z6UFd1Tkc3R1FrNXZybjZLOTRSeHZyV0w2RG93dWd4S0NrVUVWYmE2Wm5YYmdIdmJuWDlvem5nbzdsZk5HdTduUm11ZFowaTRlMm9n?oc=5",
@@ -15,7 +60,7 @@
       "title": "CDC reports 23rd measles-related death in 2026 - Honolulu Star-Advertiser",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmYxR0F2NDFKNmprM3hoZHZfWnBEWFdBdnFpU1VPMjVmcmlONlZvVVVRVzBtbVRFbm1ZWHpmTzhaLWdTSEF1M3JiWm1McEYtMTJfNWRTbnI2eHpvel9zeWFBOGJsOGg4VnlOQ3A2NWxUSko5Njd3alZGbU1jNFl2ZFFQTUhyTkh5M21QQU9pOFZrTkxsTDFOcHZRN1VzbU9fQjFsTDZ3?oc=5",
       "pubDate": "Tue, 29 Dec 2026 19:34:24 GMT",
-      "description": "CDC reports 23rd measles-related death in 2026 Honolulu Star-Advertiser",
+      "description": "CDC reports 23rd measles-related death in 2026 Honolulu Star-Advertiser C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times US CDC reports 23rd measles-related death in 2026 Reuters",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -25,15 +70,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlVnOE8tcEk4ME9Fcnl4WkVBLWhENUpDRmFRY1VRZUZtalJNTDg5Q1NIZUJtT3hacDhlN1poT1lTWFpaaHBwemhNM29aSjBXNlAyU1NqTEJ4RDJKS3ZqUXNJNElubkJUMzZRNXNFZS1LM21oX1ZyZ1hlVm85MzhXWWstNW1CYVhiR0diUHhqQXRQUnpHNEw2RE53?oc=5",
       "pubDate": "Tue, 29 Dec 2026 19:33:52 GMT",
       "description": "New York measles cases rise to 511 this year, state health department says SRN News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Gov. DeWine rejects anti-vax bill requiring parents be notified about exemptions for kids - WKRC",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNbUlvTGFGS1o5SDdVSDBfYVd0amZCd0lSRGw1cUtoM25OV25nNDVMN3VjRVBTOUhWdk5pR3dCZkNHLWd4cGl1R0pITzNRTVdiNS0yQmRDNGVXMzZVQXdMcFcwOHNVMGwxc2FrV1dyY1lKbWJ4NEZRbnU1bFh4Ri1ST3hoWjBqREVxYXQ3YmxjUmZDcTlSWUR4cG5TbVFhQXFFT0pnR3hZUFVOZlBJMm55M2tXTC1RQkFrRGdtNlRQTTI4ZGp3UWFmNzRlbkRYZmlQTk9zZ0NiaVplRDlxN0xkM2pYa3NfWHRiOFRmZDJZcW5lWkxLWXFYVGprOEhlMzd6QTZLb1R5QjJ3RFA3SllUM1d3NmlGZGF3QzZjVjRkQmpIbnpBN05WUjdIN2RmNU9Sb1JwdnNpeTVQdDJYUlI3RQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 19:29:24 GMT",
-      "description": "Gov. DeWine rejects anti-vax bill requiring parents be notified about exemptions for kids WKRC",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -95,17 +131,8 @@
     {
       "title": "US CDC reports 23rd measles-related death in 2026 By Reuters - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNtVF9qTVQwSnM5a3dGblgyX2JLTlFTUEZWU0FjZjFTdzJ4MUowNVJ2VzktdU9xQkpBVjQ1UUVzTVNxRVpQWUF4Y2FZNkt4VEtsaUsyWjJsSXRnQW95MThoMHhadkh4TnlxQ0F6dDlCZjhLWEYtSk1EY2JJUGREZjNjT3FKZlJRTlRZUUY5WWd5V0ZKcWVacGJ1ME83Q2tqN2ZXYWdHOTI?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 18:15:46 GMT",
+      "pubDate": "Tue, 29 Dec 2026 18:20:43 GMT",
       "description": "US CDC reports 23rd measles-related death in 2026 By Reuters Investing.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "US CDC reports 23rd measles-related death in 2026 - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjVVd2R6M2d4YTZLb2ZqZG9pcE5HQW5kMFZ5QjloVGl0M084T0hzdlRRNFh1LU1GcHIwak9PWGRzTHlYTW5xTjBVS210VjZ5Z2hmbGRNQXpEeVZ6RzRjbDZibE1ieHh5cDYzaFVRWm52MGhzY25mNEVBSTZqOGtTYzVodjltZw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 18:09:07 GMT",
-      "description": "US CDC reports 23rd measles-related death in 2026 Yahoo",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -169,15 +196,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUcyMjVIU05uaV9pTi1Bd2VXUVRTQW9NTkZfN1U0UXY4aWg2THNIeXFWRElYd2VsMFpHXzExNmdlNDJFdE1jelVveEZOb1ZnQ203d1ZQTmVnUEpqWDFYaWl3NlRtNlpSY0lpam1FMkFqSFZST01lQ2YyN1Q1dzZuLXlwVDRpajBzaVNfc0NRQi1VYzNicnNObk9TeDNOMXQ5czRYQk5CdE9IR3dRdFpPU1dyN0JMd1BSRkNMcVgzOHp4dEdnZ2VtcFcwUGJxc2c?oc=5",
       "pubDate": "Tue, 29 Dec 2026 16:31:40 GMT",
       "description": "Jefferson County Measles Cases Reach 127 as State Reports Community Spread exploreJefferson",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 - exploreClarion",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVc4OVdfU0dOOGhxTVZraG9vWDVDOHp3VHEtdzNrVjdHTGpvNTdVM0FFTzFYTThieURsX0ZNMjI0UUl3bnJnOUlaaUREZTZqdk0ydVYtRnE2M1U0bkFVWUlGUUVzVEhUc05DbGlMYWtkdzV0WTNVMkhCYk9LVTNFRkxzOW8zYkltRGRCaXRpY09NQl9CbW02X2VaU3dwYmVlUE1TX041cWoycHpNdGRnTi1BZVRuTnF1aVlHS3dnNlVObU9uUlE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 16:08:28 GMT",
-      "description": "Clarion County Records 27 Measles Cases as Pennsylvania Total Tops 2,000 exploreClarion",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -268,15 +286,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejIxWlM5RnNvc3lUVW91QkdxUGNmWlN5STJIVzRzaTRGOFFyZXNBN0ZNS1lBc2w0dkhDTTJPRWdSVEpsWjRYWWtsdnkzRi1zXzk5eFp4SmlKZ2tCM3E3SWRHWWJDSzJQb0JRUTAwUTJaeFNXMVQ3THdKcld5VmR5SHJOeGZyVVhWNVQ4NnYwS0gydk9FWjlrV2pYUGlUaFllNVNhTV96VXpRZkJGWk9fV1BxeVN3TVJROGpVdjNQXzJGekc2YmR3dFdfdXNpZFU?oc=5",
       "pubDate": "Tue, 29 Dec 2026 14:12:01 GMT",
       "description": "Health officials take precautions after measles case confirmed in Huntington County The Huntington County Tab",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "ADK Health encourages keeping measles vax up to date - Sun Community News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelZ3SHF1aWM4ZlY0VDFZQS1vaTNSaVhDOUV5OXZ4LXNlb0Jac2VHYkNMVWhSMDRqLXJDdU1VNTE4RTdodmtJN0VnQlFURnU2T1A1aUdiUmJDLUxoM2IxZVVOUXhJYmpMbE40QU1ZMDZlRklYbzBLdFBJck5TTmRsVXZYU05RdU12NEpFYU16RU4zekU5VUxjaFRR?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "description": "ADK Health encourages keeping measles vax up to date Sun Community News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -426,6 +435,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Michigan reports 108 measles cases, highest total since 1990 - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmhCUzdJeWFEOGNyakxNWkxNYzEtUURBZUpFaTE2SHlHVHJkYzI2UGVsV29aOVRaMU50NW5FQ2RrV014QW5xXzQ2aGwxTkYtY2xGQ2QxNGRxdksyQUtjeFpybTdaTmlGNjQ1Z1hLakJMUklndzFUSGV0dmdrRlZ4dmczamZHb0JlQmdqSXlpQnM5X0NJYmVEOUVRZXZaOGV6RWIwOGR3bURzMzI3cHVtWjFLNkZ4OWw5Y3hFNlZTWTF1QXRsMlZoWFc4dw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 00:11:56 GMT",
+      "description": "Michigan reports 108 measles cases, highest total since 1990 The Detroit News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "New Mexico reports travel-related measles case - KVIA",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzI2ejI4ckhYX05hWUZ6Unp4RzdkY1ZDVTVXT1FBejRJNWR6SEt4YmR5NTVFODV2SV95NVVXZThuMjBFOWQtc05Rc3piMGV3c0RFYWVhV2V0eDBIZVM0RWJUWTkyUFJiYXh2REtmaE0tVnhrRklVbjNKQk1idVpIcTZMdkhqdXloZnc?oc=5",
       "pubDate": "Tue, 29 Dec 2026 00:08:24 GMT",
@@ -435,10 +453,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak - FOX 8 News",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yUEhJSHJTZ2Z2QW9VMFpmTXlGT1plbEw0RG9Fakp4V1k3a0FPUGNMa1haX3VVSEUteDFLRU96MjhFYVNHNnlIU21maTdyQjNqaElUR2VwRlhWLXVYaE1MWkprWE9XV3A1NzUxa3l6T2hMSUNBd0M0N29NNGQ5QUnSAYQBQVVfeXFMT1ZmdmZtay1nY05QU0hWUGhQT0xYUHZXcVdlQnl0Nk4td014WlBHZW41QTRwcXJtZ19aUXdTN0tsc2wyQzRZRnZQY1MtMzFmUkNVVjRxamUzV3FfenFyRzVXWGNFV2VLV0FvS3Q1U3F2QjkxSzZYYUs2UzJqWjJRelBGbUo1?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 00:07:25 GMT",
-      "description": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak FOX 8 News",
+      "title": "Fifth measles case in two weeks confirmed in King County child - MyNorthwest.com",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03am9zWVBUVkJ5TTFpdFhsUXJzWUJjLUxoV1Q5SWltODBZcUlPaTBuLVlWRDlndE5ib3YyZHB2ci1iMEZrTTVGVG5YY05PcDE4akl6VXRQZEw0eHVCVGN2UVN1YWJrVGE0UGRGX25RVVhubHJkcDBEOQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 00:01:05 GMT",
+      "description": "Fifth measles case in two weeks confirmed in King County child MyNorthwest.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -480,24 +498,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "DeWine vetoes bill that required parental notice of vaccine exemptions - The Columbus Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 23:10:00 GMT",
-      "description": "DeWine vetoes bill that required parental notice of vaccine exemptions The Columbus Dispatch",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Michigan reports 108 measles cases, highest total since 1990 - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmhCUzdJeWFEOGNyakxNWkxNYzEtUURBZUpFaTE2SHlHVHJkYzI2UGVsV29aOVRaMU50NW5FQ2RrV014QW5xXzQ2aGwxTkYtY2xGQ2QxNGRxdksyQUtjeFpybTdaTmlGNjQ1Z1hLakJMUklndzFUSGV0dmdrRlZ4dmczamZHb0JlQmdqSXlpQnM5X0NJYmVEOUVRZXZaOGV6RWIwOGR3bURzMzI3cHVtWjFLNkZ4OWw5Y3hFNlZTWTF1QXRsMlZoWFc4dw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 23:02:00 GMT",
-      "description": "Michigan reports 108 measles cases, highest total since 1990 The Detroit News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "New confirmed measles case in King County child linked to previously announced case - Public Health Insider",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmd1dFgtYURzeUl5RTUtWjdBc3lxdFpLd1hyWS1Qa3ZqNE9Od29JTDlxTTFKbzZGaFkzV3dFWklQdVVINGw0X3NUOW5tc2FyekZWT2hoLXAzZnJlZ2lSUVZKS28tRFJ2MVpNdkpRX0FpWU1vTkRKZUROeUFtMWNrSUl5SGI4RWk2bXhJNzA4TWdRRFZCd2cwTUFiSHF0eGY3Q3ZUQ0lZeFduT0theDJvUEdGaWxnbnY1cWdMRFFMQmZHSnQxaVHSAcsBQVVfeXFMT29kYXIwUEZReml4WVRxMXdhOW4yQU12bzhxUTBWTTVxbnRJaGFSSlhhVDNBT2dNQ2YwMUQwVHdMZUVKa3NQZ09mR3A2cWhybmppSHdoMDlFSEJ1YVZhZE1xWC04RFRQOWZ2YzRJWTUwLWVhSVRibWlxUTlKdE9SZ0hjcElJd29ObENkZzJkS1hZaVppc2NmeFQxMGtIVE9NY3A4OFEzay1pYWdURFY1LXQtSjlwalRzakpHaXJnZ1ltS1dtcm5tUFJOSjQ?oc=5",
       "pubDate": "Mon, 28 Dec 2026 22:46:51 GMT",
@@ -525,10 +525,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Fifth measles case in two weeks confirmed in King County child - KIRO 7 News Seattle",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTdhTm40WE95SjF1ZVdsVWpENUR1bUdxQm02dG5qMU94VEJVZVVkRTZVWGVOMVJyTjdNRnRWNFdrMU5vWDlENnFGWDJ4RHB1THlzaTRXTnl5NUh4VkdSMTY5dmNxTkJhZG0yU3JmVWk5S05qNTJuei1mdi1Va3RnUWJibkhQOGNnZWNDVzhTUk02UUgwWXhremNLYWtjb01taVVvdVFUbmRLT0p5NkhyWDRTWXdpQ1Mz0gHMAUFVX3lxTE1lOWI5XzVHUXVta3NBLWxsUnNFdzFpQ3NaWk90d0xlTHBzSlh1bkVSZFJ3UXBONmV0Wlo4RlVWSEtRRXE5c2V5Y2J2Q1N4Mk52N2VHLUp0bmxNb2RrQUFSVHJ2YkJBUEh0cmt4UUVMS04tbkd6ZGcxaVgtNEtJYW5TWVpqakphVlBUeTluTl9NQkxDRlBsT2Vfck13d29JVWJkNFJSTDVvMV9XUWt2ZXV0bnZqVVlydnprOGNCMno5VUhtOGtwUmtkQjYwcg?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:31:13 GMT",
-      "description": "Fifth measles case in two weeks confirmed in King County child KIRO 7 News Seattle",
+      "title": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak - NBC4 WCMH-TV",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWlwUmdhT0M0QUJQMVNEUnEzLUY4Qm4wbXFJbjg0YWFGQ1hiZmVPZ1gyc1lTYWpaNkM4NVVOb01MUUxyMUZYc3FOa1I1aW1UZ2EwS3FJQlBkUTNzNjBwR0VtX1NXS2FzRWotaDJvNHI1Z1JhLWJMQlBwSXA4U2wwNi13cXZsQjBhby1raGFxNEZ6Z9IBlwFBVV95cUxQUlYyVkhvYTBiM0VjYmFtYjVhc0FqaEhpSjRvc2w0V2IzTVM5SGx5SWxXWjZtV0JrTGQtN1ctcUllQXB2VUpVLVJNc01qNHNXMEJqTFV3dHdYQm1ndjhZOWpISG9HTk5IbVc0NUU3dk1CU3k3dWY5bHpQY25tWjRrWlBsN2FWcmdiZ3VFNFhzcE5FT1RiSWRV?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:30:00 GMT",
+      "description": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak NBC4 WCMH-TV",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -547,15 +547,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPam40YXg2X2t3ZS1zWnQ0SXZHRzlsQThWMVFZdU82R2VSUzMwNTBmb0ZIck9NS09iSmcxMElHeWNROWxpQkppX3hjc09rNS16VFVHX29FNDltT1o1d3dnM3cwZEwzZzNva2ZXX093MmhXc2ZVc2dqV01nY1pmbHhoWE1PM1k4cnJNSmo5UGt2S1hua0FOVjEtWWV2MVFlamozRkNSMTZheEU3U3ktQVFlelRhNmcxOVdaTU9mOGJiMGMtSlhWRi1vM2VRMFJyRk96X0lTOWp3cXp4Tk0xUjFkS1J4cXctRXpCMHV6cFA5c3pERUE?oc=5",
       "pubDate": "Mon, 28 Dec 2026 22:22:50 GMT",
       "description": "Fifth child diagnosed with measles in King County in the last two weeks KOMO",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "New Mexico reports measles case in Colfax County - Albuquerque Journal",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2VNM05sdUlpa2dEcmpYdklSSUMxXzc4MWlYSHJXb1E4SGx1Rk5BWmt0N0NJeWNxZ0Ywd3FOZ0xzWm5FNDloUWhCa1RjUHZmVnYyLXlWeGtWYmNSdW1JY2t2ZG9tMzg2MFN6RFVPVkw1Y0ZRT2pKZUtDUlY2TGNPNGYzQnBtT3FmQVpleDhVUGRmdw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:15:34 GMT",
-      "description": "New Mexico reports measles case in Colfax County Albuquerque Journal",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -582,7 +573,7 @@
       "title": "Michigan measles cases double in 2 weeks, setting 36-year record - Detroit Free Press",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWwzbmcyRExnTHlUZ0FFZ0Q2UGJibm5JUGZrYzRwZDlhblM1QUEyald5aGZubjd4OGttWldiRTF1WXFnS1ZwVndKNnAySHNLMVFnNUthc2xXa1VNTWZ5YlVtNERqNTRQSnRuZTUzejRJOGhoNmlkTzlLcTloTzNYM2Y5QWpJUktiRTBNWDJoOEJ0UGQ2aEtlSHlsNkRLWFJsX3o5S0plSndiN1VFczktVWRXT0tFZnFqY19LRjhiLVlJckl2eGc?oc=5",
       "pubDate": "Mon, 28 Dec 2026 20:30:15 GMT",
-      "description": "Michigan measles cases double in 2 weeks, setting 36-year record Detroit Free Press Michigan confirms 50 measles cases in 2 weeks, topping 2025 total MLive.com People exposed to measles at Michigan hospital ER on Christmas The Detroit News",
+      "description": "Michigan measles cases double in 2 weeks, setting 36-year record Detroit Free Press Officials warn of measles exposure risk at mid-Michigan ER on Christmas Day ClickOnDetroit | WDIV Local 4 Michigan breaks 36-year record for measles cases. Where outbreaks are Detroit Free Press",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -606,6 +597,15 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Michigan confirms 50 measles cases in 2 weeks, topping 2025 total - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2t6QUV5VG01RTB0YjFwM01FZGFtYkU0alVBRzAyWUVOLXphUTg4Y2stTktsRjY0ZnViQzFOclVSMUxXZGlDTUpvMmZWZEJzX0lQZ1BGbjg3b2J4VkFWTlhkRUJYZGZ0bGlqOTQ4MDAzYkRTSnpDRm0wVW9LY25Od2lncXpjY0tNc0ZiRWt1WEFqYVFCNEptNGdNZGJjOGNkcDItNUFvaw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 19:23:00 GMT",
+      "description": "Michigan confirms 50 measles cases in 2 weeks, topping 2025 total MLive.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Things are about to get tougher for CDC Director Erica Schwartz - Politico",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGVuckFGODljSlJ6VkF2c3VPNWhpN3VWYldvaEtDZ3ZpOHl3cnJmdTNEd1R0RTZCTmRHRGFFdkVoT0prOF9ITlM2cjFsdXZSczhCQVIyRThQOGdEY291STRXVUlGR05nZnJlMjBlTWl3T1FjVFpZUVR5dlhNU2M2bjltOV8ycXNqVmVtRXlIejd2Vmc?oc=5",
       "pubDate": "Mon, 28 Dec 2026 19:00:00 GMT",
@@ -615,28 +615,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Officials confirm measles case in Eaton County at University of Michigan Health-Sparrow - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWVDeFdQTDlvcGJUaExtS2pKU1VCc3ZGRU5oS1ZTTWtnbm9La1pjelgzdUhwajk0VHJLeW5IYmR2eFJ0MGxqQXRLanBUMEp6U2FNRm82NHNKdWwyVUpEUFNscWMxOW13WHhQZjQzc2JwaXpxdjdlOHM1ME5KYXZKUWRR?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 18:33:00 GMT",
-      "description": "Officials confirm measles case in Eaton County at University of Michigan Health-Sparrow CBS News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Over 600 measles cases reported in Ohio - Spectrum News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0RwX01TT1ZKMGxYbEswNTUxYUYzdTNub004TVhCczVQVi16WTh0UlNBbVFEMEdjR0p2RWxtM1hZNkxLNE01RHV0ZlVRQmN2cUwwMFEtc1lHQXJsVHRySU5jY2tHNXRaOGNEb2l4ekJadnNEMEtxa1o3SWVOR21kbmcta3Z6Ym9hV2RzMjFEY1FudU5aSnFTaA?oc=5",
       "pubDate": "Mon, 28 Dec 2026 17:22:00 GMT",
       "description": "Over 600 measles cases reported in Ohio Spectrum News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Letter | Johnson's off-base on measles - The Capital Times",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZjg2ZDlDd3htODU0V0NYVVpkRFpDVTBPWm5nR1ZkNjdQRmw5b21ydXVMaTRvME9IZkFqUE9uUWhOelgweVFHa2Q0WHdjZWtRWmt0Sm8tb3dvT3NBTl9mTkE4NDNuMkNZVFBZanRlQVY1dEpMRkhQY1Z0Y05lcDd1M1FqTGpleFNHYjBBcEdtRm1LUEctSkdGVnh3QTFBeVp5QnRiaXRRX1VKdFk3LWlVRHhnNVBrTFJzbS1tcXltNHA4bWhoVGl0UWNXZWRnZlQ4NVE?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 17:00:00 GMT",
-      "description": "Letter | Johnson's off-base on measles The Capital Times",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -664,15 +646,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUNCRXhBU19FYklJMFBTcUJQSzNKbmZENnZkSkc2UjBaclBkZEo3SUhnenk0WW5XU3l0WG9leU1UbTFEUklObnZSNUV0UndrMWYyRHlZU2lUNlB4M3RydzZJLTNjSnE2YWJBNU9VVXhjSWRXLUEzOFVGZzlVTjYxSUM2akNoSDhKRmJpMXJsYUp2Wmw0cE1KQXZiVzRzcGJEUzlsM09PNUZWVEx3QWRnNGxsdw?oc=5",
       "pubDate": "Mon, 28 Dec 2026 14:48:00 GMT",
       "description": "Measles case confirmed in Charlotte. How to reduce risk of infection Detroit Free Press",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Officials warn of measles exposure risk at mid-Michigan ER on Christmas Day - ClickOnDetroit | WDIV Local 4",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWJoZ1dZUUtEdXR1SVZHSzB5Tzdpay1idGFzT1RCS2phVHRMSnJTREhnWW81QmFSSVQza3BTbXVrdGxxYnptNHhRbm50dkUwYU1Od3VBT0lzZ2NzNVMyNi1lX05TalM4OFlxZFE3YmgwSTdFVEtTRlphUjhVQkdycTl6RFA0anZYOE1BNVltUXVDYWRodFVWV2c1N29GaUVYUGgwYnk1OWEzZmREZHc2dlk2YjgxQ0lJWW5fTW1uaVhoQmxobUFxcQ?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 13:58:18 GMT",
-      "description": "Officials warn of measles exposure risk at mid-Michigan ER on Christmas Day ClickOnDetroit | WDIV Local 4",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -736,15 +709,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFJkeU9VRDY3M0tSVWZjQjMtSG8tV3ZPT3pBVFZLWWhtRWVnVzZLbkxCR21hY0hYSjIyS2dNR04wZXNFWmVBLXJFOTNWd01YMXpDM1ZzVXdrZ0x5cUlnellxYWVSTy1uQ3dpU1RCVVdSaFhjMmZKWjl2NlBzSk42QnhBR1dHazdrV1ZnbkszS0FrbDdmRzNQVW5NV2dMZVhfY3lBTmgwNGvSAa4BQVVfeXFMTjZUX2YycVhsS3k3ZDBid0xDRTQ4T0hPWTdfMmNWR1VpQXFFaVYtekU3X2xEcjkyMnozY0xFNzJ2aUE5aFVWdU41dFpZS080R29xOWh1WFZ3OWQxeDZ6QVlnOEctZDdRQVpUVlBxS1R4OU4zWTdidGdGa29pQTdVVHdkSDI4b01ZYXV4MVoyU3JIWGpMUHdMaldva2Zwd2FHc29TZnFOUHNhZXl6bEhB?oc=5",
       "pubDate": "Thu, 24 Dec 2026 20:34:53 GMT",
       "description": "Fourth measles case identified in King County child this week Public Health Insider",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it - Sacramento Bee",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CSzlVZ2pFb1ZQb0kxVEJqVHFmUGV1Wm5JVllYSXpqdXBiNFM2UXYzdE5xNk1PSS01YVB1LUEzVWh2aXVnSlRWNUlrYzV6U2UySXluVE1QVV9rdzNmcFYwMjdINkFtNUpjMkd0NtIBbEFVX3lxTE14S3ZDS29uWHNROFZqZjQxTGVsLVBxc2lFMGhkZXl3OG9tcWlRZi1JYmpUc1ZYaTBNa0ZieTVBT254dWc2dlJDaXlwUXI3ZWtPcG12bFBCakprZ1UtOWtQTlc1UDlEN21kTjNXdA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 23:19:07 GMT",
-      "description": "‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it Sacramento Bee",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
