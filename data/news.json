@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-31T18:16:07.856Z",
-  "itemCount": 88,
+  "updatedAt": "2026-12-31T20:14:19.358Z",
+  "itemCount": 86,
   "items": [
+    {
+      "title": "Michigan measles cases continue to grow; new exposure reported at Toledo Hospital - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBISUlEaFk2YklnRXczaVRwREotTmM0TGtkai04NWE3b2RzQjBWU3lUWjBWLWRxZHgzMk1XOE1hXzRyNW5STlBLYlFZQzlSd0VTc3NydWc0TFlCUlZMVndmWmRMcmdtMzg4eU4yS0xzZzYtLTBJRF9hd25yUHhwRDg?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:08:44 GMT",
+      "description": "Michigan measles cases continue to grow; new exposure reported at Toledo Hospital CBS News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Virginia Health Officials Report Rise in Measles Activity - Eastern Shore Undercover",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnhUVUNVYWJpMHVYdDBTVFR2cmRJajlpLTMwZG4wYlZlSUtmemVnMmdTSTNRRG1IWnRZQUNxeFZOYkxmbWJmNVRZWHRUM0lDa19XcDRwN0k5R0dKUmJwSVYtcHM2R3ZkYXlrTzBzOTR5TTBsTXBTUWJQVzRTZjQxLUwxVGxhbnphTjZxQmd1dFMwTURKTktFaUJ6SHE3ZnBHVFZhX1d1ZVF4VldO?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:08:00 GMT",
+      "description": "Virginia Health Officials Report Rise in Measles Activity Eastern Shore Undercover",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Mecklenburg County Reports Fourth Measles Case - WSOC TV",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDhBa0s2anVBVS1aWjRDWm1UTHZuWDExVHAtajVMX1BjdGZYSXQxZy1kdjRVU01vaDR3dmYtSUJFSmNta09GMmpiTkJ5NUxUVi1kQjloV2xlRXFyaEFnOFF4Q3BxRXBJYVdVbW5jVWs0RHhJbjY0TThpSmFfQkV0VnRBcEJiR0NPdXFkQ0JSektmY281N2pJazBKTndnLVlIQjdCeg?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:54:10 GMT",
+      "description": "Mecklenburg County Reports Fourth Measles Case WSOC TV",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Exposure alert issued after child tests positive for measles in North Carolina - WLOS",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTERtcFNkXzYzcUV2YVBEYVRVR2pEdDV0WFJJZm5qVF9EODBzZ1UzcHpqSkpsTl9mUGE1RVktRWExblkzY1RXUXpRS1ZoUnpXVzdEWFlqQzByclh1Zy1yUGRJcWdGUHBNcGZLLWxYVkFMUXE5ZTFyRzduM0h4MjNWMkxqNW1mYUhxemJxcFp1Zy1UclI0UGtGTDdTZmt0ODRMNlJJZ0k5RDdZSTlsOTh2QXpGOTNBTTRWanp1dGJXRlotb1kzR21VVmVVeGEwYXkzOEFXdEN6dmFPcjVvMGh5akVjNlVZcGxkWnJOSzdlTQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:48:40 GMT",
+      "description": "Exposure alert issued after child tests positive for measles in North Carolina WLOS",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles is back in Charlotte. Are enough kids vaccinated to stop an outbreak? - Queen City News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmZqR1UyZnVMU2JDSWx1MkdyTzcwbjN1U1dCYlhUY0VOTGw0ajl4emtIV09IQUFYcE54ak9uUzUxTWpSY3l4amhxbjdSWHkwampnX3M0eG1naldIbG1tblJpaWQzalItRWRiY1pFRmFyOXRvTGVCNjNjc2h1dHlDaGZMNE83LWh5S19kQmtIZHhMT2M3d1FvNlkxWlowN0hyRG1wQmMzUm5RNmhLN3c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:31:10 GMT",
+      "description": "Measles is back in Charlotte. Are enough kids vaccinated to stop an outbreak? Queen City News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Florida measles cases hit 164 in 2026 as disease resurges. See where - Naples Daily News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG4yZ3pFbGRzeXY3Y3NvZGlaY3JHWlBxN0Q5czFEZWtLeEtLaFVYNVQ4UV8xVktaU3JhSG9QdVA5Q1Vwc3NRVHUyTjdTeDN4RTFaVXVxVlRkTmRKMURKTHh4U0xzVGpxa1RaWGR1WGlYUldiNmM3MUcwYTd4M1hZSU9DVjN2dWREZEJJVVVZaDdqMEpKRDBZUFNpNVhHa05QMkJ1Z0RiSQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:25:00 GMT",
+      "description": "Florida measles cases hit 164 in 2026 as disease resurges. See where Naples Daily News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles exposures at Charlotte Douglas airport, pediatric facilities worry NC doctors - Charlotte Observer",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NeUpHWk5XUUJvWEFObDVPQ0Q4T3lvUno1SndhV1ZYdWp6VHJfM3R3SVJOQ3JTWE5mTkVkOVlTWW9LdzZ6MXJ0OUo1bDhHOXlJaVFwS3VmTVBST2RpVVM1VDNjRkFYTTRKN0VCRmM4NmUwQWZO?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:15:32 GMT",
+      "description": "Measles exposures at Charlotte Douglas airport, pediatric facilities worry NC doctors Charlotte Observer",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Burnett County measles cases climb to 20 - burnettcountysentinel.com",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFJjRXNnUHF1bFNuRWNXVWNkWHBfUXhiN3kzR0Z5akpSMGI4bFAwSTFzQTFPSDF4d29QUnJrRExhYmpjTkxja2M1ZjdlUnNfcnY3QzdIMHhPVjRGZXVSQWRmTzVNdlBqSUtJMEhvWWZYQUMyY1RxQl91dUZ4SW9TSkZ0VGcyRTVlZW9rWWt3eVRMYVp5RDJET0tTc2JaYlU1RG1uMTlLNjlxdmZDLUdtRGdKYlpFb0lOMVpHa1hTbUFVdmluU1VvZ0YzRjFKQQ?oc=5",
@@ -43,6 +106,15 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TmxzcWlGVHJ1cmxvRzhZbjB4dUQyWlRuTUxnWmRja0hLeEYxLS1nS3ZFZTFuMWxrN2FvN0NWS3QzZnN6VXBmenFiUmdfWjIzSGdGcWdGRG1XOFprcWduVVA3cFdyQVpDLUpMQmdFRFZoVnfSAYcBQVVfeXFMT1lGOW1mZEhNZW53TkV5ekZ1c3RSLTZMOC03ZFhKWmZCTWxWN0h1WkZhdnZNaXlsMlVMbFVKcWhRZGlPaFJUcU5adDhaMkxEMUV6eUVGSFM4bl9VLVphNUVCLWhuZXM0UkN5dkgyTWlfTmtTS1BYcFJ0ejRhRWo5b3JkSmhUbGFv?oc=5",
       "pubDate": "Thu, 31 Dec 2026 17:24:00 GMT",
       "description": "Measles case confirmed in Lucas Co. WTVG",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "U.S. measles cases near 10,000 as Minnesota outbreak grows to 457 - MPR News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnRUUlA2b1lXQm9mSWNtdjY3VTlwNTJWMENoSHVZa1dXc1VfOXBaS3MyeUhEeHByd0RfcVd0a0JtVTVhZHlzRURkbWxhVHNFYlRZU2w1Mlo5V3FqR2VkT3FrS2lHUmgyaGtrcmpSX0FwSTBFR1QzT1FHeGpYTTNEaG1OV3lkMzJS?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 17:09:00 GMT",
+      "description": "U.S. measles cases near 10,000 as Minnesota outbreak grows to 457 MPR News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -264,24 +336,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Travel-related measles case reported in Colfax County - Huerfano World Journal",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdV9KMHBHb09hdnpFN3lkRXRoZW1aWGN1Y0xLY0dySHVEN1ZNSC00dXdIb0RlTFpraTNHcXdrRjVRaEJ4WFlEQUZmbnJUSXpWMEc1RXM3aTBObnRjbzZqMkdoQm5fRE9xbFZzSGV2THUxNXQyczRLbzdVS0FhQkVva1liQVh6cVJUT2wzVHd3T3dDQQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:42:00 GMT",
-      "description": "Travel-related measles case reported in Colfax County Huerfano World Journal",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Commentary: Ross Marchand — America lost its measles elimination status on Kennedy’s watch; it didn’t need to happen - Jacksonville Journal-Courier",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNajZJQ0tSbzFWRmsxRmZDNms3QTRBb2VRa1VtdWRHTHlMc3JxWnc1LTZfU2lqWFVWbkJCemJQT0tKel9HNm1zMlJFNU5ETFNSRDFpMm9vYmo1MXlGaDUzeTVkOE9vV3JjREFKcXMtTGU5OUtNNXlyMmNySkp3VUxJVDBxdXlFVzMwaTR5V2ZZWURxSk1SZ1RhZlAwTm9PLXAyTGp2eS1xb0RlZ0FhYUVadVhB?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 06:07:08 GMT",
-      "description": "Commentary: Ross Marchand — America lost its measles elimination status on Kennedy’s watch; it didn’t need to happen Jacksonville Journal-Courier",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles cases in Wisconsin top 3,000 - FOX 9 Minneapolis-St. Paul",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DRmJwSlU0V0Zaa3NNVElGUE8wY3ZNbXR4Z00wSElyQkxaSlcyVmpzM0pRSTgxcDQwM2ljQklpeXpTUUtPSXhrdTBhaWZUY0xRcHkzWGhjdFVMUmvSAWBBVV95cUxQcVYtYUh6d2tnRDBUQzlTby1UaVo2S0Z3ZHdrSUVNZ09NejlyLWltSEtPOXB0RWJhc0pvcndOdWVpSlpJcFdvRmJPTjBuZnozRnZsWHU1WTRiYmg5NGVqWlc?oc=5",
       "pubDate": "Thu, 31 Dec 2026 03:28:14 GMT",
@@ -300,10 +354,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Fourth measles-related death in Indiana reported - WSBT",
-      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQZGs3WUFtVjJjS2xSOVBCekdKc0MzbHlHTGVlejBsUks1Mk1uTGttSERHWk04Z09TQTQ4VTRXZzJSYjVvQ3VXZ05ZUDUyalR4cHhZQVJLTlFpS0VScXJyM1VTVTZlVjI4LU1xbGM5T2xwMWlScnRpUS1fNzIzTldsemJIdFh6WWFYOE0tRldMbU0wbjFmeDdYWHpZWFRBaEFadk5HbEZjM1hjZV9ZRHRSZEJjTEp5QlpDOElIM1c4T0I2Sm1qTTcyRDdyZXNiUEVyTTNaWEhZVVl6MlR5SG5yNklyclZYMUx1YjBrVUdyX2tjQ1lrSE02c3pxUmxjaGo5bWMzOC1HV1FvWjZTSzVWNk53UWo2VlZWVUpjSDZNUHpUZUxoWG8zd3IxUWVmWEhfQ0NhOXZ2eHdLaUw2MjhTMGtFNzFhT2p6aFRQb2xvQ0NWVlFPeGNKRzRoS2MxNlZYazd1alVYTWstMDJhUXZvU080elE5VURfVTQ3d21BZw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 01:57:49 GMT",
-      "description": "Fourth measles-related death in Indiana reported WSBT",
+      "title": "Super Shot building trust with Amish community as Allen County ranks #1 in measles cases - WANE 15",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDZGQmozM0MyQi1hSDJvMU9CM3B1TGlGNWMwZ0NfdUFsM21xN0NVT2o2Z2xzYXNpSkRjRXktN3dtVldQdHNaemktUV84eWpUVVdGLTJnc0xOMDFoaWxGRFlwR2N1T0M4NEE3WTFIaDJzVmF5Q0M3YVN2MFE5YzlZa3lfbGFxc3Nnc3ozR0xVSV9iZldEUXlqbUhNenBNNDgzd3RJNkVzSnYydkFYVFhfY25tZk7SAboBQVVfeXFMTlRzNzZXSk9lVzBpQ0tNRU9EczlRMUR3VnpLT21UNDE5aTBnQkthLVd0STV4VWlBUzg1b1FFSFpaZDZvdUhzWW1zN21xN3RXUy1CTmp5a1VaRWVvNHI2RVNpblk1S05ZcVZLN3Nsd2Jfd1c2SVFpRmFhemhrd01KWUJ6eGFGWkZaUzZRU25iUWM1Y29jVDZRRzIzZHdFNXVjQzFtTTh1c003SDMzWFNzWldONmQ2VWM1R3NR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 01:00:49 GMT",
+      "description": "Super Shot building trust with Amish community as Allen County ranks #1 in measles cases WANE 15",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -381,15 +435,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Allen County surpasses LaGrange County for most confirmed measles infections in Indiana - The Journal Gazette",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZXFOV3RkS0tDS2kwNEZvNU9LOWMwa2ZvcDFTZ211UjY1SDBMR0preXhYNzR6NlpqdXlCVkM3RVlGY1BxTGdZUTUxQU9wMG1GSFVwRS0yVy0zZ2k0RUFBRUJDb2JGTWU3bFFvTzJkTHU5bkFFdldjWXNnOERKd1hSNUk1aG5CTU8wVXMtSXFPaGV5MzgyZS1WT3NGVDFWaDdHTXZ6WG5ZWkE2ejVaWTNOUHg3Y01DeUd4dlpGZUgtMTRlaTdmdU5iNXFfRVd0ZUlUMDhBMmxGM1RVU1VscWFuaEMtNG1nYW0wQzEwTGZnMnBjNUt2N2tzT25fRXBjMWFsVU9MN09wbm5yS25tZlBtLUlXZmVmbGc?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 22:53:00 GMT",
-      "description": "Allen County surpasses LaGrange County for most confirmed measles infections in Indiana The Journal Gazette",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Child in Charlotte tests positive for measles. What to know about possible exposure - Charlotte Observer",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TdEU4T2ZGRTh4UFU1YUdGbDdfZHdCZG11dGhWSnhYTm9HUUlXcWlwNElKUXZyZlRhZ3B0c0NCTlU2ZDVQTHJwdktxUWo0S0hKVVVxQndlajlSUGpkc1lJUWNjX0hVdlV5QjlKMnlWTEhrbVlk0gF0QVVfeXFMT1dsMTJGMVhqZUZuUjhlcW1aRU9SeVhZV3ZSaVJzTG4xZEtUVUpEbERUS3NLWlNueUtzSm5CQUF6V25va2VBM3N1bVpPYkNZeU94ek1BLTh4VmVRSEdxWjlVeWpoMHBIdlNMalU0dkZ4ajYxQmk?oc=5",
       "pubDate": "Wed, 30 Dec 2026 22:52:00 GMT",
@@ -421,15 +466,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSkp0OVlibC1wa2hVU2czTDZkSmhybEdQc1lBa1N6MlZnamw3Mm55amFsbFhRT3BOWGJUeDU0XzMxeWtnRTlROS1rVk9lV3B4YkVTX3o4YVo5ekcxSEhIWUhIYmpiQXdoQ1dCcGxuS3k0Szk2ODFlUzhTX2FQMWs0anRaSlZyemRUWkoyazZPSUctQk5zMUp3Mk1xT0R5LWFDMHc?oc=5",
       "pubDate": "Wed, 30 Dec 2026 22:34:30 GMT",
       "description": "CDC’s Measles Elimination Plan Leaves Physician Payment Unclear Physicians Weekly",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "First NC measles case since February found in young child in Charlotte - Queen City News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVpKOV9uM3JRLXRfVTVvWGFpMV9NNHBUYXR0WVoxV2QwMUVpUUZNY1h3MFc3NEdBOEY5Z0d4bFZrZjE5LTF0dWZfLUJfUnNmLTh3Vm04dHRWV1pBYXViUkl2SjV0d25kWU02a1VPRnJYQzBYS0RyakMxbzdHZVA5eTRxN0tNb2IwTlpNTUdUck9mdWEzVkZST0sxZzFMOGVkUXltTU5td0JuVWxIX3RTQU4wUVlSd29zZHc?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 22:32:04 GMT",
-      "description": "First NC measles case since February found in young child in Charlotte Queen City News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -480,15 +516,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Contact tracing underway after measles case visits Cincinnati Children’s Burnet ER - WKRC",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObE5LdUNyeGJQSlVnbmhrSk5zXzBzekY1SkZrcWNrX1hlTlZpUC1VMld2dmNleHh3aEJpZ01JT2RSRW1Nek9wNzNjM0ZvdTlHejhaRTlTa1NPckhXNHZJVUtzeEl6WUtHU25kUnJVU3dFNW1ORXJycWNPaTljbDZVWDZTUWJZZjBBOUliVXVDT3FITWxtd1UzQ3NBdWktV1JwNTB0ZldYZ0VNVk9FOUxHM2h3Ty1qY1VjT3NjajVtNEM?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 22:05:08 GMT",
-      "description": "Contact tracing underway after measles case visits Cincinnati Children’s Burnet ER WKRC",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Third infant dies of measles in Indiana, outbreak deaths now four - WFYI",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVptRm9rUGdIUFNOVWRid0JUUjBQeDFpVXgxU1JKMTExQk1GdS03NUFMamxQSFd0bjlxenJHTnppamJlR1h0RzVrMU1lN0pPSGZmVk8xVFZ3XzNBcXFRVE1wemZ0ZjNZUmJaQ0hnR2dNZ2oydW1WT3ZHVjZhYXpxOHNMaTR6XzM5LWFxeWoza2kzc040QnZEa2tOOUNyU2xfclVOZHln?oc=5",
       "pubDate": "Wed, 30 Dec 2026 21:59:00 GMT",
@@ -498,37 +525,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "About 80 people in Cincinnati Children’s waiting room may have been exposed to measles - FOX19 | Cincinnati",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHUwcHNrcTRCbXdGbEJMOG1pbDBmeHhJczNTRW9qUW1ONkNuY0wtLU9mVDFDbEZuMHN2YnZDTEk2STRjM2JHcmpIY1pVWHp0bkxrX3ljNmpLWDVwdGh4aDFTZGk0Uk9tTVBCUkQ0Q2VsQ3dmMkR6RUMyNFgtNDNNU2p2aHhWMGFuUzFQb2tDbHFKWEhGVXdkOE96UWt6ZWxZY1Ixb2YxT2F2czdTQ0tyTNIBxAFBVV95cUxOcmNGVEEyRzJSRnhHS2dFcDZmX21tODhpcEpQN0M1WDFQVXFYN2pIeDFzTkVGOTlVMGpvb1RvU1JWbHdSWHIzNUF1QzV5ZTUzN3g0TjlwX1JqbzlkMFZocS1SY1gwdGxaN2oxVzhxWWJ0R1lYT0dwaW04SEdFS2dSTDFwSTU3Q0d5WWdDR0xFNFNocUNUc1N2REpkMHlZU20wTng2ZVRLVU5kaFIzVVRPTkJxTUoxQkxqbk1PQ3kzSjlQbW5n?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 21:38:00 GMT",
-      "description": "About 80 people in Cincinnati Children’s waiting room may have been exposed to measles FOX19 | Cincinnati",
+      "title": "Medicaid, measles and money: the year in healthcare news - The Lund Report",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGRyUmx6NHZfbWhkZXhwV1pZa2NlLTctN3JUZjc5VUFSR0Juc29zcENhZjdPUzMyd01xa2JFS2hwWU5aTEVfQzVtNjNuZW5HOTZadzU0N0NlNkFCcjYyWlBHdkZiM3gxTWloMEw2N2Rua0c5UDdNcEJuamNKOXU0LWh5dy1yamZER2VOWlln?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:45:28 GMT",
+      "description": "Medicaid, measles and money: the year in healthcare news The Lund Report",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "Pa. among states hardest hit as U.S. measles cases approach 10,000 - WGAL",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjV1ZHI4M1VDSDNNVTlZLUl4VlBfSzd2TVpGR1JydXpDbjA4YzRhNnh0OUZyQTJscW5pRERqODZNMzZXS1NkMWVtNmZjbEQzM1VsdjVxSU5rdDlsLWF6eXJyQzh2UTByZktvd2NOU1M2bG1EZlkzNTJEbkF4SF9SZ2NUWml6cWJyaXJPYzBUY1plMUtiZFZWT3ZMVXpfaVhvZDMw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 21:30:00 GMT",
-      "description": "Pa. among states hardest hit as U.S. measles cases approach 10,000 WGAL",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes measles bill - LimaOhio.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUxpb2s5bDgwUVNMaGR2OHV0b3kyeUZDSEpuYlIxOXFoWHRfV3RDUkRkbWFJZ0J4UzNVd1lwaE93OWZYZXUyWnZER2JyYmFUaXoyeVlsYnVLQVJxSzFLVTgxaU1MUGdMQTk3X2pIZ0IwQk1xVkFyc2NLa3dMdUUtTw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 21:18:42 GMT",
-      "description": "DeWine vetoes measles bill LimaOhio.com",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Lancaster County ends year with 733 reported measles cases - LancasterOnline",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdWpIanFSaW1rNUpSYi10SXFqaUpMdFN3TnVhaUQ0RWU2dTdpQWhlbUdvZkU1LVExWF80X1NCNkpOaHBhaF9sbGdNRTJhamc2YmZQQktWWVZlZTFWMDJfRE9aWDdac3NETldoVWRMeDc1WUh0V1dnc1FsWXl2Y2RZSFRDLUdWWUhpR1psdzBmbzNIMXVKdEpNSVU0ck04UDQ3Qk9rcm82ZW1EZFUxbVFCbHZmdFlDOVliVUxrX09uMFRZSXZCZEdfczVIT25Vbml6ZG9vZmZDbWxza3FackRyXzRn?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:08:00 GMT",
-      "description": "Lancaster County ends year with 733 reported measles cases LancasterOnline",
+      "title": "Indiana reports another congenital measles death, its third such death of the year - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzUxR2tjWjZRaVhGRVVodDljN1dfdkN6TXdlSzhiRW1aVV9tMGtnOGVPUENENmxGcUhTckcwSWtUNVBTT3hwMVh3TGVQbTVGOFZvcVlGcUNHbF9yX2hqOTNyM2lmV3lnSDFob1lXcEI1ajVkcVZrbVBzOE1xRXVtbjV4cUlXMFY3eElQbGdEdldqWE9uMHhvYlpfeWgtM21BZHgzVlRuVEJwUUlHdFE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:44:00 GMT",
+      "description": "Indiana reports another congenital measles death, its third such death of the year CIDRAP Third infant dies from measles in Indiana WLFI Health officer says to check vaccination status as Indiana passes 600 measles cases WPTA | 21Alive | Fort Wayne, IN",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -556,15 +565,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGJrVTJjWG42U1ljYjNGbXA1eDdYbVQweDBGZ3paUFBWeDhTQnBCZkdLSkFqQ2pCZlVDMEl2djBHODBtUTNXbEJISjdDZnRLcUYtZ1M4MzF0bGNvOEhJZGprdTZqd2VodFRCWjB3VkdXZ3JXTlF5VnUyWTBzQU9qdzd4M2VHLXE0cDNMT0dzWF83akd4ZkVYVkV5cV9vYVlrbHlRZjB2SVdJYjdEVTZjUkVWdEJ0dGc0MnlwTlJUQQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 19:18:34 GMT",
       "description": "Pennsylvania measles cases rise to 2,068 this year, health department says Reuters",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Wisconsin reports more than 3,000 measles cases - kare11.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONjYxSWwyYnFlMWw0TEVjRFRpVDMxdjBMbzBFdjFRMWNYZGY2ZE5IbWNYLW01MmZBb1dvUWQtcThvQlVhdlZSd2c1dnZzcDBvMF9lS3R2UnpMRGcyWENoTUxYUDUwUENTWGpvWkRmVnlZWlJYNFRBeGt0RHJUOEhyUDkzR2k2dFFlU2JyRFZTNGlnUTQ3alNLR2J5Yms3aXpnaWxnXzI4NnZOcHgxR2NES2Y0MG9FMVllMC01MzZIcFBUVU1WQzBqRw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 18:28:42 GMT",
-      "description": "Wisconsin reports more than 3,000 measles cases kare11.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -615,10 +615,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Third infant dies from measles in Indiana - WLFI",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGF2bF9yMXd0Qy1ERXVmak1aLThoMVhIYTVjd1pSRHo4Y2tkVk43TzMzQ1d6alBMWHREYmhjOGU4S0ZoaFBCeTJSOVlVcmtlYTBEQ21LRk4tWnB2aXRxYUZVZE1OVmtvUHY3Ry1YLW5zVXhK0gGIAUFVX3lxTFAxV0l4SjRlRldwQjFGX1JtNk4xVWdTWjh5T3FsTDZiOFVvdUpnQ2tVVWI5SXNlMHdobnRMeHJsMzJ5QjRqcE1MR0RZVmlJdXEwc2g1cVFSTlhZMHhXQk9XQ3N2SnhwUG9JOEc1N3hiNWFOOExVcDd0ZmZiRzBRd1VYb2lkSlMzYUM?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 16:24:00 GMT",
-      "description": "Third infant dies from measles in Indiana WLFI Henry County infant death brings Indiana’s measles death toll to 4 WANE 15 Indiana reports another congenital measles death, its third such death of the year CIDRAP",
+      "title": "Henry County infant death brings Indiana’s measles death toll to 4 - WANE 15",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXlyRjBRXzhlRmhDQTJPbllHdTcxNEVvOHJCOUliVkFFNF9ONk5Ja29OM1dvUldJMlJIYWEteXBnZXJWMVpzcklXY1BrWUNyNFFMVnV4V3MtZDUzdDU0VUF6MnEzMkJINUlOeVdRN2poWjhZeG5DTm91ZjFCRXVRRTdMS1A3Q0w0V1gwMWlaZVJEaG1uNndJMDBOU19SbUxY0gGmAUFVX3lxTE1yQ2VrMEI5ajhnd3FaZW82X3JBRUM4UGVSd0VPcFloUklHdVI3cEV6bk5QS1hBbGFlYjFBVUQzQ2VkWUVFQ1NNd0MxQVgwNl94X29Za2pwcWlTM2NscE9JTUk5Y2FSTzQzUE0xUzJ6clpSdlhkRXZqdTJZT2VESHB2WjVzU3RNT1RQN2xWd2Jocl9IX3NYTEF4U1lraG5VdTVDU0o1SGc?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:45:11 GMT",
+      "description": "Henry County infant death brings Indiana’s measles death toll to 4 WANE 15",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Wisconsin surpasses 3,000 measles cases in 2026 - Civic Media",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVy1ySDhSVEkwWktXcW5KaS15cjVrb2NwVzZwV28tNW9WYkc1eXhfMGdRcktnbkU5VzNjeTlwSmVJcDJZMkFza080ZXZrVEJ2UzJrS0ZHTjdTdzBELURUb3A1YlVDczAtOWI1LUJfcWkwazhUMlRpRy1XcHJ6ZlRZa0lNdi1fM1otNk1JcQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:26:00 GMT",
+      "description": "Wisconsin surpasses 3,000 measles cases in 2026 Civic Media",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -646,6 +655,15 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1R5RWM1bm5BRWdIMGN2V2dhcHpNUXFTaTdxbENvcHZjT2VEX3hQbU9RdVNlVk1FaEFHLXIxNzVza2VyazMtWmJDM0pGanp5RDdiMVNWM0pLQlVwZzY5RVliY0ZnU2NfbmEzdEJEZW1pVGtFeFgxN3ZpMFNvSFdJR25NLWIwN01EcHMwNnRkWHlFU0FEcHZqSWs1Z2o0NjUxaUt0X3lqNGltUHAtYzU0TlFkeThMYzA?oc=5",
       "pubDate": "Wed, 30 Dec 2026 12:21:12 GMT",
       "description": "Measles Exposure Reported at Cincinnati Children’s Monday Evening Eagle Country 99.3",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles exposure reported at Cincinnati Children’s Hospital - WCPO 9 Cincinnati",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTl6bmNQYUJBQU00OGs2S21wRWZfZm9UVXIwcFo0b2hwOG9tOGN2a1hrZnQ2WkJXZEFNaElhbTNYR2IwaGVWUjFqY0drU3YwZlVPdUFvcTRCQTNQVUxpbXpQUldwRkVibjQ5XzM1OFZrV2ZMT09wVGFPelpHSHRXYkxRUzhSTVVUTWJVREJmTzFYOFRMbjk3clYxTQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 11:01:15 GMT",
+      "description": "Measles exposure reported at Cincinnati Children’s Hospital WCPO 9 Cincinnati",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -687,28 +705,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Health department warns of measles exposures at two Mercy emergency departments - KY3",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWhCSGxJQmcxMW96akYxQUNULTBtcmdERUZ4UjUwbnE4NWFWbVY2ckV4TU1qX3phdHZjRjUyQXpZMFAxVnNuOTM5UG5xOXNWT1ZiU3NJeS1CcnFDRndoeUpUd1R6TXhsNUZFdUdMWDl5Ul82dGNjUmRSVTBwdHR2RnU0RDEySFdqZW8zUkUtZlpEbzN1TGdUTUhEWktPMllvUEdUcTJCR1LSAbwBQVVfeXFMTkxmazJXNC1Wa0QzYnBzd3BDeHZZa1h6azYzTUc5aTRmNWlQVXc1UFJnM0x4QlhUb0d1RTltTXdiWm14b3dTcUtDbG5RTEM3dTJITHVXcFMwQTYyUEI0VVpfaUtEVTFzVUxkajkzR3dYdDVVODhpYnNnR3JzdDhxQk80bGs2NzF0emt0RnoyaTNSdnAzWmhaS3A4bHZjYkxBRXk1UGFuZDlKRGx6bnk5Sm93cHJDZnFBRndzcmQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 22:43:00 GMT",
-      "description": "Health department warns of measles exposures at two Mercy emergency departments KY3",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles surges toward 10,000 US cases - AP News",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 22:16:00 GMT",
-      "description": "Measles surges toward 10,000 US cases AP News Commentary: As measles cases continue to surge, federal public health officials are sitting on their hands Los Angeles Times U.S. measles cases near 10,000 as Minnesota outbreak grows to 457 MPR News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "US measles total nears 10,000 cases - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odnNyei1rNEFXTGdkclFpalc1dTVjdGRscnJ3SmpmXzdpMkhlc24yMHlMaTU1YlBUZlpIZ1Y2dE5neUlJNUxfa3I3VjNBUENLWnBsYWRITmRhWjZLOVZ0SjAyelFURHVlU1F4Vm1pV3hOVTR0dkp1Qw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:57:00 GMT",
-      "description": "US measles total nears 10,000 cases CIDRAP",
+      "description": "Measles surges toward 10,000 US cases AP News Commentary: As measles cases continue to surge, federal public health officials are sitting on their hands Los Angeles Times US CDC reports 23rd measles-related death in 2026 Reuters",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -723,10 +723,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "US CDC reports 23rd measles-related death in 2026 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdi0teVhFaUNidkVkVjAyZC1xeUhmZC1UX3Fxb3RIVGFOS2M2bGFMLWlfZGpuUFVSdlZPVi11YWczdEpCWmVEWFJpNVVrMW1SdW0tNDhLQzZXZUZMQzF2MHlRVnZna1dYRV9kVnJHXzZ5cWhUTHVNaGZCcDE3amRvZTZtWWtqNVkzNnVqYkszQzZqdzVPR0J2aGdoU2lKREk4M19oVERiY1Fvcl9PYzl2cjh6dTNxZnJN?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 19:35:22 GMT",
-      "description": "US CDC reports 23rd measles-related death in 2026 Reuters",
+      "title": "US measles total nears 10,000 cases - CIDRAP",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odnNyei1rNEFXTGdkclFpalc1dTVjdGRscnJ3SmpmXzdpMkhlc24yMHlMaTU1YlBUZlpIZ1Y2dE5neUlJNUxfa3I3VjNBUENLWnBsYWRITmRhWjZLOVZ0SjAyelFURHVlU1F4Vm1pV3hOVTR0dkp1Qw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 21:57:00 GMT",
+      "description": "US measles total nears 10,000 cases CIDRAP",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -750,28 +750,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Michigan reports 108 measles cases, highest total since 1990 - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMmhCUzdJeWFEOGNyakxNWkxNYzEtUURBZUpFaTE2SHlHVHJkYzI2UGVsV29aOVRaMU50NW5FQ2RrV014QW5xXzQ2aGwxTkYtY2xGQ2QxNGRxdksyQUtjeFpybTdaTmlGNjQ1Z1hLakJMUklndzFUSGV0dmdrRlZ4dmczamZHb0JlQmdqSXlpQnM5X0NJYmVEOUVRZXZaOGV6RWIwOGR3bURzMzI3cHVtWjFLNkZ4OWw5Y3hFNlZTWTF1QXRsMlZoWFc4dw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 00:11:56 GMT",
-      "description": "Michigan reports 108 measles cases, highest total since 1990 The Detroit News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes bill that required parental notice of vaccine exemptions - The Columbus Dispatch",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGdoVlBFY1g1NEotbDdlNlVYRWxSaFY2bEFUN1YyQzdHc0ZMSjV5dnp5YlRKdFg2S2RxZnlMVW1FUlBEOWpsXzBjNjN4ekk2dkdCZThudEQxRzY2Mld2SHBScFBwLW1qbFVYQWQzZ3paUkh1QktFa2pUUE1jVTJKTnAyQllSdktlZDFVcmtnZXN5dkFTeVc2VFhKRGpBbVNCdE9NTkhERnZKc0tJbzVkNzhqdjgxLS12c0FvWllhVTZ1Z3hPbFpiTFZJaWI?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 23:10:00 GMT",
-      "description": "DeWine vetoes bill that required parental notice of vaccine exemptions The Columbus Dispatch",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak - NBC4 WCMH-TV",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWlwUmdhT0M0QUJQMVNEUnEzLUY4Qm4wbXFJbjg0YWFGQ1hiZmVPZ1gyc1lTYWpaNkM4NVVOb01MUUxyMUZYc3FOa1I1aW1UZ2EwS3FJQlBkUTNzNjBwR0VtX1NXS2FzRWotaDJvNHI1Z1JhLWJMQlBwSXA4U2wwNi13cXZsQjBhby1raGFxNEZ6Z9IBlwFBVV95cUxQUlYyVkhvYTBiM0VjYmFtYjVhc0FqaEhpSjRvc2w0V2IzTVM5SGx5SWxXWjZtV0JrTGQtN1ctcUllQXB2VUpVLVJNc01qNHNXMEJqTFV3dHdYQm1ndjhZOWpISG9HTk5IbVc0NUU3dk1CU3k3dWY5bHpQY25tWjRrWlBsN2FWcmdiZ3VFNFhzcE5FT1RiSWRV?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:30:00 GMT",
-      "description": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak NBC4 WCMH-TV",
+      "title": "Officials warn of measles exposure risk at mid-Michigan ER on Christmas Day - ClickOnDetroit | WDIV Local 4",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWJoZ1dZUUtEdXR1SVZHSzB5Tzdpay1idGFzT1RCS2phVHRMSnJTREhnWW81QmFSSVQza3BTbXVrdGxxYnptNHhRbm50dkUwYU1Od3VBT0lzZ2NzNVMyNi1lX05TalM4OFlxZFE3YmgwSTdFVEtTRlphUjhVQkdycTl6RFA0anZYOE1BNVltUXVDYWRodFVWV2c1N29GaUVYUGgwYnk1OWEzZmREZHc2dlk2YjgxQ0lJWW5fTW1uaVhoQmxobUFxcQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 13:58:18 GMT",
+      "description": "Officials warn of measles exposure risk at mid-Michigan ER on Christmas Day ClickOnDetroit | WDIV Local 4",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
