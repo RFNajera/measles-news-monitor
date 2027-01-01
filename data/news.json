@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2027-01-01T11:13:07.348Z",
-  "itemCount": 79,
+  "updatedAt": "2027-01-01T12:19:41.839Z",
+  "itemCount": 83,
   "items": [
+    {
+      "title": "Friday State Headlines: New Iowa Laws Take Effect, Measles Cases Rise, Farm Act Benefits Farmers - KSOM",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnRIcUhZVkhzUzZ5OHdNRk9OZmlxMXFxNGM4Nm02WFVLR2p0ZXMxRHNaYmFhWVJOZENweHgyRTJVWlBnN1ZjaFdQbmtVSDUya2FVelFsV3RkdVRrc0lpX2Q3X1RaSFMwa2cxM1ptU1lMcHBjQWUwOTA3d1cxQzFoczZIR1NPZDdYSFl1NkNjZ1AwRVhGUFNmR0RtWm9ja285SkhBNXZ1emo1anpPM1hXYmo5S0hVV0NKWjdxblA1dHZQWnNaMDFKRE5GeWJOOUk?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 11:17:54 GMT",
+      "description": "Friday State Headlines: New Iowa Laws Take Effect, Measles Cases Rise, Farm Act Benefits Farmers KSOM",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
     {
       "title": "Minnesota snuffed out measles after 1990. Can it do so again? - Star Tribune",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcGVPTHJwemFISmtaSEV2WmMxRTR1VXBwTURVMXVLaW9UTTVsRXVhNlRYNjdHWlhVWHEyamtlYVplNXBVMVZVemRVMXlhM09vWUt1NlVJYktEV1dEVDZYV1ZmU2hXeHZlaTBOZnkySWh1blk?oc=5",
@@ -79,6 +88,15 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXZE44aHpVRWVzY3JLRUhnR2ppMm5wMVRVREMtV2NCRVVXSlJocEhfZjVsQmZjS3ZkbzhyLXM3cnNYQTJjY0VicXYzTU5xYUZiV0FLVE1FY0tVbVQ1VG9TbzJTcHhNQzdpSGZ1dmJXazZ6eWxhY0J2ZXl3?oc=5",
       "pubDate": "Thu, 31 Dec 2026 23:56:55 GMT",
       "description": "Public Health Confirms Measles Case in L.A. County SCVNews.com",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "LACo Health Officials Confirm Measles Exposure at LAX - MyNewsLA.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOG04M19zejVTQWw2TWtiMnpKMkNadVlpSlMtUWh2ZGZkMWhZalpNTmY3U3g2U2NPVlZRazYtdlczNi0zalRhbldKTWhTQUVUTi1Od29rV2ZYVGpzSGZLYmFwU003Q2lTUXBac2VoT0ZlZDJaMkdKMXcybkJ2YjZKV2tYU2hJelNvaGhHMXdRTGFwNDF1ZWFYWFdLRW9vTURwQ1dScGZHc25TQQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 23:35:00 GMT",
+      "description": "LACo Health Officials Confirm Measles Exposure at LAX MyNewsLA.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -264,10 +282,28 @@
       "sourceLabel": "News"
     },
     {
+      "title": "Exposure alert issued after child tests positive for measles in North Carolina - WLOS",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTERtcFNkXzYzcUV2YVBEYVRVR2pEdDV0WFJJZm5qVF9EODBzZ1UzcHpqSkpsTl9mUGE1RVktRWExblkzY1RXUXpRS1ZoUnpXVzdEWFlqQzByclh1Zy1yUGRJcWdGUHBNcGZLLWxYVkFMUXE5ZTFyRzduM0h4MjNWMkxqNW1mYUhxemJxcFp1Zy1UclI0UGtGTDdTZmt0ODRMNlJJZ0k5RDdZSTlsOTh2QXpGOTNBTTRWanp1dGJXRlotb1kzR21VVmVVeGEwYXkzOEFXdEN6dmFPcjVvMGh5akVjNlVZcGxkWnJOSzdlTQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:48:40 GMT",
+      "description": "Exposure alert issued after child tests positive for measles in North Carolina WLOS",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
       "title": "Measles is back in Charlotte. Are enough kids vaccinated to stop an outbreak? - Queen City News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmZqR1UyZnVMU2JDSWx1MkdyTzcwbjN1U1dCYlhUY0VOTGw0ajl4emtIV09IQUFYcE54ak9uUzUxTWpSY3l4amhxbjdSWHkwampnX3M0eG1naldIbG1tblJpaWQzalItRWRiY1pFRmFyOXRvTGVCNjNjc2h1dHlDaGZMNE83LWh5S19kQmtIZHhMT2M3d1FvNlkxWlowN0hyRG1wQmMzUm5RNmhLN3c?oc=5",
       "pubDate": "Thu, 31 Dec 2026 18:31:10 GMT",
       "description": "Measles is back in Charlotte. Are enough kids vaccinated to stop an outbreak? Queen City News",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles exposures at Charlotte Douglas airport, pediatric facilities worry NC doctors - Charlotte Observer",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NeUpHWk5XUUJvWEFObDVPQ0Q4T3lvUno1SndhV1ZYdWp6VHJfM3R3SVJOQ3JTWE5mTkVkOVlTWW9LdzZ6MXJ0OUo1bDhHOXlJaVFwS3VmTVBST2RpVVM1VDNjRkFYTTRKN0VCRmM4NmUwQWZO?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:15:00 GMT",
+      "description": "Measles exposures at Charlotte Douglas airport, pediatric facilities worry NC doctors Charlotte Observer",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -372,24 +408,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Travel-related measles case reported in Angel Fire - The Taos News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSW02OWhiOE5DME1tamNZOWl3Y04wNmF0NUl5ZDVMOFQ4XzBOZTRGN2hwZlc2WE9FVjVMbzNmaWl5VjhTNHBvWldZVHJMS2RIR3VXUzRSTUprcUlJN3lsU2NkMmZidjBzTlVTN21ZbGpreXFXemZxV1BabkFqSGMxdXdCXzNheVZ5dWFEVFBodF9RRHptd2h1M1FFbmEwT0M5VEs1a3A1Q0UzMnhYbnJaUEVlQS1vRkdkcS11YjJRdG5DRTBrb2ZfNFFR?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 13:04:50 GMT",
-      "description": "Travel-related measles case reported in Angel Fire The Taos News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Measles cases rise in Medina County ahead of holiday gatherings - ScripType Publishing",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3A2c0xpZHRRRlF3OHpvaDR4aGFUaUxabDdqQ21jWF9aVGdhRzhoU2t4OV9lQXpzTWlQbXdUMlZERFFtOXBhNTJBTnZWV3JrLU14bktxUE9rWjRMY0hrVmZkaGJESmk5QTJxclVsU3VWaHZOdFYtVGhsdWU1NUY5SXgySWR2bnpsa1lIVVg5T2U1OFVlVHZxOEp1ZkpoSkVFY2Vj?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:30:00 GMT",
-      "description": "Measles cases rise in Medina County ahead of holiday gatherings ScripType Publishing",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Commentary: As measles cases continue to surge, federal public health officials are sitting on their hands - Los Angeles Times",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdERGUWRCczhJN1Nvc1pBYThSYll1NTZnVzBGYklpVk5kZGpDLWJqdU9SYWs1a3dlT2JUTDBTdV80eE1yU1J4OEw0YXNnWWtZSG1Gc1hPTXBzYVVDRHVqN3FCaWFZemxEOWttY3FVQjhNQjcwUG9sWXluMTZLMDhCMWIxdURMSzI3MW13WDJpMjc1WFlHVGJQZkhWX3FtaFlZbUV3QzFzMmFEdkRJblVUZkVHZURIZVhTc1RMeW5GTEdXc1ZVUnJMTmxRRVNZTVktbnd0WQ?oc=5",
       "pubDate": "Thu, 31 Dec 2026 11:00:00 GMT",
@@ -483,7 +501,7 @@
       "title": "NCDHHS: Child in Charlotte area tests positive for measles after international travel - WRAL",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWpJcFRjeTd6cGtiMFA2M0Q3QnpiMTRWbnF0MGNTM19yeTVNUGhfaDh6ZEZOUWVQY04wVkFGZVZaRDhNcjNfVjZCcEwtUTBfYU5mamFYY0Q3T0hkOU9qX0Vzdld5RTJlb0NYZ0oyUHltdVRVTF9fZV9iTkRSMjc5dFhHQU5SNGhRTHhyU1hrX19IVjE4ZkNCV29zZXFRSjdPTVB0akRZN3BSQmRFTzZqeFRn?oc=5",
       "pubDate": "Wed, 30 Dec 2026 22:25:27 GMT",
-      "description": "NCDHHS: Child in Charlotte area tests positive for measles after international travel WRAL Exposure alert issued after child tests positive for measles in North Carolina WLOS Measles exposures at Charlotte Douglas airport, pediatric facilities worry NC doctors Charlotte Observer",
+      "description": "NCDHHS: Child in Charlotte area tests positive for measles after international travel WRAL",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -498,10 +516,10 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Indiana reports third congenital measles death of 2026 - NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmpXcW5xYjNZQUdKaUVVaThwbWpJTlZjYjVOcnBHWkNtWkd0Y3czejlZOFZaN0o2dGlST0ZNTFFzN2pDMndBZVZkZDdQc0tIMWV0bTF6YllZdjhXcmExdmM4MmdEeWNPeEFuNXhNenMwODlScTZhUmVFLXlJNHBXVDNB0gGHAUFVX3lxTFB4QmZBTkpIOVZZWGZHYXZWNVFsN19YbXJOUVIxU19KbEFpYkFzVEZ6TWZhOWRkQVFyaU1mVWZ0blhkSTFLMGNNY084MDZodnFjNmpqdUJ0dkZjSmEzaXQzVkVXWTZKblBCVGxIV25JVmEwRlp4TDFVMjVhWTlGR3BqZGRjZnkzNA?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 22:24:25 GMT",
-      "description": "Indiana reports third congenital measles death of 2026 NewsNation",
+      "title": "Measles case in North Carolina prompts exposure warnings at Charlotte airport - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWWdfdW1EZGhxUmJZOEQ1V0Y4QXpWZ1l6Y08tOE9YVHhWSUtBc1R3Q0V2QXNjRWdLU1dBMU1vTEUzcjl3RzYxY3hCRmpodGlqajFTOURiRERlOENqWjN2MU10Mm9qVms1cmd2aXFBYTg4NmxpRkJJUXYydm85bjEzZW8wYzB4ekptNVkwYno1OXBaUUZfVUdEYm1GQnJyajVseHF0RXNUeGd4WGZwMkx4R0tsR0pwaXcxRkxsS0JyeTFQeGgzeWc0YjFQUFNFOXk4NHh6cEdzbTVzMFZHZHM1NkxzNmo5azhCVWRXSGZZdGtoeDFUTkVB?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 22:24:00 GMT",
+      "description": "Measles case in North Carolina prompts exposure warnings at Charlotte airport 13newsnow.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -511,6 +529,15 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVptRm9rUGdIUFNOVWRid0JUUjBQeDFpVXgxU1JKMTExQk1GdS03NUFMamxQSFd0bjlxenJHTnppamJlR1h0RzVrMU1lN0pPSGZmVk8xVFZ3XzNBcXFRVE1wemZ0ZjNZUmJaQ0hnR2dNZ2oydW1WT3ZHVjZhYXpxOHNMaTR6XzM5LWFxeWoza2kzc040QnZEa2tOOUNyU2xfclVOZHln?oc=5",
       "pubDate": "Wed, 30 Dec 2026 21:59:00 GMT",
       "description": "Third infant dies of measles in Indiana, outbreak deaths now four WFYI",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "About 80 people in Cincinnati Children’s waiting room may have been exposed to measles - FOX19 | Cincinnati",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHUwcHNrcTRCbXdGbEJMOG1pbDBmeHhJczNTRW9qUW1ONkNuY0wtLU9mVDFDbEZuMHN2YnZDTEk2STRjM2JHcmpIY1pVWHp0bkxrX3ljNmpLWDVwdGh4aDFTZGk0Uk9tTVBCUkQ0Q2VsQ3dmMkR6RUMyNFgtNDNNU2p2aHhWMGFuUzFQb2tDbHFKWEhGVXdkOE96UWt6ZWxZY1Ixb2YxT2F2czdTQ0tyTNIBxAFBVV95cUxOcmNGVEEyRzJSRnhHS2dFcDZmX21tODhpcEpQN0M1WDFQVXFYN2pIeDFzTkVGOTlVMGpvb1RvU1JWbHdSWHIzNUF1QzV5ZTUzN3g0TjlwX1JqbzlkMFZocS1SY1gwdGxaN2oxVzhxWWJ0R1lYT0dwaW04SEdFS2dSTDFwSTU3Q0d5WWdDR0xFNFNocUNUc1N2REpkMHlZU20wTng2ZVRLVU5kaFIzVVRPTkJxTUoxQkxqbk1PQ3kzSjlQbW5n?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 21:38:00 GMT",
+      "description": "About 80 people in Cincinnati Children’s waiting room may have been exposed to measles FOX19 | Cincinnati",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -597,15 +624,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Henry County infant death brings Indiana’s measles death toll to 4 - WANE 15",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXlyRjBRXzhlRmhDQTJPbllHdTcxNEVvOHJCOUliVkFFNF9ONk5Ja29OM1dvUldJMlJIYWEteXBnZXJWMVpzcklXY1BrWUNyNFFMVnV4V3MtZDUzdDU0VUF6MnEzMkJINUlOeVdRN2poWjhZeG5DTm91ZjFCRXVRRTdMS1A3Q0w0V1gwMWlaZVJEaG1uNndJMDBOU19SbUxY0gGmAUFVX3lxTE1yQ2VrMEI5ajhnd3FaZW82X3JBRUM4UGVSd0VPcFloUklHdVI3cEV6bk5QS1hBbGFlYjFBVUQzQ2VkWUVFQ1NNd0MxQVgwNl94X29Za2pwcWlTM2NscE9JTUk5Y2FSTzQzUE0xUzJ6clpSdlhkRXZqdTJZT2VESHB2WjVzU3RNT1RQN2xWd2Jocl9IX3NYTEF4U1lraG5VdTVDU0o1SGc?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 15:45:11 GMT",
-      "description": "Henry County infant death brings Indiana’s measles death toll to 4 WANE 15",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Measles exposure reported at Cincinnati Children's Hospital - WLWT",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFVZblhnTEk5X2FoUlpta0ZGWHZRcFlRQW9aS2dwelB6V016d1hLeDA1bnJZWEw4LXR2S0l3bUdjM1RSTnNvb0dKWUh6bHJaaDhQekd6VHRNTVRhMEZtNFlEZzB6S1ZtalV5dVkyRGRJXzMycy1yNTlmYy1NMVlhMGhUQU9Za1F4cURsNEs0MDBOcE0?oc=5",
       "pubDate": "Wed, 30 Dec 2026 13:10:00 GMT",
@@ -619,6 +637,15 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnlRelZlQ25mN3N6bHJVUzd4X1VTTDByMEJ3WG9FSzdqLW5LSGNPSmNmRzFHSUtnTlVqVDBDcVpTLWtmY3hCMTRZMm1xLWJtS29uLXdYbzdOVUdRTTJnMHVMbktFNTZ3X2N0UEJfcDhYSEtybTJnNjdsU1lVQ0VnWG92WWd1aTTSAYwBQVVfeXFMTlZyenNiTmpXZ3BrRjIxLV9QdjVJOGdNODdYVGZSel9HS3ZJV3FFaE1ZSjNmanRBRXlnWUNDMUhWMUtTamFVUzJ2eTNBX0x4cWF3UFk2X0ZDQ2dKUXdqdkp0MnZ6WkJoZW1IOHBDajVoWVJVdzVDZkpMV09xdzJIZzFlVGNwTnAxSk1WeU4?oc=5",
       "pubDate": "Wed, 30 Dec 2026 12:49:32 GMT",
       "description": "Measles in Wisconsin: Cases increase to 3,001; know the symptoms FOX6 News Milwaukee",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "Measles exposure reported at Cincinnati Children’s Hospital - WCPO 9 Cincinnati",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTl6bmNQYUJBQU00OGs2S21wRWZfZm9UVXIwcFo0b2hwOG9tOGN2a1hrZnQ2WkJXZEFNaElhbTNYR2IwaGVWUjFqY0drU3YwZlVPdUFvcTRCQTNQVUxpbXpQUldwRkVibjQ5XzM1OFZrV2ZMT09wVGFPelpHSHRXYkxRUzhSTVVUTWJVREJmTzFYOFRMbjk3clYxTQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 11:01:15 GMT",
+      "description": "Measles exposure reported at Cincinnati Children’s Hospital WCPO 9 Cincinnati",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -709,6 +736,15 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWkwNlBRUWYyWldPVWtBUDBaRDFEY3JfM09JVE5PVU9aMkV3eHhLUE9kSFlvUWxUYy1pRjFsLVplTXpKMGk1alI5N0dDbDZmSGg2WldqaEhEOVVtTzhmSEtrZUN5UF80dTFQWkpIOW5mVEtOc3JQRDA4UkU5eTlCWWJPWTNRVUljNW5tVE1kcw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 13:27:01 GMT",
       "description": "New Mexico health department reports new measles case Source New Mexico",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "New confirmed measles case in King County child linked to previously announced case - Public Health Insider",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmd1dFgtYURzeUl5RTUtWjdBc3lxdFpLd1hyWS1Qa3ZqNE9Od29JTDlxTTFKbzZGaFkzV3dFWklQdVVINGw0X3NUOW5tc2FyekZWT2hoLXAzZnJlZ2lSUVZKS28tRFJ2MVpNdkpRX0FpWU1vTkRKZUROeUFtMWNrSUl5SGI4RWk2bXhJNzA4TWdRRFZCd2cwTUFiSHF0eGY3Q3ZUQ0lZeFduT0theDJvUEdGaWxnbnY1cWdMRFFMQmZHSnQxaVHSAcsBQVVfeXFMT29kYXIwUEZReml4WVRxMXdhOW4yQU12bzhxUTBWTTVxbnRJaGFSSlhhVDNBT2dNQ2YwMUQwVHdMZUVKa3NQZ09mR3A2cWhybmppSHdoMDlFSEJ1YVZhZE1xWC04RFRQOWZ2YzRJWTUwLWVhSVRibWlxUTlKdE9SZ0hjcElJd29ObENkZzJkS1hZaVppc2NmeFQxMGtIVE9NY3A4OFEzay1pYWdURFY1LXQtSjlwalRzakpHaXJnZ1ltS1dtcm5tUFJOSjQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:46:51 GMT",
+      "description": "New confirmed measles case in King County child linked to previously announced case Public Health Insider",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
