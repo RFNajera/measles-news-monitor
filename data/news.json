@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2027-01-01T04:17:03.920Z",
-  "itemCount": 86,
+  "updatedAt": "2027-01-01T05:15:51.945Z",
+  "itemCount": 85,
   "items": [
     {
       "title": "Ohio measles cases reach 679 in 2026, up from 45 in 2025: Department of Health - WSYX",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMm5BcFI4VldqSHlzc2g5RUdwSzNRbVUwYVdheUtwUEhocmFBLVZGV1N5QTh6UzVjSDc2Z25zWXd0R3R5eEZoc2k4SWxxTUdzQjdUMmo5OEdLNVpuUmZXcUZkaVlPZHo1ZWJXeTgyLTJDS3V0dFpjNjZGc3VpbHBUejVOcWVGTEV1U3U3V2NCOXN4MC1DdjNJcU1RVmllajN2N0ZHR2Y3ZXExRGQ0N0RjS3hTb0lCSjFXXzNyZVJUNlk1THZXYTBRbFVHUF9JdHR1SFcyZkNpTTRkamdCVFNJ?oc=5",
       "pubDate": "Fri, 01 Jan 2027 02:40:18 GMT",
       "description": "Ohio measles cases reach 679 in 2026, up from 45 in 2025: Department of Health WSYX",
+      "source": "news.google.com",
+      "sourceType": "news",
+      "sourceLabel": "News"
+    },
+    {
+      "title": "VDH reporting increased measles activity, expands outbreak area - cbs19news.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2R5RzR2RlJZYVhqZzRWbW1lTE9nU0xGMWwyWVlrN29zdXh1VVdLTEJfS2o4MXN5WHRiNUNzNnJuQnJ1bXRTSHRHekYxSlBIcGZpRU1HdVpCSVV6VE96R25VOHNDb2hmWXNCS3NaQlZJVjZxUEJqU3g5ckNGeExZRVdNZzhwQ1U3bFlKc3R5NFF4TUtVdl9GTzhZekJETDBPTkJCVmhjUkVxMHpDaU1mQnpfYW5sVVRrRWZmX2w5QzRPMjRhSFlxNVcyajEwVUg0c05mU2IySEtfTlU?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 02:30:00 GMT",
+      "description": "VDH reporting increased measles activity, expands outbreak area cbs19news.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -246,15 +255,6 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Erie County confirms fifth measles case of 2026 - Buffalo News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlBfZXJiaTE2bDkxazUxNHdTVDVfOElxYzR4MExQQnQ4M0RhRWxtWXpzaWhrZ25KOVFBNFNBQWhBeVpadFhNY3ExUXJkcXQtSHBkRUlubWRGVi1yZ0FWb21VLUpwSmlMNlFKbUNqVHVLZDhzVU5Zc1lrcThUeTV6OGIweEUteGN0RnJtYnZyb01zcjBUUEtva0EzdjluMGpidGNORGIxTmg?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 19:02:28 GMT",
-      "description": "Erie County confirms fifth measles case of 2026 Buffalo News",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
       "title": "Mecklenburg County Reports Fourth Measles Case - WSOC TV",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDhBa0s2anVBVS1aWjRDWm1UTHZuWDExVHAtajVMX1BjdGZYSXQxZy1kdjRVU01vaDR3dmYtSUJFSmNta09GMmpiTkJ5NUxUVi1kQjloV2xlRXFyaEFnOFF4Q3BxRXBJYVdVbW5jVWs0RHhJbjY0TThpSmFfQkV0VnRBcEJiR0NPdXFkQ0JSektmY281N2pJazBKTndnLVlIQjdCeg?oc=5",
       "pubDate": "Thu, 31 Dec 2026 18:54:10 GMT",
@@ -300,19 +300,19 @@
       "sourceLabel": "News"
     },
     {
-      "title": "Burnett County measles cases climb to 20 - burnettcountysentinel.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFJjRXNnUHF1bFNuRWNXVWNkWHBfUXhiN3kzR0Z5akpSMGI4bFAwSTFzQTFPSDF4d29QUnJrRExhYmpjTkxja2M1ZjdlUnNfcnY3QzdIMHhPVjRGZXVSQWRmTzVNdlBqSUtJMEhvWWZYQUMyY1RxQl91dUZ4SW9TSkZ0VGcyRTVlZW9rWWt3eVRMYVp5RDJET0tTc2JaYlU1RG1uMTlLNjlxdmZDLUdtRGdKYlpFb0lOMVpHa1hTbUFVdmluU1VvZ0YzRjFKQQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT",
-      "description": "Burnett County measles cases climb to 20 burnettcountysentinel.com",
+      "title": "Erie County confirms fifth measles case of 2026 - Buffalo News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlBfZXJiaTE2bDkxazUxNHdTVDVfOElxYzR4MExQQnQ4M0RhRWxtWXpzaWhrZ25KOVFBNFNBQWhBeVpadFhNY3ExUXJkcXQtSHBkRUlubWRGVi1yZ0FWb21VLUpwSmlMNlFKbUNqVHVLZDhzVU5Zc1lrcThUeTV6OGIweEUteGN0RnJtYnZyb01zcjBUUEtva0EzdjluMGpidGNORGIxTmg?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:02:28 GMT",
+      "description": "Erie County confirms fifth measles case of 2026 Buffalo News",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
     },
     {
-      "title": "VDH reporting increased measles activity, expands outbreak area - cbs19news.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2R5RzR2RlJZYVhqZzRWbW1lTE9nU0xGMWwyWVlrN29zdXh1VVdLTEJfS2o4MXN5WHRiNUNzNnJuQnJ1bXRTSHRHekYxSlBIcGZpRU1HdVpCSVV6VE96R25VOHNDb2hmWXNCS3NaQlZJVjZxUEJqU3g5ckNGeExZRVdNZzhwQ1U3bFlKc3R5NFF4TUtVdl9GTzhZekJETDBPTkJCVmhjUkVxMHpDaU1mQnpfYW5sVVRrRWZmX2w5QzRPMjRhSFlxNVcyajEwVUg0c05mU2IySEtfTlU?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 17:52:00 GMT",
-      "description": "VDH reporting increased measles activity, expands outbreak area cbs19news.com",
+      "title": "Burnett County measles cases climb to 20 - burnettcountysentinel.com",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFJjRXNnUHF1bFNuRWNXVWNkWHBfUXhiN3kzR0Z5akpSMGI4bFAwSTFzQTFPSDF4d29QUnJrRExhYmpjTkxja2M1ZjdlUnNfcnY3QzdIMHhPVjRGZXVSQWRmTzVNdlBqSUtJMEhvWWZYQUMyY1RxQl91dUZ4SW9TSkZ0VGcyRTVlZW9rWWt3eVRMYVp5RDJET0tTc2JaYlU1RG1uMTlLNjlxdmZDLUdtRGdKYlpFb0lOMVpHa1hTbUFVdmluU1VvZ0YzRjFKQQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT",
+      "description": "Burnett County measles cases climb to 20 burnettcountysentinel.com",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
@@ -493,15 +493,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGdRMzRWZEhfbFRjYS1oT0pUZGwzRWVla1llSU1yZVJ1LTRGRTZjRTNVQ1B5RDJuS3BwaHRpbUVBTVJoRU5oMEk5dVR1OXNLS1FmMUpiWEFpbFBfQjRGc3dRSHVXX1Q2SWNJOTVadF9KeW42Z1FYMWlURW5LaGxHM2k1QURnb00wYlRBM1JBRi14cnpMUHltWDVOSGlOR1NE?oc=5",
       "pubDate": "Thu, 31 Dec 2026 11:50:00 GMT",
       "description": "Young North Carolina child traveling internationally tests positive for measles, health officials say WXII",
-      "source": "news.google.com",
-      "sourceType": "news",
-      "sourceLabel": "News"
-    },
-    {
-      "title": "Health officials trace exposures after child measles case; sites include airport, clinics - WCTI",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDhwWFBpRC1YejhKamRFQmN4TDhldkhsQkdTb0Q3REJCN3BubzJEczhNZVJ3SDFtdXZqUW5aSjRqY1c3RlBGSURCN2dkSVc2UHFyZFp2RHpQWDJEejZoaDZETTlDaGFsSS0wUkt1TGhjaGE2QzZ3cFJUT3BPN0RvMHBIdDI3bzAydGQ0b3dvNmQ5T21VMFRIcTVIdVVTWVpVX2NWNUFlVGlWcU1TWnFZS3pveFdPb25q?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 09:54:08 GMT",
-      "description": "Health officials trace exposures after child measles case; sites include airport, clinics WCTI",
       "source": "news.google.com",
       "sourceType": "news",
       "sourceLabel": "News"
